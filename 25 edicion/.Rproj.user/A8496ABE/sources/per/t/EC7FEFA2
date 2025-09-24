@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1599881068165.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "3961995141",
+    "id" : "EC7FEFA2",
+    "lastKnownWriteTime" : 1599881078,
+    "last_content_update" : 1599881078505,
+    "path" : "~/Tesis7-2019/Revista_EPS_SegundaEdicion/20200808-SegundaEdicion/latex/before_body.tex",
+    "project_path" : "latex/before_body.tex",
+    "properties" : {
+        "cursorPosition" : "10,0",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 12,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "tex"
+}

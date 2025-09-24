@@ -1,0 +1,228 @@
+---
+title: "Unidad de Prácticas de Ingeniería y EPS"
+author: "Unidad de Ejercicio Profesional Supervisado (EPS)"
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+\setstretch{0.91}
+
+<!-- `r change_chaptertitle` -->
+
+
+# Unidad de Prácticas de Ingeniería y Ejercicio Profesional Supervisado ^[http://eps.ingenieria.usac.edu.gt/] {#unidadeps }
+
+\Begin{flushleft}
+
+
+`r tcoloxbox_init`
+
+
+\minipagepartone
+
+
+![](images/201901-logo.png){width=2.5cm}
+ 
+
+\minipageparttwochapter
+
+
+*La Unidad de Ejercicio Profesional Supervisado (EPS) es la Unidad oficial encargada de administrar y darle seguimiento a los programas de Ejercicio Profesional Supervisado de Graduación de la Facultad de Ingeniería, en coordinación con las diferentes escuelas.*
+
+
+\minipageendpart
+
+
+\End{tcolorbox}
+
+
+\End{flushleft}
+\smallskip
+
+
+\Begin{multicols}{2}
+
+## Introducción { .unnumbered}
+
+La Unidad de Ejercicio Profesional Supervisado (EPS) depende directamente de la Decanatura de la Facultad de Ingeniería, es la Unidad oficial encargada de administrar y darle seguimiento a los programas de Ejercicio Profesional Supervisado de Graduación de la Facultad de Ingeniería, en coordinación con las diferentes escuelas.
+
+
+La Universidad de San Carlos de Guatemala, a través de sus diferentes programas de extensión, permite una vinculación con la sociedad guatemalteca, contribuyendo a la solución de la problemática nacional y al mejoramiento de la calidad de vida de sus habitantes.
+
+```{r include= FALSE}
+b_text01 <- ' Supervisado'
+b_text02 <- ' Organismos'
+b_text03 <- ' Universidad'
+if(identical(knitr:::pandoc_to(), 'latex')) {
+  b_text01 <- ' Super- \
+  visado'
+  b_text02 <- ' Orga- \
+  nismos'
+  b_text03 <- ' Univer- \
+  sidad'
+}
+```
+Dentro de estos programas, la Facultad de Ingeniería cuenta con el Ejercicio Profesional `r b_text01` (E.P.S.), trabajando en coordinación con diferentes instituciones públicas y privadas como: Municipalidades, Ministerios, Cooperativas, `r b_text02` No Gubernamentales, Ingenios Azucareros, Fundaciones, Hospitales, Dependencias de la `r b_text03` de San Carlos de Guatemala, etc.
+
+
+El EPS incluye actividades académicas de servicio técnico-profesional universitario de investigación y docencia-aprendizaje que los estudiantes con cierre de pénsum de estudios realizan en el medio real del país, para resolver problemas relativos a su profesión.
+
+
+Por medio de esta práctica, los estudiantes próximos a graduarse, ejercitan su profesión, apoyados y orientados por los asesores-supervisores docentes, para formar profesionalmente a los estudiantes y prestar servicios a la sociedad.
+
+```{r include= FALSE}
+b_text01 <- '  comprometidos'
+if(identical(knitr:::pandoc_to(), 'latex')) {
+  b_text01 <- '  comprome- \
+  tido'
+}
+```
+## Misión { .unnumbered}
+Complementar y fortalecer la formación académica de los estudiantes de las distintas carreras de la Facultad de Ingeniería de la Universidad de San Carlos de Guatemala, a través de la realización de las Prácticas de Ingeniería y el Ejercicio Profesional Supervisado, aplicando los conocimientos, habilidades (destrezas) y criterios adquiridos durante la formación académica a problemas reales a los que se enfrentará, adquiriendo conciencia de la realidad nacional, formándose como un futuro profesional `r b_text01` con el desarrollo del país, en su entorno social y ecológico.
+
+```{r include= FALSE}
+b_text01 <- '  comprometidos'
+if(identical(knitr:::pandoc_to(), 'latex')) {
+  b_text01 <- '  comprome- \
+  tidos'
+}
+```
+## Visión { .unnumbered}
+Ser la dependencia de la Facultad de Ingeniería que complemente la formación profesional de los estudiantes de las diferentes especialidades de la Ingeniería, para que integren los conocimientos, habilidades (destrezas) y criterios adquiridos durante su carrera, con el fin de formar profesionales con principios éticos y excelencia académica `r b_text01` a integrarse en los diversos sectores de la sociedad.
+
+
+## Objetivos { .unnumbered}
+### General { .unnumbered}
+Sistematizar y enriquecer los conocimientos del estudiante al interpretar objetivamente la realidad nacional, mediante la confrontación cotidiana de la teoría con la práctica.
+
+```{r include= FALSE}
+b_text01 <- ' instituciones'
+b_text02 <- ' auto‐gestión'
+b_text03 <- ' investigación'
+if(identical(knitr:::pandoc_to(), 'latex')) {
+  b_text01 <- ' institu- \
+  ciones'
+  b_text02 <- ' auto‐ges- \
+  tión'
+  b_text03 <- ' investi- \
+  gación'
+}
+```
+### Específicos { .unnumbered}
+
+* Participar en las diferentes comunidades, `r b_text01` y empresas asignadas como centros de Prácticas a través del Ejercicio Profesional Supervisado de la Facultad de Ingeniería de la Universidad de San Carlos de Guatemala; dándole prioridad a aquellas que realicen actividades no lucrativas o que realicen funciones de interés social.
+
+
+* Generar un proceso de participación y `r b_text02` en las comunidades, instituciones y empresas, a fin de promover o fortalecer su organización como instrumento para el impulso del desarrollo social permanentemente y sostenible.
+
+
+* Fortalecer la formación profesional  de los futuros egresados, mediante un trabajo supervisado que integre y aplique los conocimientos adquiridos durante la carrera.
+
+
+* Contribuir a que los estudiantes desarrollen la capacidad de análisis e interpretación de la problemática nacional.
+
+
+* Promover las actividades de docencia, `r b_text03` y extensión universitaria con participación inter-institucional en el ámbito nacional.
+
+## Organigrama { .unnumbered}
+La Unidad de EPS, cuenta con una estructura organizacional jerárquica, en donde el primer nivel lo constituye el Director de la Unidad de EPS, en el segundo nivel  los Coordinadores de cada área y en el tercer nivel se encuentran los Asesores-Supervisores.
+\bigskip
+
+
+\Begin{flushleft}
+
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%" }
+knitr::include_graphics('images/201901-unidadeps-imagen01.jpg')
+```
+\figcaption{Organigrama Unidad de Prácticas de Ingeniería y EPS}
+
+
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Organigrama Unidad de Prácticas de Ingeniería y EPS"}
+knitr::include_graphics('images/201901-unidadeps-imagen01.jpg')
+```
+
+
+\minipageendpart
+
+
+\End{flushleft}
+
+\bigskip
+
+
+\End{multicols}
+
+## Personal Administrativo y Docente { .unnumbered}
+
+
+```{r, echo = FALSE, out.width = "78%", fig.align = "center",  fig.cap = "Personal de Unidad de Prácticas de Ingeniería y Ejercicio Profesional Supervisado" }
+knitr::include_graphics("images/201901-unidadeps-imagen02.jpg")
+```
+
+## Descripción de Personal Administrativo y Docente { .unnumbered}
+ 
+
+
+\Begin{multicols}{2}
+
+
+ A continuación nombres (Izquierda a Derecha):
+ \spacethreemilis
+
+* Ingeniero Mecánico Emilio Vladimir Lux Monroy
+\spacetwomilis
+* Ingeniera Industrial Yocasta Ivanobla Ortíz del Cid
+\spacetwomilis
+* Ingeniero Civil Silvio José Rodríguez Serrano
+\spacetwomilis
+* Ingeniero Electricista Natanael Jonathan Requena Gómez
+\spacetwomilis
+* Ingeniero Mecánico Carlos Anibal Chicojay Coloma
+\spacetwomilis
+* Ingeniera Industrial Sindy Massiel Godinez Bautista
+\spacetwomilis
+* Ingeniero Civil Manuel Alfredo Arrivillaga Ochaeta
+\spacetwomilis
+* Ingeniera Civil Christa del Rosario Classon de Pinto
+\spacetwomilis
+* Ingeniero Mecánico Diego Israel Navarro Godinez
+\spacetwomilis
+* Ingeniero en Ciencias y Sistemas Sergio Leonel Gómez Bravo
+\spacetwomilis
+* Ingeniero Civil Oscar Argueta Hernández
+\spacetwomilis
+* Ingeniero Mecánico Edwin Estuardo Sarceño Zepeda
+\spacetwomilis
+* Ingeniero Civil Luis Gregorio Alfaro Véliz
+\spacetwomilis
+* Ingeniero Electricista Francisco Javier Gonzalez López
+\spacetwomilis
+* Ingeniero Civil Juan Merck Cos
+\spacetwomilis
+* Ingeniero Químico Sergio Alejandro Recinos
+\spacetwomilis
+* Ingeniera Industrial Sigrid Alitza Calderón de León
+\spacetwomilis
+* Ingeniera Industrial Norma Ileana Sarmiento Zeceña de Serrano
+\spacetwomilis
+* Ingeniera Química Lorena Victoria Pineda Cabrera
+\spacetwomilis
+* Ingeniera Industrial Rocio Carolina Medina Galindo
+\spacetwomilis
+* Ingeniero Industrial Jaime Humberto Batten Esquivel
+\spacetwomilis
+* Ingeniera Civil Mayra Rebeca García Soria de Sierra
+\spacetwomilis
+* Licenciada en Administración de Empresas Maria Roxana Alvarado Monterroso
+
+
+
+\End{multicols}
+
+\medskip
+
+\HRule
+
+\medskip

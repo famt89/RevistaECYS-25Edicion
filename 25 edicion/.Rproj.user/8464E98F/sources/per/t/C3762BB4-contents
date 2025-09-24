@@ -1,0 +1,52 @@
+book_filename: VigesimaPrimeraEdicion-RevistaDigital
+delete_merged_file: true
+language:
+  label:
+    fig: 'Figura '
+    tab: 'Tabla '
+    eq: 'Ecuación '
+    thm: 'Teorema '
+    lem: 'Lema '
+    def: 'Definición '
+    cor: 'Corolario '
+    prp: 'Proposición '
+    exm: 'Ejemplo '
+    exr: 'Ejercicio '
+    proof: 'Demostración. '
+    remark: 'Nota: '
+    solution: 'Solución. '
+  ui:
+  chapter_name: "Artículo"
+rmd_files:  [ "index.Rmd"
+   ,"00_preface.Rmd"
+   ,"04_pareja07.Rmd"
+   ,"05_pareja08.Rmd"
+   ,"11_pareja24.Rmd"
+   ,"12_pareja27.Rmd"
+   ,"18_pareja44.Rmd"
+   ,"19_pareja45.Rmd"
+   ,"20_pareja47.Rmd"
+   ,"26_entrevista1.Rmd"
+   
+   ,"07_pareja14.Rmd"
+   ,"08_pareja19.Rmd"
+   ,"14_pareja35.Rmd"
+   ,"15_pareja36.Rmd"
+   ,"16_pareja37.Rmd"
+   ,"22_pareja54.Rmd"
+   
+   ,"06_pareja11.Rmd"
+   ,"13_pareja32.Rmd"
+   ,"21_pareja50.Rmd"
+   ,"23_Bloqueabilidad.Rmd"
+   ,"24_compiladores.Rmd"
+   ,"25_proyecto.Rmd"
+   ,"27_entrevista2.Rmd"
+   
+   ,"02_pareja02.Rmd"
+   ,"03_pareja04.Rmd"
+   ,"09_pareja20.Rmd"
+   ,"10_pareja22.Rmd"
+   ,"17_pareja40.Rmd"
+
+   ]

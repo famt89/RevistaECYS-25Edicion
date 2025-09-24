@@ -1,0 +1,31 @@
+book_filename: EdicionPreliminar-RevistaDigital
+delete_merged_file: true
+language:
+  label:
+    fig: 'Figura '
+    tab: 'Tabla '
+    eq: 'Ecuación '
+    thm: 'Teorema '
+    lem: 'Lema '
+    def: 'Definición '
+    cor: 'Corolario '
+    prp: 'Proposición '
+    exm: 'Ejemplo '
+    exr: 'Ejercicio '
+    proof: 'Demostración. '
+    remark: 'Nota: '
+    solution: 'Solución. '
+  ui:
+    chapter_name: "Artículo "
+#rmd_files: "index.Rmd"
+rmd_files:  [ "index.Rmd"
+    ,"00_preface.Rmd"
+    ,"01_unidadeps.Rmd"
+    ,"02_jmerck.Rmd"
+    ,"03_oargueta.Rmd"
+    ,"04_bfuentes.Rmd"
+    ,"05_gfong.Rmd"
+    ,"06_lcalmo.Rmd"
+    ,"07_rherrera.Rmd"
+    ,"08_cchicojay.Rmd"
+  ]

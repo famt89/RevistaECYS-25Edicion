@@ -1,0 +1,227 @@
+--- 
+title: "Revista de la Unidad de Prácticas de Ingeniería y EPS"
+author: "Unidad de Prácticas de Ingeniería y EPS"
+date: "`r Sys.Date()`"
+header-includes:
+- \newcommand{\hideFromPandoc}[1]{#1}
+- \hideFromPandoc{ \let\Begin\begin \let\End\end }
+- \newcommand{\minipagepartone}{\begin{minipage}[c]{3cm}}
+- \newcommand{\minipagetwocolumn}{\noindent\begin{minipage}[c]{\columnwidth}}
+- \newcommand{\minipageparttwo}{\end{minipage}\begin{minipage}[c]{12cm}}
+- \newcommand{\minipageparttwochapter}{\end{minipage}\begin{minipage}[c]{15cm}}
+- \newcommand{\minipageendpart}{\end{minipage}}
+- \newcommand{\figcaptioninit}{\figcaption{}}}
+- \newcommand{\figcaptionend}{}}
+- \newcommand{\firstparteditorial}{\begin{longtable}[]{@{}ll@{}}\endhead\begin{minipage}[t]{0.47\columnwidth}\raggedright}
+- \newcommand{\firstparttwoeditorial}{\begin{longtable}[l]{@{}ll@{}}\endhead\begin{minipage}[t]{0.47\columnwidth}\raggedright}
+- \newcommand{\midleparteditorial}{\end{minipage} & \begin{minipage}[t]{0.47\columnwidth}\raggedright}
+- \newcommand{\lastparteditorial}{\end{minipage}\end{longtable}}
+bibliography:
+- book.bib
+- packages.bib
+classoption: openany
+#classoption: twoside, openany
+#classoption: twoside
+cover-image: "images/cover.jpg"
+biblio-style: apalike
+description: 'Edición de Revista Digital en Formatos: GitBook, EPUB, PDF'
+documentclass: book
+#documentclass: memoir
+geometry: "inner=12.7mm,outer=12.7mm,top=25mm,bottom=21.0mm"
+# geometry: [a4paper, paperwidth=210mm, paperheight=297mm, tmargin=1.5cm,bmargin=1.4cm,lmargin=1.5cm,rmargin=1.5cm]
+lang: es
+link-citations: yes
+loc: yes
+lof: no
+fontsize: 12pt
+mainfont: Corbel
+mainfontoptions: "Scale=1.0, HyphenChar=None"
+monofont: Corbel
+sansfont: Corbel
+#mainfontoptions: "Scale=1.0, HyphenChar=None"
+linestretch: 0.85
+#monofont: Palatino
+#sansfont: Consolas
+#
+otherlangs: en-US
+papersize: Letter
+site: bookdown::bookdown_site
+babel-lang: spanish
+#toc-depth: 2
+---
+
+```{r global_options, include=FALSE}
+knitr::opts_chunk$set(fig.pos = 'H')
+```
+
+
+
+```{r include= FALSE}
+editorial_init <- ''
+editorial_end <- ''
+
+multicols_init <- ''
+multicols_end <- ''
+
+text_align_right_init <- ''
+text_align_right_end <- ''
+
+photobiography_end <- ''
+tcoloxbox_init <-''
+
+
+if(identical(knitr:::pandoc_to(), 'html')) {
+  div_end <- '</div>'
+  
+  editorial_init <- '<div class="rmdinfo">'
+  editorial_end <- div_end
+  
+  multicols_init <- ''
+  multicols_end <- ''
+  
+  text_align_right_init <- '<div style="text-align: right;">'
+  text_align_right_end <- div_end
+  
+  photobiography_end <- '
+
+***
+
+'
+  
+  tcoloxbox_init <-''
+  
+  
+} else if(identical(knitr:::pandoc_to(), 'latex')) {
+  
+  editorial_init <- ''
+  editorial_end <- ''
+  
+  multicols_init <- '\\Begin{multicols*}{2}'
+  multicols_end <- '\\End{multicols*}'
+  
+  text_align_right_init <- '\\Begin{flushright}'
+  text_align_right_end <- '\\End{flushright}'
+  
+  photobiography_end <- '\\End{photobiography}'
+  
+    tcoloxbox_init <-'\\tcolorboxcommand'
+  
+}
+
+```
+
+
+
+```{r include=FALSE}
+photobiography_init_fun = function(b_photo, b_info) {
+  if(identical(knitr:::pandoc_to(), 'latex')) {
+    paste0(
+      '\\Begin{photobiography}{',b_photo,'}
+               ',b_info)
+  } else {
+    paste0(
+      '![](', b_photo , '){width="1.39in" height="1.97in"}  ', 
+      b_info)
+  }
+}
+```
+
+
+```{r include=FALSE}
+biographynophoto_fun = function(b_info) {
+  if(identical(knitr:::pandoc_to(), 'latex')) {
+    paste0(b_info)
+  } else {
+    paste0(b_info)
+  }
+}
+```
+
+```{r include= FALSE}
+change_chaptertitle <- ''
+change_chaptertitlepreface <- ''
+
+if(identical(knitr:::pandoc_to(), 'latex')) {
+  change_chaptertitle <- '
+\\articletitlecommand
+
+\\titlespacing*{\\chapter} {0pt}{-20pt}{4pt}
+  '
+  
+  change_chaptertitlepreface <- '
+\\prefacetitlecommand
+
+\\titlespacing*{\\chapter} {0pt}{0pt}{2pt}
+  '
+}
+
+change_nochaptertitle <- ''
+
+if(identical(knitr:::pandoc_to(), 'latex')) {
+  change_nochaptertitle <- '
+\\titleformat{\\chapter}[display]
+{\\normalfont\\color{black} \\bfseries}
+{\\empty}
+{0pt}
+{\\filcenter\\Huge}
+
+  '
+}
+
+setHeaderFooter_fun = function(imagen_par, imagen_impar) {
+  if(identical(knitr:::pandoc_to(), 'latex')) {
+    paste0('
+\\AddEverypageHook{%
+\\ifthenelse{\\isodd{\\value{page}}}%
+{\\backgroundsetup{
+scale=1,
+color=black,
+opacity=1,
+angle=0,
+contents={\\includegraphics[width=\\paperwidth,height=\\paperheight]{',imagen_par,'}}
+}%
+}%
+{\\backgroundsetup{
+scale=1,
+color=black,
+opacity=1,
+angle=0,
+contents={\\includegraphics[width=\\paperwidth,height=\\paperheight]{',imagen_impar,'}}
+}%
+}%
+\\BgMaterial}
+')
+  } else {
+    paste0('')
+  }
+}
+
+```
+
+
+`r change_chaptertitlepreface`
+
+
+<!-- # Revista Digital {- epub:type=prologue} -->
+
+<!-- ```{r out.width="30%", fig.align='center', echo=FALSE, include=identical(knitr:::pandoc_to(), 'html')} -->
+<!-- #to include only in html (centered) -->
+<!-- knitr::include_graphics('media/cover.jpg') -->
+<!-- ```  -->
+
+
+
+<!-- ## Links Disponibles {-} -->
+
+<!-- * [Revista Ciencias, Sistemas y Tecnología. Facultad de Ingenieria][enlaceUSAC] -->
+
+
+<!-- * [Escuela de Ingeniería en Ciencias y Sistemas][enlaceDTT] -->
+
+<!-- * [Revista Ciencias, Sistemas y Tecnología - Issuu.com][enlaceISSUU] -->
+
+
+<!-- [enlaceUSAC]: http://c3.usac.edu.gt/revistasistemas/detallerevista.php?c=429 -->
+<!-- [enlaceDTT]: https://dtt-ecys.org/magazine/public_edicionRevista -->
+<!-- [enlaceISSUU]: https://issuu.com/revistaecys/docs/decimaedicion -->
+

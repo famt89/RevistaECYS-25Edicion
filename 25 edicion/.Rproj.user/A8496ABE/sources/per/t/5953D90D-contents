@@ -1,0 +1,23 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%INIT FRONTCOVER%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%% Archivo que agrega la portada (cover) a revista al iniciar el contenido y
+%%% define el disenio de la revista
+
+%% Manual: http://mirrors.ucr.ac.cr/CTAN/macros/latex/contrib/pdfpages/pdfpages.pdf
+%
+%% \includepdf[(key=val)]{(filename)}
+%%% Inserta páginas de un documento PDF externo.
+%
+%% Comando que agrega la contraportada (archivo con extension .pdf) al iniciar
+%%% el contenido de la revista
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\includepdf{01-componentsPDF/cover.pdf}
+
+\includepdf[picturecommand*={%
+    %X,%Y%
+                 \put(415.68,18.80){\href{http://eps.ingenieria.usac.edu.gt/}{\includegraphics[width=0.98in,height=0.98in]{latex/coverweb.png}}}%
+}]{image/cover.pdf}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%END FRONTCOVER%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1649039616525.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "86791316",
+    "id" : "4A49B9EF",
+    "lastKnownWriteTime" : 1634860385,
+    "last_content_update" : 1634860385,
+    "path" : "~/EPS Actual/Revista ECYS/revista/19 edicion/13_pareja1.Rmd",
+    "project_path" : "13_pareja1.Rmd",
+    "properties" : {
+        "cursorPosition" : "117,58",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 17,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_markdown"
+}

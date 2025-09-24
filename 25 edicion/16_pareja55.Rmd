@@ -1,0 +1,140 @@
+---
+title: "Futuro del Mantenimiento de Software: Cambiando las reglas con el Reinforcement Learning"
+author: "Henry Gabriel Peralta Martinez y Sergio André Lima Corado"
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# Futuro del Mantenimiento de Software: Cambiando las reglas con el Reinforcement Learning {#pareja55 }
+
+
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("autores/pareja55_01.png")
+```
+
+
+\Begin{multicols}{2}
+
+```{r include= FALSE}
+b_text01 <- 'Mantenimiento'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text01 <- 'Manteni- \
+    miento'
+}
+
+b_text02 <- 'fundamentales'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text02 <- 'fundamen- \
+    tales'
+}
+
+b_text03 <- 'mejorando'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text03 <- 'mejoran- \
+    do'
+}
+
+b_text04 <- 'mantenimiento'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text04 <- 'manteni- \
+    miento'
+}
+
+b_text05 <- 'especialmente'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text05 <- 'especial- \
+    mente'
+}
+
+
+```
+
+__*Palabras clave:*__ Mantenimiento correctivo, `r b_text01` preventivo, Mantenimiento adaptativo, Inteligencia artificial, Machine Learning, Deep Learning.
+
+
+## Introducción
+
+La calidad y la fiabilidad del software son `r b_text02` para el funcionamiento de nuestra sociedad moderna. Para garantizar que el software siga siendo relevante y útil, es necesario un mantenimiento continuo. Este proceso va más allá de la simple corrección de errores e implica adaptar las aplicaciones a nuevas tecnologías, mejorar su rendimiento y asegurar su compatibilidad con diversos sistemas.
+
+El aprendizaje mediante refuerzo está empoderando al software para tomar decisiones de manera autónoma, optimizando su funcionamiento y `r b_text03` su capacidad para responder a las demandas de los usuarios. Al aprender de sus interacciones con el entorno, los sistemas basados en aprendizaje por refuerzo pueden identificar patrones, predecir fallos y tomar medidas correctivas de forma proactiva.
+
+
+## Artículo
+
+En el dinámico mundo de la tecnología, el mantenimiento de software emerge como un pilar fundamental para asegurar la estabilidad y eficacia de las soluciones digitales. Este proceso, a menudo subestimado, no solo corrige errores y mejora la funcionalidad del software, sino que también juega un papel crucial en la adaptación a los constantes cambios del entorno tecnológico. El mantenimiento de software abarca un conjunto de actividades diseñadas para
+preservar y optimizar un sistema tras su despliegue inicial. Se trata de modificar un sistema de software después de su entrega para corregir fallos, mejorar el rendimiento o adaptar el software a un entorno cambiante.
+
+\bigskip
+\bigskip
+\bigskip
+\bigskip
+\bigskip
+\bigskip
+
+¿Por qué es vital el mantenimiento de software? La respuesta es simple, pero poderosa. Un software bien mantenido asegura la continuidad del servicio y minimiza las interrupciones, un factor crucial en un entorno donde la disponibilidad continua es esencial.
+
+Además, la seguridad es una preocupación constante; el mantenimiento regular permite aplicar parches y actualizaciones para proteger contra vulnerabilidades emergentes. El Dr. Ian Sommerville, autor destacado en ingeniería de software, enfatiza que *"un programa usado en un entorno real debe cambiar; de otro modo, en dicho entorno se volvería progresivamente inútil"*. Este punto de vista subraya la importancia de una gestión proactiva del `r b_text04`.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="80%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp55_01.jpg')
+```
+\figcaption{Portada del libro Software Engineering del Dr. Ian Sommerville.}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Portada del libro Software Engineering del Dr. Ian Sommerville.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp55_01.jpg')
+```
+\minipageendpart
+\End{flushleft}
+
+La inteligencia artificial ha emergido como una herramienta clave en la automatización de tareas complejas y que demandan mucho tiempo, beneficiando significativamente diversas actividades de ingeniería de software.
+
+*"La inteligencia artificial se puede definir como la habilidad de un sistema para interpretar datos, aprender de ellos y utilizar ese conocimiento para alcanzar objetivos específicos a través de la adaptación flexible."* Esta definición pone de manifiesto la capacidad de la IA para transformar el mantenimiento de software mediante la automatización y la mejora continua.
+
+El aprendizaje por refuerzo es una técnica que permite a los sistemas aprender a tomar decisiones óptimas a través de la interacción con su entorno y la retroalimentación en forma de recompensas y penalizaciones. En el contexto del manenimiento de software, esta técnica se puede utilizar para optimizar procesos como la identificación de errores, la asignación de recursos y la adaptación a cambios en los requisitos del sistema.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="90%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp55_02.png')
+```
+\figcaption{Diagrama del aprendizaje por refuerzo. Fuente: Reinforcement Learning: An Introduction.}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Diagrama del aprendizaje por refuerzo.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp55_02.png')
+```
+\minipageendpart
+\End{flushleft}
+
+La aplicación del aprendizaje por refuerzo en el mantenimiento de software ha mostrado resultados prometedores. La implementación de modelos de aprendizaje por refuerzo ha permitido reducir significativamente el tiempo necesario para identificar y corregir errores en sistemas complejos. En general, las técnicas basadas en aprendizaje por refuerzo han
+reducido los tiempos de inactividad, mejorando la disponibilidad y la confiabilidad del software.
+
+
+## Conclusiones
+
+El mantenimiento de software es crucial no solo para corregir errores, sino para garantizar la estabilidad, seguridad y adaptación de las aplicaciones a un entorno tecnológico en constante evolución. Un software bien mantenido minimiza las interrupciones y las vulnerabilidades, asegurando su relevancia y funcionalidad a largo plazo.
+
+La integración de la inteligencia artificial, `r b_text05` a través del aprendizaje por refuerzo, ha revolucionado el mantenimiento de software. Al automatizar tareas complejas y permitir que los sistemas aprendan y se adapten de forma autónoma, se ha logrado optimizar procesos, reducir tiempos de inactividad y mejorar la eficiencia operativa del software.
+
+
+## Referencias
+
+- [1] Amazon Web Services, Inc. ¿Qué es el aprendizaje por refuerzo?. Última modificación en 2024.
+[https://aws.amazon.com](https://aws.amazon.com/es/what-is/reinforcement-learning/)
+
+- [2] Rantanen, Oula. Artificial Intelligence in Software Maintenance. Master's thesis, LUT University, 2021. [https://lutpub.lut.fi](https://lutpub.lut.fi/handle/10024/163419)
+
+- [3] Spyro-Soft. What Is Software Maintenance and Why It Is Essential. Consultado el 18 de agosto de 2024. [https://spyro-soft.com](https://spyro-soft.com/blog/managed-services/what-is-software-maintenance-and-why-it-is-essential)
+
+- [4] Sutton, Richard S., y Andrew G. Barto. Reinforcement Learning: An Introduction. 2ª ed. Cambridge, MA: MIT Press, 2018.
+
+
+\End{multicols}
+
+\medskip
+
+\HRule
+
+\medskip

@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1581898201624.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "3001539646",
+    "id" : "DE224871",
+    "lastKnownWriteTime" : 1581899896,
+    "last_content_update" : 1581899896567,
+    "path" : "C:/UnidadEPS/20200216-EdicionPreliminar/04_bfuentes.Rmd",
+    "project_path" : "04_bfuentes.Rmd",
+    "properties" : {
+        "cursorPosition" : "72,52",
+        "scrollLine" : "62"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 10,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_markdown"
+}

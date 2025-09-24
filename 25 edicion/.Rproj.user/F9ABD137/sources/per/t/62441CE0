@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1581900080813.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "904455168",
+    "id" : "62441CE0",
+    "lastKnownWriteTime" : 1581900274,
+    "last_content_update" : 1581900274470,
+    "path" : "C:/UnidadEPS/20200216-EdicionPreliminar/07_rherrera.Rmd",
+    "project_path" : "07_rherrera.Rmd",
+    "properties" : {
+        "cursorPosition" : "61,0",
+        "scrollLine" : "54"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 13,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_markdown"
+}

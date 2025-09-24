@@ -1,0 +1,41 @@
+book_filename: DecimoNovenaEdicion-RevistaDigital
+delete_merged_file: true
+language:
+  label:
+    fig: 'Figura '
+    tab: 'Tabla '
+    eq: 'Ecuación '
+    thm: 'Teorema '
+    lem: 'Lema '
+    def: 'Definición '
+    cor: 'Corolario '
+    prp: 'Proposición '
+    exm: 'Ejemplo '
+    exr: 'Ejercicio '
+    proof: 'Demostración. '
+    remark: 'Nota: '
+    solution: 'Solución. '
+  ui:
+    chapter_name: "Artículo "
+#rmd_files: "index.Rmd"
+rmd_files:  [ "index.Rmd"
+   ,"00_preface.Rmd"
+   ,"02_pareja46.Rmd"
+   ,"03_pareja52.Rmd"
+   ,"04_pareja69.Rmd"
+   ,"05_pareja72.Rmd"
+   ,"17_DraAndrino.Rmd"
+   ,"06_pareja56.Rmd"
+   ,"07_pareja35.Rmd"
+   ,"08_pareja51.Rmd"
+   ,"09_pareja58.Rmd"
+   ,"19_MMendez.Rmd"
+   ,"10_pareja9.Rmd"
+   ,"11_pareja34.Rmd"
+   ,"12_pareja70.Rmd"
+   ,"18_DrVivas.Rmd"
+   ,"13_pareja1.Rmd"
+   ,"14_pareja30.Rmd"
+   ,"15_pareja38.Rmd"
+   ,"16_pareja67.Rmd"
+   ]

@@ -1,0 +1,47 @@
+book_filename: VigesimaSegundaEdicion-RevistaDigital
+delete_merged_file: true
+language:
+  label:
+    fig: 'Figura '
+    tab: 'Tabla '
+    eq: 'Ecuación '
+    thm: 'Teorema '
+    lem: 'Lema '
+    def: 'Definición '
+    cor: 'Corolario '
+    prp: 'Proposición '
+    exm: 'Ejemplo '
+    exr: 'Ejercicio '
+    proof: 'Demostración. '
+    remark: 'Nota: '
+    solution: 'Solución. '
+  ui:
+  chapter_name: "Artículo"
+rmd_files:  [ "index.Rmd"
+   ,"00_preface.Rmd"
+   ,"01_pareja02.Rmd"
+   ,"02_pareja22.Rmd"
+   ,"03_pareja23.Rmd"
+   ,"04_pareja43.Rmd"
+   ,"05_pareja44.Rmd"
+
+   
+   ,"06_pareja09.Rmd"
+   ,"07_pareja10.Rmd"
+   ,"08_pareja11.Rmd"
+   ,"09_pareja48.Rmd"
+   ,"10_pareja49.Rmd"
+   
+   ,"11_luisMontengreo.Rmd"
+   ,"12_PedroTzoc.Rmd"
+   ,"13_pareja12.Rmd"
+   ,"14_pareja14.Rmd"
+   ,"15_pareja34.Rmd"
+   
+   ,"16_GladysSiliazar.Rmd"
+   ,"17_pareja19.Rmd"
+   ,"18_pareja21.Rmd"
+   ,"19_pareja46.Rmd"
+   ,"20_pareja52.Rmd"
+
+   ]

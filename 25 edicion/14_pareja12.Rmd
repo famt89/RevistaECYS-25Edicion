@@ -1,0 +1,142 @@
+---
+title: "Más Allá del Ciclo de Vida: Un Análisis de Modelos de Desarrollo de Software Efectivos"
+author: "Marco Alexander de León Hernández y Dayana Alejandra Reyes Rodríguez"
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# Más Allá del Ciclo de Vida: Un Análisis de Modelos de Desarrollo de Software Efectivos {#pareja12 }
+
+
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("autores/pareja12_01.png")
+```
+
+```{r include= FALSE}
+b_text01 <- 'retroalimentación'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text01 <- 'retroalimen- \
+    tación'
+}
+
+```
+
+\Begin{multicols}{2}
+
+__*Palabras clave:*__ Modelos de Desarrollo de Software, Ciclo de Vida del Software, Metodologías Ágiles, Eficiencia en Desarrollo, Innovación en Ingeniería de Software, Comparativa de Modelos.
+
+## Introducción
+
+Actualmente, en el campo de la ingeniería de software, el desarrollo de diferentes modelos ha sido fundamental para todo tipo de industrias. Estos modelos reflejan el constante cambio en las expectativas del mercado. Existen diversos enfoques, y cada equipo puede gestionar sus objetivos, ofreciendo soluciones sólidas adaptadas a sus necesidades. 
+
+Con el tiempo, se ha cuestionado la efectividad de algunos modelos de software. Aunque muchos no satisfacían completamente a los usuarios, han logrado adaptarse a escenarios específicos. A lo largo de esta sección, se mostrarán los diferentes tipos de modelos, destacando su adaptabilidad y cómo mejoran la eficiencia en el desarrollo de software. 
+
+## Artículo
+
+Un modelo de desarrollo de software describe los pasos para el ciclo de vida de un proyecto. A continuación, se presentan los cinco principales modelos de software:
+
+__1. Modelo ágil__
+
+El desarrollo ágil se enfoca en la satisfacción del cliente y la adaptabilidad, con entregas en ciclos cortos. Este modelo reduce costos y tiempo de desarrollo, utilizando herramientas como Scrum, Kanban y Programación Extrema (XP).  
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp12_01.jpg')
+```
+\figcaption{Modelo de desarrollo ágil. Fuente: https://goo.su/VzmeVZx}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Modelo de desarrollo ágil.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp12_01.jpg')
+```
+\minipageendpart
+\End{flushleft}
+
+__2. Modelo de desarrollo en cascada__
+
+El modelo en cascada sigue un enfoque lineal y secuencial. Cada fase debe completarse antes de pasar a la siguiente, lo que facilita la gestión y comunicación entre cliente y equipo de desarrollo.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp12_02.png')
+```
+\figcaption{Modelo de desarrollo en cascada. Fuente: https://goo.su/gt2T}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Modelo de desarrollo en cascada.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp12_02.png')
+```
+\minipageendpart
+\End{flushleft}
+
+__3. Modelo de desarrollo iterativo e incremental__
+
+Este modelo añade y mejora funcionalidades a través de ciclos repetidos, lo que permite `r b_text01` constante y facilita la incorporación de cambios.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp12_03.png')
+```
+\figcaption{Modelo de desarrollo iterativo e incremental. Fuente: https://goo.su/Pecj}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Modelo de desarrollo iterativo e incremental.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp12_03.png')
+```
+\minipageendpart
+\End{flushleft}
+
+__4. Modelo de desarrollo de prototipos__
+
+Se basa en la creación de prototipos para obtener retroalimentación rápida, lo que permite ajustar el proyecto según los requisitos del usuario.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="80%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp12_04.jpg')
+```
+\figcaption{Modelo de desarrollo de prototipos. Fuente: https://goo.su/SwWqizF}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Modelo de desarrollo de prototipos.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp12_04.jpg')
+```
+\minipageendpart
+\End{flushleft}
+
+__5. Modelo de desarrollo espiral__
+
+Este modelo combina enfoques iterativos con un análisis de riesgos continuo, lo que lo hace ideal para proyectos complejos con requisitos cambiantes.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="75%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp12_05.jpg')
+```
+\figcaption{Modelo de desarrollo espiral. Fuente: https://goo.su/Fd4gm/}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Modelo de desarrollo espiral.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp12_05.jpg')
+```
+\minipageendpart
+\End{flushleft}
+
+
+## Conclusiones
+
+Los modelos de desarrollo de software han evolucionado para adaptarse a las demandas del mercado, siendo útiles en diversas industrias y permitiendo a los equipos desarrollar estrategias eficientes en distintos proyectos. Cada modelo ofrece un enfoque único, lo que permite a las organizaciones elegir el más adecuado para cumplir con los objetivos
+específicos de cada proyecto. Esto mejora la eficiencia, reduce los riesgos y garantiza que se cumplan las expectativas del cliente. La flexibilidad de estos modelos también permite ajustarse a los cambios en los requisitos, asegurando un mayor control sobre el proceso de desarrollo. No existe un modelo universal para todos los proyectos; cada enfoque debe seleccionarse según las necesidades particulares del mismo. 
+
+## Referencias
+
+- [1] Corvo, Helmut Sy. 2020. “Modelo espiral: historia, características, etapas, ejemplo”. Lifeder. el 13 de febrero de 2020. [https://www.lifeder.com](https://www.lifeder.com/modelo-espiral/)
+
+- [2] “Desarrollo iterativo e incremental”. 2008. Proyectos Ágiles. el 27 de septiembre de 2008. [https://goo.su/HgNVlPV](https://goo.su/HgNVlPV)
+
+- [3] “El modelo en cascada: desarrollo secuencial de software”. 2019. IONOS Digital Guide. IONOS. el 11 de marzo de 2019. [https://goo.su/gt2T](https://goo.su/gt2T)
+
+- [4] Rootstack. s/f. “Los 7 mejores modelos de desarrollo de software: ¿cuál elegir?”.
+Rootstack. [https://rootstack.com](https://rootstack.com/es/blog/los-7-mejores-modelos-de-desarrollo-de-software-cual-elegir)
+
+
+\End{multicols}

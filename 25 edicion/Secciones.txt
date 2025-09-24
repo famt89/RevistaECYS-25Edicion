@@ -1,0 +1,71 @@
+---------------PORTADA------------------------------INICIO LINEA 318
+
+\includepdf{images/cover.pdf}
+
+\AddEverypageHook{%
+\ifthenelse{\value{page}<5}%
+{\ifthenelse{\isodd{\value{page}}}%
+  	{\backgroundsetup{scale=1, color=white, opacity=1, angle=0, contents={\includegraphics[width=\paperwidth,height=\paperheight]{latex/background_numberimpar.pdf}}}}%
+  	{\backgroundsetup{scale=1, color=white, opacity=1, angle=0, contents={\includegraphics[width=\paperwidth,height=\paperheight]{latex/background_numberpar.pdf}}}}%
+}{}%
+\BgMaterial}
+
+
+---------------SECCION 1-----------------------------adrian LINEA 363
+
+%%%%%% SECCION 1 
+\includepdf{images/seccion1.pdf}
+
+\AddEverypageHook{%
+\ifthenelse{\value{page}<17}%
+{\ifthenelse{\isodd{\value{page}}}%
+  	{\backgroundsetup{scale=1, color=white, opacity=1, angle=0, contents={\includegraphics[width=\paperwidth,height=\paperheight]{latex/background_numberimpar.pdf}}}}%
+  	{\backgroundsetup{scale=1, color=white, opacity=1, angle=0, contents={\includegraphics[width=\paperwidth,height=\paperheight]{latex/background_numberpar.pdf}}}}%
+}{}%
+\BgMaterial}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+---------------SECCION 2------------------------------chaac LINEA 856
+
+%%%%%% SECCION 2 
+\includepdf{images/seccion2.pdf}
+
+\AddEverypageHook{%
+\ifthenelse{\value{page}<27}%
+{\ifthenelse{\isodd{\value{page}}}%
+  	{\backgroundsetup{scale=1, color=white, opacity=1, angle=0, contents={\includegraphics[width=\paperwidth,height=\paperheight]{latex/background_numberimpar.pdf}}}}%
+  	{\backgroundsetup{scale=1, color=white, opacity=1, angle=0, contents={\includegraphics[width=\paperwidth,height=\paperheight]{latex/background_numberpar.pdf}}}}%
+}{}%
+\BgMaterial}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+---------------SECCION 3-----------------------------victor LINEA 1254
+
+%%%%%% SECCION 3
+\includepdf{images/seccion3.pdf}
+
+\AddEverypageHook{%
+\ifthenelse{\value{page}<37}%
+{\ifthenelse{\isodd{\value{page}}}%
+  	{\backgroundsetup{scale=1, color=white, opacity=1, angle=0, contents={\includegraphics[width=\paperwidth,height=\paperheight]{latex/background_numberimpar.pdf}}}}%
+  	{\backgroundsetup{scale=1, color=white, opacity=1, angle=0, contents={\includegraphics[width=\paperwidth,height=\paperheight]{latex/background_numberpar.pdf}}}}%
+}{}%
+\BgMaterial}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+--------------SECCION 4------------------------------ricardo LINEA 1628
+
+%%%%%% SECCION 4
+\includepdf{images/seccion4.pdf}
+
+\AddEverypageHook{%
+\ifthenelse{\value{page}<50}%
+{\ifthenelse{\isodd{\value{page}}}%
+  	{\backgroundsetup{scale=1, color=white, opacity=1, angle=0, contents={\includegraphics[width=\paperwidth,height=\paperheight]{latex/background_numberimpar.pdf}}}}%
+  	{\backgroundsetup{scale=1, color=white, opacity=1, angle=0, contents={\includegraphics[width=\paperwidth,height=\paperheight]{latex/background_numberpar.pdf}}}}%
+}{}%
+\BgMaterial}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%

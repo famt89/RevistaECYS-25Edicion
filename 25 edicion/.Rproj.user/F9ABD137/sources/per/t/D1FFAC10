@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1566708093403.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "1851906691",
+    "id" : "D1FFAC10",
+    "lastKnownWriteTime" : 1566712781,
+    "last_content_update" : 1566712781520,
+    "path" : "C:/UnidadEPS/20200216-EdicionPreliminar/01_unidadeps.Rmd",
+    "project_path" : "01_unidadeps.Rmd",
+    "properties" : {
+        "cursorPosition" : "168,0",
+        "scrollLine" : "156"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_markdown"
+}

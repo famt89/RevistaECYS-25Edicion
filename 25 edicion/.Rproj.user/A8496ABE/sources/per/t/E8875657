@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1599830631695.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "3057497442",
+    "id" : "E8875657",
+    "lastKnownWriteTime" : 1599877591,
+    "last_content_update" : 1599877591593,
+    "path" : "~/Tesis7-2019/Revista_EPS_SegundaEdicion/20200808-SegundaEdicion/05_rherrera.Rmd",
+    "project_path" : "05_rherrera.Rmd",
+    "properties" : {
+        "cursorPosition" : "187,172",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 7,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_markdown"
+}

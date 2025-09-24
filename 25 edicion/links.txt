@@ -1,0 +1,9 @@
+----------------------------------------INICIO LINEA 89
+
+\hypersetup{unicode=true,
+            pdftitle={Revista digital de la escuela de ingeniería en Ciencias y Sistemas},
+            pdfauthor={Escuela Ingenieria en Ciencias y Sistemas},
+            pdfborder={0 0 0},
+            breaklinks=true,
+	  linkcolor=black,
+	  urlcolor=gray}

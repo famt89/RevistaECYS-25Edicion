@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1635562507738.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "2342397184",
+    "id" : "86F1E48F",
+    "lastKnownWriteTime" : 1635564527,
+    "last_content_update" : 1635564528032,
+    "path" : "~/EPS Actual/Revista ECYS/revista/19 edicion/18_DrVivas.Rmd",
+    "project_path" : "18_DrVivas.Rmd",
+    "properties" : {
+        "cursorPosition" : "2,15",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 4,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_markdown"
+}

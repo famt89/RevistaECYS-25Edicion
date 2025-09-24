@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1635564532451.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "2627350327",
+    "id" : "D8F3AC0A",
+    "lastKnownWriteTime" : 1635565454,
+    "last_content_update" : 1635565454705,
+    "path" : "~/EPS Actual/Revista ECYS/revista/19 edicion/17_DraAndrino.Rmd",
+    "project_path" : "17_DraAndrino.Rmd",
+    "properties" : {
+        "cursorPosition" : "17,0",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 7,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_markdown"
+}

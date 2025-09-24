@@ -1,0 +1,13 @@
+{
+    "path" : "~/Tesis7-2019/Revista_EPS_SegundaEdicion/20200808-SegundaEdicion",
+    "sortOrder" : [
+        {
+            "ascending" : false,
+            "columnIndex" : 2
+        },
+        {
+            "ascending" : false,
+            "columnIndex" : 3
+        }
+    ]
+}

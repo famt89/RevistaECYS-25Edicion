@@ -1,0 +1,108 @@
+---
+title: "El Arte de la optimización de código en JavaScript: Técnicas de optimización del motor V8"
+author: "Damián Ignacio Peña Afre y Jonatan Leonel García Arana"
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# El Arte de la optimización de código en JavaScript: Técnicas de optimización del motor V8 {#pareja66}
+
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("autores/pareja66_01.png")
+```
+
+```{r include= FALSE}
+b_text01 <- 'optimización'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text01 <- 'optimiza- \
+    ción'
+}
+
+```
+
+\Begin{multicols}{2}
+
+__*Palabras clave:*__ JavaScript, compiladores, `r b_text01` de código, motor V8.
+
+## Introducción
+
+Hoy en día, JavaScript es el lenguaje que mueve la web tal y como la conocemos, pero su historia no siempre fue tan brillante. Ha evolucionado desde su nacimiento, superando una trayectoria desordenada por la falta de estandarización. El motor V8 de Google Chrome ha sido clave en este proceso además de permitir la ejecución de JavaScript en distintos entornos, más allá de los navegadores.  
+
+JavaScript ha trascendido su origen como un lenguaje de scripting básico. V8 ha incorporado mecanismos avanzados de optimización, lo que lo ha posicionado como un pilar en el ecosistema tecnológico moderno. En este artículo, se desglosan los procesos internos del motor V8, mostrando cómo hace que JavaScript sea tan eficiente y potente.
+
+
+## Artículo
+
+*JavaScript ha tenido una historia caótica, pero ha gozado de una acogida creciente entre los desarrolladores. Desde su prematuro nacimiento en 1995, cuando su desarrollo inicial se completó en tan solo 10 días, JavaScript careció de una especificación formal. Esto provocó que los navegadores de la época, con la urgente necesidad de establecerse como la puerta de entrada al novedoso internet, interpretaran el lenguaje de distintas maneras, etapa conocida hoy como la “Guerra de los Navegadores”* (Rauschmayerm 2012). 
+
+Netscape, el navegador que implementó JavaScript por primera vez, solicitó en 1996 a la organización de estándares ECMA International que creara una especificación, ahora conocida como ECMA-262. Si bien fue publicado dicho estándar, el entorno que rodeaba al lenguaje seguía siendo anárquico, principalmente debido a la reticencia de Microsoft de adoptar la especificación en su navegador Internet Explorer. 
+
+Con el tiempo, la creciente capacidad y eficiencia de los navegadores modernos, especialmente Google Chrome con su motor V8, impulsaron la adopción generalizada del estándar. Estando los navegadores alineados en la misma dirección, se pudieron desarrollar características más robustas, deshaciendo la idea de que JavaScript era un lenguaje sencillo destinado solo para proporcionar interactividad básica a las páginas web. 
+
+V8 es un motor de código abierto para JavaScript y WebAssembly que ha permitido a JavaScript liberarse de su uso reservado para el navegador y ha sido adoptado en entornos de ejecución como Node.js o Deno, donde también se emplea para desarrollar aplicaciones del lado del servidor e incluso de escritorio. 
+
+La compilación es el proceso en el que el código fuente se traduce a una representación equivalente, tradicionalmente incluye varias etapas: análisis léxico, análisis sintáctico, análisis semántico, generación y optimización de código intermedio y generación de código final.JavaScript, aunque se considera un lenguaje interpretado, también involucra un proceso de compilación en el motor V8.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="47%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp66_01.png')
+```
+\figcaption{Arquitectura del motor V8. Fuente: Elaboración propia.}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Arquitectura del motor V8.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp66_01.png')
+```
+\minipageendpart
+\End{flushleft}
+
+V8 primero analiza el texto fuente convirtiéndolo en un árbol de sintaxis abstracta (AST), una representación estructural del programa. El análisis sintáctico comienza con un escáner que procesa una secuencia de caracteres y genera tokens, bloques con significado semántico. Los tokens son consumidos por el parser de V8, que construye el AST. Desde esta etapa inicial se introducen optimizaciones, como la posibilidad de aplazar el parsing de funciones hasta que sean necesarias, técnica conocida como lazy parsing. 
+
+En lugar de ejecutar directamente las instrucciones recorriendo el AST, V8 genera una representación intermedia llamada bytecode *(ver Figura 8.2)*. Bytecode es conjunto de instrucciones que se asemeja al código máquina, pero están diseñadas para ser más flexibles.
+La abstracción de las instrucciones máquina en bytecode facilita la tarea del compilador y da cabida a optimizaciones. Ignition, el intérprete de V8, procesa el bytecode, lo que proporciona portabilidad a JavaScript entre plataformas, ya que el bytecode no depende de una arquitectura específica para su ejecución. 
+
+Si bien la ejecución del bytecode es relativamente eficiente, sigue siendo más lento comparado con el rendimiento de un lenguaje completamente compilado a bajo nivel. Para mejorar el rendimiento, se introduce un paso adicional,la compilación Just-In-Time (JIT). 
+
+El proceso de compilación JIT comienza cuando, en tiempo de ejecución, se detectan partes del bytecode que pueden beneficiarse de la optimización. El proceso de optimización es costoso computacionalmente, por lo V8 estima el posible beneficio comparando el tiempo de ejecución de la versión no optimizada con el que se podría obtener al optimizarla.  
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp66_02.png')
+```
+\figcaption{Bytecode generado por Node.js. Fuente: Elaboración propia.}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Bytecode generado por Node.js.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp66_02.png')
+```
+\minipageendpart
+\End{flushleft}
+
+*El bytecode de las secciones identificadas como optimizables pasa por un proceso de compilación donde se pretende analizar las formas de los objetos. El compilador encargado se llama SparkPlug y es del tipo single-pass, por lo que es extremadamente rápido, si bien las optimizaciones que consigue son simples.* (Swirski 2021). 
+
+*La salida de la compilación de SparkPlug es inyectada en Maglev, un compilador que emplea una representación intermedia basada en la asignación estática de una sola vez (SSA) y gráficos de flujo de control (CFG)* (Verwaest, y otros 2023). 
+
+*Finalmente, la salida de las anteriores etapas llega a TurboFan, el compilador optimizador principal de V8, que utiliza una representación intermedia conocida como Sea of Nodes para realizar optimizaciones agresivas que por último son convertidas a código máquina* (Titzer 2015). 
+
+## Conclusiones
+
+JavaScript ha evolucionado de ser un lenguaje diseñado para añadir interactividad básica en la web a convertirse en una herramienta poderosa y versátil capaz de soportar aplicaciones complejas. El motor V8 fue crucial en la unificación del estándar y en la incorporación de mejoras significativas, como la compilación Just-In-Time (JIT) y técnicas avanzadas de optimización, que permitieron a JavaScript reducir la brecha de rendimiento con los lenguajes
+compilados, asegurando su relevancia en un entorno tecnológico dinámico. Este avance ha consolidado a JavaScript como un pilar en el desarrollo moderno, convirtiéndolo en el lenguaje sobre el cual se han construido imperios digitales enteros. 
+
+## Referencias
+
+- [1] Aho, Alfred V., Monica S. Lam, Ravi Sethi, y Jeffrey D. Ullman. 2008. Compiladores: principios, técnicas y herramientas. Pearson Educación. 
+
+- [2] Rauschmayerm, Axel. 2012. The Past, Present, and Future of JavaScript. O'Reilly Media. 
+
+- [3] Swirski, Leszek. 2021. v8.dev. [https://v8.dev/blog/sparkplug](https://v8.dev/blog/sparkplug)
+
+- [4] Titzer, Ben L. 2015. v8.dev. [https://v8.dev/blog/turbofan-jit](https://v8.dev/blog/turbofan-jit)
+
+- [5] Verwaest, Toon, Leszek Swirski, Victor Gomes, Olivier Flückiger, Darius Mercadier, y Camillo Bruni. 2023. v8.dev. [https://v8.dev/blog/maglev](https://v8.dev/blog/maglev)
+
+\End{multicols}
+
+\medskip
+

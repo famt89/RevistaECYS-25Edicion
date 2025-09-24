@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1647129703137.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "2484800106",
+    "id" : "D001E9F4",
+    "lastKnownWriteTime" : 1634861974,
+    "last_content_update" : 1634861974,
+    "path" : "~/EPS Actual/Revista ECYS/revista/19 edicion/latex/before_body.tex",
+    "project_path" : "latex/before_body.tex",
+    "properties" : {
+        "cursorPosition" : "6,29",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 11,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "tex"
+}

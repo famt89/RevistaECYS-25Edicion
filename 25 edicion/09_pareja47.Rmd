@@ -1,0 +1,114 @@
+---
+title: "Tecnologías emergentes y su impacto en la gestión de recursos"
+author: "Edgardo Andrés Nil Guzmán y José Manuel Ibarra Pirir"
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# Tecnologías emergentes y su impacto en la gestión de recursos {#pareja47 }
+
+
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("autores/pareja47_01.png")
+```
+
+
+\Begin{multicols}{2}
+
+__*Palabras clave:*__ Inteligencia artificial, Cloud Computing, Internet of Things (IoT), Gestión de Recursos.
+
+## Introducción
+
+La era digital ha provocado una transformación radical, impulsando el surgimiento de nuevas tecnologías que redefinen completamente la manera en que las empresas gestionan sus recursos. Los Sistemas de Procesamiento Integrado (SPI) han emergido como una herramienta esencial para optimizar operaciones, mejorar la eficiencia y facilitar decisiones
+basadas en datos.
+
+Entre las tecnologías emergentes, la inteligencia artificial (IA), el Internet de las cosas (IoT) y la computación en la nube están revolucionando la gestión de recursos, permitiendo a las empresas no solo responder a las demandas del mercado con mayor agilidad, sino también prever y adaptarse a futuras tendencias.
+
+
+## Artículo
+Las tecnologías emergentes, como la inteligencia artificial (IA), el Internet de las cosas (IoT) y la computación en la nube, están transformando la manera en que las empresas gestionan sus recursos. No solo automatizan procesos, sino que también proporcionan análisis predictivos y perspectivas basadas en datos que permiten una toma de decisiones más informada. En este contexto, los SPI juegan un rol crucial al integrar estas tecnologías en un único sistema, facilitando una gestión de recursos más eficiente y estratégica.
+
+__El aporte de la IA a los sistemas de procesamiento integrados__
+
+La inteligencia artificial (IA) se ha convertido en una tecnología clave para transformar los sistemas de procesamiento integrado (SPI), mejorando su capacidad para gestionar recursos y optimizar operaciones. Una de sus principales ventajas es la automatización de procesos repetitivos y rutinarios, lo que reduce el margen de error humano. De este modo, los empleados pueden concentrarse en actividades de mayor valor agregado, como la planificación estratégica y la toma de decisiones.
+
+Además, la IA fortalece los SPI mediante análisis predictivos avanzados. Aprovechando grandes volúmenes de datos históricos y actuales, los algoritmos de machine learning pueden anticipar tendencias y comportamientos futuros, facilitando la optimización de la gestión de inventarios y mejorando la eficiencia operativa de las empresas.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp47_01.jpeg')
+```
+\figcaption{Automatización de procesos. Fuente: https://goo.su/UqwUkD}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Automatización de procesos.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp47_01.jpeg')
+```
+\minipageendpart
+\End{flushleft}
+
+__El aporte del IoT a los sistemas de procesamiento integrado__
+
+El Internet de las Cosas (IoT) está transformando la gestión empresarial al conectar dispositivos y sensores que recopilan y analizan datos en tiempo real, lo que mejora significativamente la toma de decisiones y la eficiencia operativa.
+
+Gracias al IoT, las empresas pueden monitorear continuamente sus activos y operaciones, detectando problemas antes de que se conviertan en fallos graves. Además, el IoT habilita el mantenimiento predictivo, anticipando cuándo un equipo necesita reparaciones, lo que reduce el tiempo de inactividad y los costos de reparación.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp47_02.jpeg')
+```
+\figcaption{IoT. Fuente: https://goo.su/MEg6ePW}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="IoT.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp47_02.jpeg')
+```
+\minipageendpart
+\End{flushleft}
+
+__Aporte del Cloud Computing a los sistemas de procesamiento integrado__
+
+La computación en la nube ha revolucionado la gestión de los sistemas de procesamiento integrado (SPI) al ofrecer una infraestructura flexible, escalable y accesible.
+
+Una ventaja clave es la escalabilidad, ya que los SPI en la nube pueden ajustar dinámicamente sus recursos según las necesidades, sin requerir grandes inversiones en hardware. Esto permite a las empresas adaptarse rápidamente a cambios en la demanda o nuevas oportunidades.
+
+Además, la nube facilita el acceso a los SPI desde cualquier lugar, lo que mejora la colaboración entre equipos distribuidos y aumenta la eficiencia, especialmente en entornos de trabajo remoto.
+
+\bigskip
+\bigskip
+\bigskip
+
+## Conclusiones
+
+La integración de tecnologías emergentes como la IA, IOT y la computación en la nube en los Sistemas de Procesamiento Integrado (SPI) está revolucionando la gestión de recursos empresariales. La IA automatiza tareas repetitivas y proporciona análisis predictivos, mejorando la toma de decisiones y optimizando operaciones. El IoT permite el monitoreo en tiempo real y el mantenimiento predictivo, reduciendo costos y minimizando el tiempo de inactividad. Por su parte, la computación en la nube, ofrece escalabilidad, flexibilidad y accesibilidad, permitiendo a las empresas adaptarse rápidamente a las demandas del mercado y fomentar la colaboración en un entorno global. En conjunto, estas tecnologías no solo fortalecen la eficiencia operativa, sino que también posicionan a las empresas para un crecimiento sostenible en un entorno empresarial cada vez más dinámico.
+
+
+## Referencias
+
+```{r include= FALSE}
+b_text01 <- 'Revolution'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text01 <- 'Revolu- \
+    tion'
+}
+
+
+```
+
+- [1] Erl, Thomas, Zaigham Mahmood, y Ricardo Puttini. Cloud Computing: Concepts, Technology & Architecture. Upper Saddle River: Prentice Hall, 2020.
+
+- [2] Klaus Schwab, "The Fourth Industrial `r b_text01`", World Economic Forum, Fecha de consulta: 30 de julio 2024
+[https://www.weforum.org](https://www.weforum.org/about/the-fourth-industrial-revolution-by-klaus-schwab/)
+
+- [3] Miller, Michael. The Internet of Things: How Smart TVs, Smart Cars, Smart Homes, and Smart Cities Are Changing the World. Indianapolis: Que Publishing, 2015. 
+
+
+
+\End{multicols}
+
+\medskip
+
+\HRule
+
+\medskip

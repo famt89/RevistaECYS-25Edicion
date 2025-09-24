@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1647129739461.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "1853969742",
+    "id" : "E97F372D",
+    "lastKnownWriteTime" : 1632881599,
+    "last_content_update" : 1632881599,
+    "path" : "~/EPS Actual/Revista ECYS/revista/19 edicion/latex/template.tex",
+    "project_path" : "latex/template.tex",
+    "properties" : {
+        "cursorPosition" : "77,10",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 12,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "tex"
+}

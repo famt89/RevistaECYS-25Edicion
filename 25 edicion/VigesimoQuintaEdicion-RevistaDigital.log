@@ -1,0 +1,4236 @@
+This is XeTeX, Version 3.141592653-2.6-0.999996 (MiKTeX 24.4) (preloaded format=xelatex 2024.9.17)  15 OCT 2024 18:39
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./VigesimoQuintaEdicion-RevistaDigital.tex
+(VigesimoQuintaEdicion-RevistaDigital.tex
+LaTeX2e <2024-06-01> patch level 2
+L3 programming layer <2024-08-30>
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/base\book.cls
+Document Class: book 2024/02/08 v1.4n Standard LaTeX document class
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/base\bk12.clo
+File: bk12.clo 2024/02/08 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count190
+\c@chapter=\count191
+\c@section=\count192
+\c@subsection=\count193
+\c@subsubsection=\count194
+\c@paragraph=\count195
+\c@subparagraph=\count196
+\c@figure=\count197
+\c@table=\count198
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen141
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty
+Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/lmm/m/it on input line 23.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/lmsy/m/n on input line 24.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 25.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 26.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/lmm/b/it on input line 27.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/lmsy/b/n on input line 28.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 29.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 31.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 32.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/lmr/m/it on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/lmss/bx/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks17
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2024/05/23 v2.17q AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks18
+\ex@=\dimen142
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen143
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count199
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count266
+\leftroot@=\count267
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count268
+\DOTSCASE@=\count269
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box52
+\strutbox@=\box53
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen144
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count270
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count271
+\dotsspace@=\muskip17
+\c@parentequation=\count272
+\dspbrk@lvl=\count273
+\tag@help=\toks19
+\row@=\count274
+\column@=\count275
+\maxfields@=\count276
+\andhelp@=\toks20
+\eqnshift@=\dimen145
+\alignsep@=\dimen146
+\tagshift@=\dimen147
+\tagwidth@=\dimen148
+\totwidth@=\dimen149
+\lineht@=\dimen150
+\@envbody=\toks21
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks22
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/base\fixltx2e.sty
+Package: fixltx2e 2016/12/29 v2.1a fixes to LaTeX (obsolete)
+Applying: [2015/01/01] Old fixltx2e package on input line 46.
+
+
+Package fixltx2e Warning: fixltx2e is not required with releases after 2015
+(fixltx2e)                All fixes are now in the LaTeX kernel.
+(fixltx2e)                See the latexrelease package for details.
+
+Already applied: [0000/00/00] Old fixltx2e package on input line 53.
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/xelatex/mathspec\mathspec.sty
+Package: mathspec 2016/12/22 v0.2b LaTeX Package (Mathematics font selection fo
+r XeLaTeX)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count277
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.sty
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+e.sty
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2024-08-30 L3 programming layer (loader) 
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-xet
+ex.def
+File: l3backend-xetex.def 2024-05-08 L3 backend support: XeTeX
+\g__graphics_track_int=\count278
+\l__pdf_internal_box=\box54
+\g__pdf_backend_annotation_int=\count279
+\g__pdf_backend_link_int=\count280
+))
+Package: xparse 2024-08-16 L3 Experimental document command parser
+)
+Package: fontspec 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTeX
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec-xetex
+.sty
+Package: fontspec-xetex 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count281
+\l__fontspec_language_int=\count282
+\l__fontspec_strnum_int=\count283
+\l__fontspec_tmp_int=\count284
+\l__fontspec_tmpa_int=\count285
+\l__fontspec_tmpb_int=\count286
+\l__fontspec_tmpc_int=\count287
+\l__fontspec_em_int=\count288
+\l__fontspec_emdef_int=\count289
+\l__fontspec_strong_int=\count290
+\l__fontspec_strongdef_int=\count291
+\l__fontspec_tmpa_dim=\dimen151
+\l__fontspec_tmpb_dim=\dimen152
+\l__fontspec_tmpc_dim=\dimen153
+ (C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.cfg))
+) (C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+\XKV@toks=\toks23
+\XKV@tempa@toks=\toks24
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\keyval.tex))
+\XKV@depth=\count292
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+\c@eu@=\count293
+\c@eu@i=\count294
+\c@mkern=\count295
+)
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 0.9291421898514533.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 1.0.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 0.9291421898514533.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 1.0.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 0.9291421898514533.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 1.0.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/B scale = 0.910923764502267.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/B scale = 1.0.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/B scale = 0.910923764502267.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/B scale = 1.0.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/I scale = 0.9291421898514533.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/I scale = 1.0.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/I scale = 0.9291421898514533.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/I scale = 1.0.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/BI scale = 0.910923764502267.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/BI scale = 1.0.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/BI scale = 0.910923764502267.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/BI scale = 1.0.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Corbel(0)' created for font 'Corbel' with
+(fontspec)             options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,Ligatures=TeX,Scale=
+1.0,HyphenChar=None].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[1.0]"Corbel/OT:script=latn;language=dflt;mapping=t
+ex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->s*[1.0]"Corbel/OT:script=latn;language=dflt;+smcp;map
+ping=tex-text;"
+(fontspec)             and font adjustment code:
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.0]"Corbel/B/OT:script=latn;language=dflt;mapping
+=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->s*[1.0]"Corbel/B/OT:script=latn;language=dflt;+smcp;m
+apping=tex-text;"
+(fontspec)             and font adjustment code:
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->s*[1.0]"Corbel/I/OT:script=latn;language=dflt;mapping
+=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->s*[1.0]"Corbel/I/OT:script=latn;language=dflt;+smcp;m
+apping=tex-text;"
+(fontspec)             and font adjustment code:
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[1.0]"Corbel/BI/OT:script=latn;language=dflt;mappin
+g=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->s*[1.0]"Corbel/BI/OT:script=latn;language=dflt;+smcp;
+mapping=tex-text;"
+(fontspec)             and font adjustment code:
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+
+LaTeX Font Info:    Font shape `TU/Corbel(0)/m/n' will be
+(Font)              scaled to size 12.0pt on input line 19.
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 0.9999972587794442.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 0.9999972587794442.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 0.9999972587794442.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/B scale = 0.9803895220869828.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/B scale = 0.9803895220869828.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/I scale = 0.9999972587794442.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/I scale = 0.9999972587794442.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/BI scale = 0.9803895220869828.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/BI scale = 0.9803895220869828.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Corbel(1)' created for font 'Corbel' with
+(fontspec)             options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,Ligatures=TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[0.9999972587794442]"Corbel/OT:script=latn;language
+=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->s*[0.9999972587794442]"Corbel/OT:script=latn;language
+=dflt;+smcp;mapping=tex-text;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[0.9803895220869828]"Corbel/B/OT:script=latn;langua
+ge=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->s*[0.9803895220869828]"Corbel/B/OT:script=latn;langua
+ge=dflt;+smcp;mapping=tex-text;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->s*[0.9999972587794442]"Corbel/I/OT:script=latn;langua
+ge=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->s*[0.9999972587794442]"Corbel/I/OT:script=latn;langua
+ge=dflt;+smcp;mapping=tex-text;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.9803895220869828]"Corbel/BI/OT:script=latn;langu
+age=dflt;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->s*[0.9803895220869828]"Corbel/BI/OT:script=latn;langu
+age=dflt;+smcp;mapping=tex-text;"
+
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 0.9999972587794442.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 0.9999972587794442.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel scale = 0.9999972587794442.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/B scale = 0.9803895220869828.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/B scale = 0.9803895220869828.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/I scale = 0.9999972587794442.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/I scale = 0.9999972587794442.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/BI scale = 0.9803895220869828.
+
+
+Package fontspec Info: 
+(fontspec)             Corbel/BI scale = 0.9803895220869828.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Corbel(2)' created for font 'Corbel' with
+(fontspec)             options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,WordSpace={1,0,0},Hy
+phenChar=None,PunctuationSpace=WordSpace,Mapping=tex-ansi].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[0.9999972587794442]"Corbel/OT:script=latn;language
+=dflt;mapping=tex-ansi;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->s*[0.9999972587794442]"Corbel/OT:script=latn;language
+=dflt;+smcp;mapping=tex-ansi;"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[0.9803895220869828]"Corbel/B/OT:script=latn;langua
+ge=dflt;mapping=tex-ansi;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->s*[0.9803895220869828]"Corbel/B/OT:script=latn;langua
+ge=dflt;+smcp;mapping=tex-ansi;"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->s*[0.9999972587794442]"Corbel/I/OT:script=latn;langua
+ge=dflt;mapping=tex-ansi;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->s*[0.9999972587794442]"Corbel/I/OT:script=latn;langua
+ge=dflt;+smcp;mapping=tex-ansi;"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.9803895220869828]"Corbel/BI/OT:script=latn;langu
+age=dflt;mapping=tex-ansi;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->s*[0.9803895220869828]"Corbel/BI/OT:script=latn;langu
+age=dflt;+smcp;mapping=tex-ansi;"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/05/23 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xetex.def
+File: xetex.def 2022/09/22 v5.0n Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen154
+\Gin@req@width=\dimen155
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen156
+\lightrulewidth=\dimen157
+\cmidrulewidth=\dimen158
+\belowrulesep=\dimen159
+\belowbottomsep=\dimen160
+\aboverulesep=\dimen161
+\abovetopsep=\dimen162
+\cmidrulesep=\dimen163
+\cmidrulekern=\dimen164
+\defaultaddspace=\dimen165
+\@cmidla=\count296
+\@cmidlb=\count297
+\@aboverulesep=\dimen166
+\@belowrulesep=\dimen167
+\@thisruleclass=\count298
+\@lastruleclass=\count299
+\@thisrulewidth=\dimen168
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/tools\multicol.sty
+Package: multicol 2024/05/23 v1.9h multicolumn formatting (FMi)
+\c@tracingmulticols=\count300
+\mult@box=\box55
+\multicol@leftmargin=\dimen169
+\c@unbalance=\count301
+\c@collectmore=\count302
+\doublecol@number=\count303
+\multicoltolerance=\count304
+\multicolpretolerance=\count305
+\full@width=\dimen170
+\page@free=\dimen171
+\premulticols=\dimen172
+\postmulticols=\dimen173
+\multicolsep=\skip54
+\multicolbaselineskip=\skip55
+\partial@page=\box56
+\last@line=\box57
+\mc@boxedresult=\box58
+\maxbalancingoverflow=\dimen174
+\mult@rightbox=\box59
+\mult@grightbox=\box60
+\mult@firstbox=\box61
+\mult@gfirstbox=\box62
+\@tempa=\box63
+\@tempa=\box64
+\@tempa=\box65
+\@tempa=\box66
+\@tempa=\box67
+\@tempa=\box68
+\@tempa=\box69
+\@tempa=\box70
+\@tempa=\box71
+\@tempa=\box72
+\@tempa=\box73
+\@tempa=\box74
+\@tempa=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\c@minrows=\count306
+\c@columnbadness=\count307
+\c@finalcolumnbadness=\count308
+\last@try=\dimen175
+\multicolovershoot=\dimen176
+\multicolundershoot=\dimen177
+\mult@nat@firstbox=\box99
+\colbreak@box=\box100
+\mc@col@check@num=\count309
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/base\doc.sty
+Package: doc 2024/04/26 v3.0p Standard LaTeX documentation package V3 (FMi)
+\c@StandardModuleDepth=\count310
+\guard@level=\count311
+\MacrocodeTopsep=\skip56
+\MacroIndent=\dimen178
+LaTeX Font Info:    Font shape `TU/Corbel(0)/m/n' will be
+(Font)              scaled to size 8.0pt on input line 243.
+\macro@cnt=\count312
+\MacroTopsep=\skip57
+\IndexMin=\dimen179
+\c@IndexColumns=\count313
+\GlossaryMin=\dimen180
+\c@GlossaryColumns=\count314
+\check@sum=\count315
+\bslash@cnt=\count316
+\wrong@table=\toks25
+\c@CodelineNo=\count317
+\@temptokenb=\toks26
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count318
+\float@exts=\toks27
+\float@box=\box101
+\@float@everytoks=\toks28
+\@floatcapt=\box102
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcolorbox.sty
+Package: tcolorbox 2024/07/10 version 6.3.0 text color boxes
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
+sty
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.st
+y
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-common.tex
+\pgfutil@everybye=\toks29
+\pgfutil@tempdima=\dimen181
+\pgfutil@tempdimb=\dimen182
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-latex.def
+\pgfutil@abb=\box103
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
+code.tex
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
+))
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
+sty
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.
+sty
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex
+\pgfkeys@pathtoks=\toks30
+\pgfkeys@temptoks=\toks31
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+libraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks32
+))
+\pgf@x=\dimen183
+\pgf@y=\dimen184
+\pgf@xa=\dimen185
+\pgf@ya=\dimen186
+\pgf@xb=\dimen187
+\pgf@yb=\dimen188
+\pgf@xc=\dimen189
+\pgf@yc=\dimen190
+\pgf@xd=\dimen191
+\pgf@yd=\dimen192
+\w@pgf@writea=\write3
+\r@pgf@reada=\read2
+\c@pgf@counta=\count319
+\c@pgf@countb=\count320
+\c@pgf@countc=\count321
+\c@pgf@countd=\count322
+\t@pgf@toka=\toks33
+\t@pgf@tokb=\toks34
+\t@pgf@tokc=\toks35
+\pgf@sys@id@count=\count323
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
+fg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-xetex.def
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-xetex.def
+File: pgfsys-xetex.def 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-dvipdfmx.def
+File: pgfsys-dvipdfmx.def 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-common-pdf.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+)
+\pgfsys@objnum=\count324
+)))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+ssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count325
+\pgfsyssoftpath@bigbuffer@items=\count326
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+sprotocol.code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2023/11/15 v3.01 LaTeX color extensions (UK)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 274.
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1350.
+Package xcolor Info: Model `RGB' extended on input line 1366.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1368.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1372.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1373.
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+e.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.
+code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
+r.code.tex
+\pgfmath@dimen=\dimen193
+\pgfmath@count=\count327
+\pgfmath@box=\box104
+\pgfmath@toks=\toks36
+\pgfmath@stack@operand=\toks37
+\pgfmath@stack@operation=\toks38
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.basic.code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.trigonometric.code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.random.code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.comparison.code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.base.code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.round.code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.misc.code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.integerarithmetics.code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.
+code.tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
+.code.tex
+\c@pgfmathroundto@lastzeros=\count328
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
+tex)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epoints.code.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen194
+\pgf@picmaxx=\dimen195
+\pgf@picminy=\dimen196
+\pgf@picmaxy=\dimen197
+\pgf@pathminx=\dimen198
+\pgf@pathmaxx=\dimen199
+\pgf@pathminy=\dimen256
+\pgf@pathmaxy=\dimen257
+\pgf@xx=\dimen258
+\pgf@xy=\dimen259
+\pgf@yx=\dimen260
+\pgf@yy=\dimen261
+\pgf@zx=\dimen262
+\pgf@zy=\dimen263
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen264
+\pgf@path@lasty=\dimen265
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathusage.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen266
+\pgf@shorten@start@additional=\dimen267
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+escopes.code.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box105
+\pgf@hbox=\box106
+\pgf@layerbox@main=\box107
+\pgf@picture@serial@count=\count329
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+egraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen268
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransformations.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen269
+\pgf@pt@y=\dimen270
+\pgf@pt@temp=\dimen271
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+equick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eobjects.code.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+earrows.code.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen272
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eshade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen273
+\pgf@sys@shading@range@num=\count330
+\pgf@shadingcount=\count331
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eimage.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eexternal.code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box108
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+elayers.code.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransparency.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epatterns.code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+erdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+shapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box109
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+plot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen274
+\pgf@nodesepend=\dimen275
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
+y
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.s
+ty
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
+code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen276
+\pgffor@skip=\dimen277
+\pgffor@stack=\toks39
+\pgffor@toks=\toks40
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z\tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count332
+\pgfplotmarksize=\dimen278
+)
+\tikz@lastx=\dimen279
+\tikz@lasty=\dimen280
+\tikz@lastxsaved=\dimen281
+\tikz@lastysaved=\dimen282
+\tikz@lastmovetox=\dimen283
+\tikz@lastmovetoy=\dimen284
+\tikzleveldistance=\dimen285
+\tikzsiblingdistance=\dimen286
+\tikz@figbox=\box110
+\tikz@figbox@bg=\box111
+\tikz@tempbox=\box112
+\tikz@tempbox@bg=\box113
+\tikztreelevel=\count333
+\tikznumberofchildren=\count334
+\tikznumberofcurrentchild=\count335
+\tikz@fig@count=\count336
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+matrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count337
+\pgfmatrixcurrentcolumn=\count338
+\pgf@matrix@numberofcolumns=\count339
+)
+\tikz@expandcount=\count340
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/tools\verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks41
+\verbatim@line=\toks42
+\verbatim@in@stream=\read3
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/environ\environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/trimspaces\trimspaces.s
+ty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+\tcb@titlebox=\box114
+\tcb@upperbox=\box115
+\tcb@lowerbox=\box116
+\tcb@phantombox=\box117
+\c@tcbbreakpart=\count341
+\c@tcblayer=\count342
+\c@tcolorbox@number=\count343
+\l__tcobox_tmpa_box=\box118
+\l__tcobox_tmpa_dim=\dimen287
+\tcb@temp=\box119
+\tcb@temp=\box120
+\tcb@temp=\box121
+\tcb@temp=\box122
+) (C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/lipsum\lipsum.sty
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/l3keys2e\l3k
+eys2e.sty
+Package: l3keys2e 2024-08-16 LaTeX2e option processing using LaTeX3 keys
+)
+Package: lipsum 2021-09-20 v2.7 150 paragraphs of Lorem Ipsum dummy text
+\g__lipsum_par_int=\count344
+\l__lipsum_a_int=\count345
+\l__lipsum_b_int=\count346
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/lipsum\lipsum.ltd.tex))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/nonfloat\nonfloat.sty
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pdfpages\pdfpages.sty
+Package: pdfpages 2024/08/20 v0.6b Insert pages of external PDF documents (AM)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
+Package: calc 2023/07/08 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count347
+\calc@Bcount=\count348
+\calc@Adimen=\dimen288
+\calc@Bdimen=\dimen289
+\calc@Askip=\skip58
+\calc@Bskip=\skip59
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count349
+\calc@Cskip=\skip60
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/eso-pic\eso-pic.sty
+Package: eso-pic 2023/05/03 v3.0c eso-pic (RN)
+\ESO@tempdima=\dimen290
+\ESO@tempdimb=\dimen291
+)
+\AM@pagewidth=\dimen292
+\AM@pageheight=\dimen293
+\AM@fboxrule=\dimen294
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pdfpages\ppxetex.def
+File: ppxetex.def 2024/08/20 v0.6b Pdfpages driver for XeTeX (AM)
+)
+\pdfpages@includegraphics@status=\count350
+\AM@pagebox=\box123
+\AM@global@opts=\toks43
+\AM@pagecnt=\count351
+\AM@toc@title=\toks44
+\AM@lof@heading=\toks45
+\c@AM@survey=\count352
+\AM@templatesizebox=\box124
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/background\background.s
+ty
+Package: background 2014/03/04 v2.1 background material
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/everypage\everypage.sty
+Package: everypage 2020/10/17 R2.0b Hooks to run on every page
+
+Package everypage Warning: Functionality similar to this package has recently
+(everypage)                been implemented in LaTeX. This package is now in
+(everypage)                legacy status.
+(everypage)                Please, don't use it in new documents and packages.
+
+
+Package everypage Warning: You appear to be running a version of LaTeX
+(everypage)                providing the new functionality.
+(everypage)                Doing the best to deliver the original `everypage`
+(everypage)                interface on top of it. Strict equivalence is
+(everypage)                not possible, breakage may occur.
+(everypage)                If truly needed, Use `everypage-1x` to force the
+(everypage)                loading of an older code base.
+
+) (C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/tools\afterpage.sty
+Package: afterpage 2023/07/04 v1.08 After-Page Package (DPC)
+\AP@output=\toks46
+\AP@partial=\box125
+\AP@footins=\box126
+)) (C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.st
+y
+Package: titlesec 2023/10/27 v2.16 Sectioning titles
+\ttl@box=\box127
+\beforetitleunit=\skip61
+\aftertitleunit=\skip62
+\ttl@plus=\dimen295
+\ttl@minus=\dimen296
+\ttl@toksa=\toks47
+\titlewidth=\dimen297
+\titlewidthlast=\dimen298
+\titlewidthfirst=\dimen299
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titleps.sty))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/framed\framed.sty
+Package: framed 2011/10/22 v 0.96: framed or shaded text with page breaks
+\OuterFrameSep=\skip63
+\fb@frw=\dimen300
+\fb@frh=\dimen301
+\FrameRule=\dimen302
+\FrameSep=\dimen303
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/upquote\upquote.sty
+Package: upquote 2012/04/19 v1.3 upright-quote and grave-accent glyphs in verba
+tim
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+Package: microtype 2024/03/29 v3.1b Micro-typographical refinements (RS)
+\MT@toks=\toks48
+\MT@tempbox=\box128
+\MT@count=\count353
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1061.
+LaTeX Info: Redefining \leftprotrusion on input line 1062.
+\MT@prot@toks=\toks49
+LaTeX Info: Redefining \rightprotrusion on input line 1081.
+LaTeX Info: Redefining \textls on input line 1392.
+\MT@outer@kern=\dimen304
+LaTeX Info: Redefining \textmicrotypecontext on input line 2013.
+\MT@listname@count=\count354
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-xet
+ex.def
+File: microtype-xetex.def 2024/03/29 v3.1b Definitions specific to xetex (RS)
+LaTeX Info: Redefining \lsstyle on input line 238.
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+File: microtype.cfg 2024/03/29 v3.1b microtype main configuration file (RS)
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count355
+\Gm@cntv=\count356
+\c@Gm@tempcnt=\count357
+\Gm@bindingoffset=\dimen305
+\Gm@wd@mp=\dimen306
+\Gm@odd@mp=\dimen307
+\Gm@even@mp=\dimen308
+\Gm@layoutwidth=\dimen309
+\Gm@layoutheight=\dimen310
+\Gm@layouthoffset=\dimen311
+\Gm@layoutvoffset=\dimen312
+\Gm@dimlist=\toks50
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2024-07-10 v7.01j Hypertext links for LaTeX
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count358
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen313
+\Hy@linkcounter=\count359
+\Hy@pagecounter=\count360
+ (C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2024-07-10 v7.01j Hyperref: PDFDocEncoding definition (HO)
+) (C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count361
+ (C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2024-07-10 v7.01j Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Hyper figures OFF on input line 4157.
+Package hyperref Info: Link nesting OFF on input line 4162.
+Package hyperref Info: Hyper index ON on input line 4165.
+Package hyperref Info: Plain pages OFF on input line 4172.
+Package hyperref Info: Backreferencing OFF on input line 4177.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4424.
+\c@Hy@tempcnt=\count362
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4763.
+\XeTeXLinkMargin=\dimen314
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count363
+\Field@Width=\dimen315
+\Fld@charsize=\dimen316
+Package hyperref Info: Hyper figures OFF on input line 6042.
+Package hyperref Info: Link nesting OFF on input line 6047.
+Package hyperref Info: Hyper index ON on input line 6050.
+Package hyperref Info: backreferencing OFF on input line 6057.
+Package hyperref Info: Link coloring OFF on input line 6062.
+Package hyperref Info: Link coloring with OCG OFF on input line 6067.
+Package hyperref Info: PDF/A mode OFF on input line 6072.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/base\atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count364
+\c@Item=\count365
+\c@Hfootnote=\count366
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hxetex.def
+File: hxetex.def 2024-07-10 v7.01j Hyperref driver for XeTeX
+\pdfm@box=\box129
+\c@Hy@AnnotLevel=\count367
+\HyField@AnnotCount=\count368
+\Fld@listcount=\count369
+\c@bookmark@seq@number=\count370
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/base\atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+)
+\Hy@SectionHShift=\skip64
+)
+Package hyperref Info: Option `unicode' set `true' on input line 95.
+Package hyperref Info: Option `breaklinks' set `true' on input line 95.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\polyglossia
+.sty
+Package: polyglossia 2024/07/15 v2.2 Modern multilingual typesetting with XeLaT
+eX and LuaLaTeX
+\l_xpg_alias_keyvals_int=\count371
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-latex
+.ldf
+File: gloss-latex.ldf polyglossia: module for default language
+))
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-spani
+sh.ldf
+File: gloss-spanish.ldf polyglossia: module for Spanish
+)
+
+Package polyglossia Info: Default language is spanish
+
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty
+Package: natbib 2010/09/13 8.31b (PWD, AO)
+\bibhang=\skip65
+\bibsep=\skip66
+LaTeX Info: Redefining \cite on input line 694.
+\c@NAT@ctr=\count372
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2024-04-26 v4.20 Multi-page Table package (DPC)
+\LTleft=\skip67
+\LTright=\skip68
+\LTpre=\skip69
+\LTpost=\skip70
+\LTchunksize=\count373
+\LTcapwidth=\dimen317
+\LT@head=\box130
+\LT@firsthead=\box131
+\LT@foot=\box132
+\LT@lastfoot=\box133
+\LT@gbox=\box134
+\LT@cols=\count374
+\LT@rows=\count375
+\c@LT@tables=\count376
+\c@LT@chunks=\count377
+\LT@p@ftn=\toks51
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/parskip\parskip.sty
+Package: parskip 2021-03-14 v2.0h non-zero parskip adjustments
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption2.sty
+Package: caption2 2021/01/20 v2.2i Customising captions (AR)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen318
+\captionmargin=\dimen319
+\caption@leftmargin=\dimen320
+\caption@rightmargin=\dimen321
+\caption@width=\dimen322
+\caption@indent=\dimen323
+\caption@parindent=\dimen324
+\caption@hangindent=\dimen325
+Package caption Info: Standard document class detected.
+)
+Package caption2 Info: Running in caption2 v2.0 compatibility mode on input lin
+e 231.
+\captionlinewidth=\dimen326
+\realcaptionwidth=\dimen327
+Package caption2 Info: float package is loaded on input line 335.
+Package caption2 Info: longtable package is loaded on input line 352.
+Package caption2 Info: subfigure package is not loaded on input line 445.
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/tools\indentfirst.sty
+Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2019/06/20 v3.9 Customized lists
+\enitkv@toks@=\toks52
+\labelindent=\skip71
+\enit@outerparindent=\dimen328
+\enit@toks=\toks53
+\enit@inbox=\box135
+\enit@count@id=\count378
+\enitdp@description=\count379
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titletoc.sty
+Package: titletoc 2023/10/27 v2.16 TOC entries
+\ttl@leftsep=\dimen329
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/hypdoc\hypdoc.sty
+Package: hypdoc 2023-10-26 v1.19 Hyper extensions for doc.sty (HO)
+
+
+Package hypdoc Warning: hyperref has been loaded before with option 'hyperindex
+' enabled.
+(hypdoc)                The index will not work properly. on input line 65.
+
+Package hypdoc Info: hyperref has been loaded before with option 'pdfusetitle' 
+disabled. on input line 65.
+Package hyperref Info: Option `colorlinks' set `true' on input line 75.
+Package hyperref Info: Option `plainpages' set `false' on input line 75.
+Package hyperref Info: Option `bookmarksopen' set `true' on input line 75.
+Package hyperref Info: Option `bookmarksnumbered' set `true' on input line 75.
+\c@HD@unique=\count380
+\c@HD@hypercount=\count381
+\HD@helplength=\skip72
+)
+
+LaTeX Warning: Unused global option(s):
+    [Letterpaper].
+
+(VigesimoQuintaEdicion-RevistaDigital.aux)
+\openout1 = `VigesimoQuintaEdicion-RevistaDigital.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 314.
+LaTeX Font Info:    ... okay on input line 314.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 314.
+LaTeX Font Info:    ... okay on input line 314.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 314.
+LaTeX Font Info:    ... okay on input line 314.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 314.
+LaTeX Font Info:    ... okay on input line 314.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 314.
+LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 3
+14.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/base\ts1cmr.fd
+File: ts1cmr.fd 2023/04/13 v2.5m Standard LaTeX font definitions
+)
+LaTeX Font Info:    ... okay on input line 314.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 314.
+LaTeX Font Info:    ... okay on input line 314.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 314.
+LaTeX Font Info:    ... okay on input line 314.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 314.
+LaTeX Font Info:    ... okay on input line 314.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 314.
+LaTeX Font Info:    ... okay on input line 314.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 314.
+LaTeX Font Info:    ... okay on input line 314.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape-nom
+etadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/graphics\lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: dvipdfm (xetex) on input line 98.
+
+))
+LaTeX Info: Redefining \microtypecontext on input line 314.
+Package microtype Info: Applying patch `item' on input line 314.
+Package microtype Info: Applying patch `toc' on input line 314.
+Package microtype Info: Applying patch `eqnum' on input line 314.
+Package microtype Info: Applying patch `footnote' on input line 314.
+Package microtype Info: Applying patch `verbatim' on input line 314.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using protrusion set `basicmath'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of spacing.
+Package microtype Info: No adjustment of kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `Corbel' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: twoside 
+* h-part:(L,W,R)=(36.13498pt, 542.02504pt, 36.13498pt)
+* v-part:(T,H,B)=(65.44133pt, 676.89107pt, 52.63759pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=542.02504pt
+* \textheight=676.89107pt
+* \oddsidemargin=-36.13501pt
+* \evensidemargin=-36.13501pt
+* \topmargin=-38.70245pt
+* \headheight=12.0pt
+* \headsep=19.8738pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=96.0pt
+* \marginparsep=6.0pt
+* \columnsep=12.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemargintrue
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package hyperref Info: Link coloring ON on input line 314.
+(VigesimoQuintaEdicion-RevistaDigital.out)
+(VigesimoQuintaEdicion-RevistaDigital.out)
+\@outlinefile=\write4
+\openout4 = `VigesimoQuintaEdicion-RevistaDigital.out'.
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: End \AtBeginDocument code.
+
+(VigesimoQuintaEdicion-RevistaDigital.hd)
+\HD@savedest@out=\write5
+\openout5 = `VigesimoQuintaEdicion-RevistaDigital.hd'.
+
+File: images/cover.pdf Graphic file (type pdf)
+<use images/cover.pdf>
+File: images/cover.pdf Graphic file (type pdf)
+<use images/cover.pdf>
+File: images/cover.pdf Graphic file (type pdf)
+<use images/cover.pdf, page 1>
+File: images/cover.pdf Graphic file (type pdf)
+<use images/cover.pdf, page 1>
+File: images/cover.pdf Graphic file (type pdf)
+<use images/cover.pdf, page 1>
+File: images/cover.pdf Graphic file (type pdf)
+<use images/cover.pdf, page 1>
+
+
+File: images/cover.pdf Graphic file (type pdf)
+<use images/cover.pdf, page 1>
+[1
+
+
+]
+File: images/organigrama.png Graphic file (type bmp)
+<images/organigrama.png>
+
+
+LaTeX Font Info:    Font shape `TU/Corbel(1)/m/n' will be
+(Font)              scaled to size 12.0pt on input line 352.
+LaTeX Font Info:    Font shape `TU/Corbel(1)/b/n' will be
+(Font)              scaled to size 11.76471pt on input line 352.
+LaTeX Font Info:    Font shape `TU/Corbel(1)/b/sl' in size <12> not available
+(Font)              Font shape `TU/Corbel(1)/b/it' tried instead on input line 
+352.
+LaTeX Font Info:    Font shape `TU/Corbel(1)/b/it' will be
+(Font)              scaled to size 11.76471pt on input line 352.
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[2]
+LaTeX Font Info:    Font shape `TU/Corbel(0)/b/n' will be
+(Font)              scaled to size 12.0pt on input line 352.
+LaTeX Font Info:    Font shape `TU/Corbel(0)/b/n' will be
+(Font)              scaled to size 24.88pt on input line 352.
+File: images/editorial.png Graphic file (type bmp)
+<images/editorial.png>
+
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[3
+
+] (VigesimoQuintaEdicion-RevistaDigital.toc
+LaTeX Font Info:    Font shape `TU/Corbel(0)/m/it' will be
+(Font)              scaled to size 12.0pt on input line 2.
+)
+\tf@toc=\write6
+\openout6 = `VigesimoQuintaEdicion-RevistaDigital.toc'.
+
+File: images/seccion1.pdf Graphic file (type pdf)
+<use images/seccion1.pdf>
+File: images/seccion1.pdf Graphic file (type pdf)
+<use images/seccion1.pdf>
+File: images/seccion1.pdf Graphic file (type pdf)
+<use images/seccion1.pdf, page 1>
+File: images/seccion1.pdf Graphic file (type pdf)
+<use images/seccion1.pdf, page 1>
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[4
+
+]
+File: images/seccion1.pdf Graphic file (type pdf)
+<use images/seccion1.pdf, page 1>
+File: images/seccion1.pdf Graphic file (type pdf)
+<use images/seccion1.pdf, page 1>
+
+
+File: images/seccion1.pdf Graphic file (type pdf)
+<use images/seccion1.pdf, page 1>
+[5
+
+]
+Artículo 1.
+LaTeX Font Info:    Font shape `TU/Corbel(0)/b/n' will be
+(Font)              scaled to size 6.0pt on input line 375.
+File: autores/pareja00_adrian.png Graphic file (type bmp)
+<autores/pareja00_adrian.png>
+LaTeX Font Info:    Font shape `TU/Corbel(0)/b/it' will be
+(Font)              scaled to size 12.0pt on input line 381.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 3
+81.
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd
+File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-LatinModer
+nRoman.cfg
+File: mt-LatinModernRoman.cfg 2021/02/21 v1.1 microtype config. file: Latin Mod
+ern Roman (RS)
+)
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 3
+81.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
+File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
+381.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
+File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
+381.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
+File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <12> on input line 381.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <8> on input line 381.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 381.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 381
+.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 381
+.
+
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+(C:\Users\famt_\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+LaTeX Font Info:    Font shape `TU/Corbel(0)/m/n' will be
+(Font)              scaled to size 17.28pt on input line 384.
+LaTeX Font Info:    Font shape `TU/Corbel(0)/b/n' will be
+(Font)              scaled to size 17.28pt on input line 384.
+
+Overfull \hbox (4.48944pt too wide) in paragraph at lines 390--391
+[]\TU/Corbel(1)/m/n/12 Esta diversidad de experiencias me ha proporcionado
+ []
+
+
+Underfull \hbox (badness 7851) in paragraph at lines 390--391
+\TU/Corbel(1)/m/n/12 en tecnología y disfruto colaborar con personas.
+ []
+
+
+Underfull \hbox (badness 5203) in paragraph at lines 394--395
+[]\TU/Corbel(1)/m/n/12 Estudié Ingeniería de Sistemas y he explorado
+ []
+
+
+Underfull \hbox (badness 6575) in paragraph at lines 398--399
+\TU/Corbel(1)/m/n/12 a otros que lo utilicen para colaborar, organizar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 398--399
+\TU/Corbel(1)/m/n/12 de aprendizaje y networking, lo que impacta
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 402--403
+\TU/Corbel(1)/m/n/12 oferta y su eficacia para acelerar prototipos y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 404--405
+[]\TU/Corbel(1)/m/n/12 Recientemente, me he enfocado en machine
+ []
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[6
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 414--415
+[]\TU/Corbel(1)/m/n/12 Considero que la inteligencia artificial es una
+ []
+
+
+Underfull \hbox (badness 6316) in paragraph at lines 414--415
+\TU/Corbel(1)/m/n/12 lo reemplaza. Mejora la productividad y permite
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 414--415
+\TU/Corbel(1)/m/n/12 a tareas repetitivas, podemos centrarnos en lo
+ []
+
+
+Underfull \hbox (badness 8113) in paragraph at lines 418--419
+\TU/Corbel(1)/m/n/12 hacer predicciones a través de modelos. Dentro
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 418--419
+\TU/Corbel(1)/m/n/12 de machine learning, las redes neuronales, que
+ []
+
+
+Underfull \hbox (badness 5726) in paragraph at lines 418--419
+\TU/Corbel(1)/m/n/12 simulan de manera básica el funcionamiento del
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 420--421
+\TU/Corbel(1)/m/n/12 hasta alrededor de 2010, cuando se mejoraron
+ []
+
+
+Underfull \hbox (badness 5446) in paragraph at lines 422--423
+\TU/Corbel(1)/m/n/12 (en la que estamos ahora), la general (a la que
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 426--427
+\TU/Corbel(1)/m/n/12 disponibles en el momento, basándome en mis
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 426--427
+\TU/Corbel(1)/m/n/12 conocimientos, por muchos años di clases de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 426--427
+\TU/Corbel(1)/m/n/12 estructuras de datos, compiladores y sistemas
+ []
+
+
+Underfull \hbox (badness 6758) in paragraph at lines 428--429
+\TU/Corbel(1)/m/n/12 como Kotlin o Ruby tienen limitaciones en este
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 436--437
+\TU/Corbel(1)/m/n/12 de ciencia de datos compuestos por ingenieros
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 440--441
+[]\TU/Corbel(1)/m/n/12 La limpieza de datos es crucial y a menudo
+ []
+
+
+Underfull \hbox (badness 7133) in paragraph at lines 444--445
+\TU/Corbel(1)/m/n/12 tener más profesionales en este campo, aunque
+ []
+
+
+Underfull \hbox (badness 6284) in paragraph at lines 444--445
+\TU/Corbel(1)/m/n/12 en nuestro país. La universidad pública presenta
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[7]
+Underfull \hbox (badness 10000) in paragraph at lines 448--449
+\TU/Corbel(1)/m/n/12 es importante aprender los conceptos básicos y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 448--449
+\TU/Corbel(1)/m/n/12 son excelentes puntos de partida. En resumen,
+ []
+
+
+Underfull \hbox (badness 7415) in paragraph at lines 452--453
+\TU/Corbel(1)/m/n/12 artificial en los últimos años, especialmente con
+ []
+
+
+Underfull \hbox (badness 5563) in paragraph at lines 456--457
+[]\TU/Corbel(1)/m/n/12 Es crucial que este proceso sea continuo, con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 456--457
+\TU/Corbel(1)/m/n/12 lo hará la evolución técnica, sino que también
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 456--457
+\TU/Corbel(1)/m/n/12 necesitamos un desarrollo humano que permita
+ []
+
+
+Underfull \hbox (badness 5970) in paragraph at lines 460--461
+\TU/Corbel(1)/m/n/12 aplicar lo aprendido en la práctica. Actualmente,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 462--463
+\TU/Corbel(1)/m/n/12 Todos debemos entender la inteligencia artificial
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 464--465
+[]\TU/Corbel(1)/m/n/12 Mi mensaje final es un llamado a la acción:
+ []
+
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[8]
+Artículo 2.
+File: autores/pareja21_01.png Graphic file (type bmp)
+<autores/pareja21_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 481--482
+[]\TU/Corbel(0)/b/it/12 Palabras clave: \TU/Corbel(1)/m/n/12 Inteligencia artif
+icial, Machine
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 486--487
+[]\TU/Corbel(1)/m/n/12 La Inteligencia Artificial (IA) se puede definir
+ []
+
+
+Underfull \hbox (badness 5217) in paragraph at lines 486--487
+\TU/Corbel(1)/m/n/12 las capacidades cognitivas de un humano. Posee
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 486--487
+\TU/Corbel(1)/m/n/12 dos subcampos: Machine Learning (ML), el cual
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 486--487
+\TU/Corbel(1)/m/n/12 busca adaptarse automáticamente a situaciones
+ []
+
+
+Underfull \hbox (badness 6625) in paragraph at lines 488--489
+\TU/Corbel(1)/m/n/12 modelar abstracciones de alto nivel, permitiendo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 493--494
+\TU/Corbel(1)/m/n/12 desarrollar tecnologías y métodos que permitan
+ []
+
+
+Underfull \hbox (badness 5787) in paragraph at lines 504--505
+[]\TU/Corbel(1)/m/n/12 La etapa de la detección consiste en localizar
+ []
+
+File: imagenes_articulos/sp21_01.jpg Graphic file (type bmp)
+<imagenes_articulos/sp21_01.jpg>
+LaTeX Font Info:    Font shape `TU/Corbel(0)/m/n' will be
+(Font)              scaled to size 10.0pt on input line 513.
+
+Underfull \hbox (badness 10000) in paragraph at lines 513--513
+[]|\TU/Corbel(0)/m/n/10 Figura 2.1: []Modelo para detección de cáncer.  Fuente:
+
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[9
+
+]
+File: imagenes_articulos/sp21_02.png Graphic file (type bmp)
+<imagenes_articulos/sp21_02.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 547--549
+\TU/Corbel(1)/m/n/12 llamado MIA entrenado para detectar síntomas
+ []
+
+File: imagenes_articulos/sp21_03.jpg Graphic file (type bmp)
+<imagenes_articulos/sp21_03.jpg>
+
+Underfull \hbox (badness 10000) in paragraph at lines 555--555
+[]|\TU/Corbel(0)/m/n/10 Figura 2.3: []Clasificación de imágenes con MIA. Fuente
+:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 563--564
+\TU/Corbel(1)/m/n/12 avanzados se encuentran), realizar predicciones
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 570--572
+[]\TU/Corbel(1)/m/n/12 [1] Bhinder, B., Element, O, Gilvary, C. y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 570--572
+\TU/Corbel(1)/m/n/12 Research And Precision Medicine”. Cancer
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 572--575
+\TU/Corbel(1)/m/n/12 In Cancer Imaging: Clinical Challenges And
+ []
+
+
+Overfull \vbox (10.9953pt too high) has occurred while \output is active []
+
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[10]
+Artículo 3.
+File: autores/pareja62_01.png Graphic file (type bmp)
+<autores/pareja62_01.png>
+
+Underfull \hbox (badness 7907) in paragraph at lines 598--599
+[]\TU/Corbel(1)/m/n/12 Actualmente nos encontramos presenciando el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 598--599
+\TU/Corbel(1)/m/n/12 en nuestras actividades cotidianas desde darnos
+ []
+
+
+Underfull \hbox (badness 5288) in paragraph at lines 598--599
+\TU/Corbel(1)/m/n/12 uso de la inteligencia artificial es la creación de
+ []
+
+
+Overfull \hbox (0.67021pt too wide) in paragraph at lines 607--608
+\TU/Corbel(1)/m/n/12 inteligencia artificial en estos asistentes para aumentar
+ []
+
+
+Underfull \hbox (badness 5696) in paragraph at lines 607--608
+\TU/Corbel(1)/m/n/12 conectados a la red wifi que el asistente puede
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 609--610
+[]\TU/Corbel(1)/m/n/12 La ventaja de un asistente móvil está en su
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 609--610
+\TU/Corbel(1)/m/n/12 organizar nuestro día de una mejor manera e
+ []
+
+File: imagenes_articulos/sp62_01.png Graphic file (type bmp)
+<imagenes_articulos/sp62_01.png>
+
+Underfull \hbox (badness 5008) in paragraph at lines 623--624
+\TU/Corbel(1)/m/n/12 virtuales con base en Apple, observamos que se
+ []
+
+
+Underfull \hbox (badness 5446) in paragraph at lines 623--624
+\TU/Corbel(1)/m/n/12 ha estado trabajando fuertemente en integrar la
+ []
+
+
+Underfull \hbox (badness 6428) in paragraph at lines 623--624
+\TU/Corbel(1)/m/n/12 Intelligence. Esta nueva tecnología permitirá una
+ []
+
+
+Underfull \hbox (badness 6364) in paragraph at lines 628--629
+\TU/Corbel(1)/m/n/12 medida a las crecientes preocupaciones sobre la
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[11
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 630--631
+\TU/Corbel(1)/m/n/12 en Microsoft Copilot nos facilita y nos brinda
+ []
+
+
+Underfull \hbox (badness 6188) in paragraph at lines 635--637
+\TU/Corbel(1)/m/n/12 tareas cotidianas como lo pueden ser el control
+ []
+
+
+Underfull \hbox (badness 5260) in paragraph at lines 635--637
+\TU/Corbel(1)/m/n/12 de vida de sus usuarios. Conforme la tecnología
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--637
+\TU/Corbel(1)/m/n/12 más eficaces y personalizables, permitiendo que
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--637
+\TU/Corbel(1)/m/n/12 necesidades específicas. Como se destacó en el
+ []
+
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[12]
+Artículo 4.
+File: autores/pareja43_01.png Graphic file (type bmp)
+<autores/pareja43_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 666--667
+\TU/Corbel(1)/m/n/12 Artificial, Algoritmos de aprendizaje automático,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 671--672
+\TU/Corbel(1)/m/n/12 transformación es impulsada por herramientas y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 673--675
+\TU/Corbel(1)/m/n/12 y plataformas clave que están impulsando esta
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 673--675
+\TU/Corbel(1)/m/n/12 puedan aprovechar estas tecnologías, creando
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 679--681
+\TU/Corbel(1)/m/n/12 las necesidades de diferentes empresas, hasta
+ []
+
+File: imagenes_articulos/sp43_01.png Graphic file (type bmp)
+<imagenes_articulos/sp43_01.png>
+
+Underfull \hbox (badness 6332) in paragraph at lines 696--698
+\TU/Corbel(1)/m/n/12 dades y mejoras para facilitar el desarrollo y la
+ []
+
+
+Underfull \hbox (badness 7704) in paragraph at lines 699--701
+[]\TU/Corbel(1)/m/n/12 Una de las más comunes es Scikit-learn, una
+ []
+
+
+Underfull \hbox (badness 5607) in paragraph at lines 699--701
+\TU/Corbel(1)/m/n/12 una amplia gama de algoritmos que permiten a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 706--708
+[]\TU/Corbel(0)/b/n/12 TensorFlow: \TU/Corbel(1)/m/n/12 Es una librería de códi
+go libre
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 706--708
+\TU/Corbel(1)/m/n/12 diseñada para construir y entrenar redes
+ []
+
+
+Underfull \hbox (badness 5022) in paragraph at lines 718--719
+\TU/Corbel(1)/m/n/12 Microsoft Azure ofrece una amplia gama de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 718--719
+\TU/Corbel(1)/m/n/12 servicios y herramientas para el desarrollo
+ []
+
+
+Underfull \hbox (badness 5490) in paragraph at lines 718--719
+\TU/Corbel(1)/m/n/12 de soluciones de inteligencia artificial, desde
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[13
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 726--727
+\TU/Corbel(1)/m/n/12 datos, mejorando la privacidad y seguridad. La
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 731--733
+[]\TU/Corbel(1)/m/n/12 Las herramientas y plataformas de inteligencia
+ []
+
+
+Underfull \hbox (badness 5008) in paragraph at lines 731--733
+\TU/Corbel(1)/m/n/12 y entrenar modelos de aprendizaje automático y
+ []
+
+
+Overfull \hbox (1.14738pt too wide) in paragraph at lines 747--750
+[]\TU/Corbel(1)/m/n/12 [4] Ramírez, Lorena. “Herramientas y aplicaciones
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 747--750
+\TU/Corbel(1)/m/n/12 IEBS School (blog). 6 de febrero de 2024.
+ []
+
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[14]
+Artículo 5.
+File: autores/pareja65_01.png Graphic file (type bmp)
+<autores/pareja65_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 768--769
+[]\TU/Corbel(0)/b/it/12 Palabras clave: \TU/Corbel(1)/m/n/12 Fraudes, Inteligen
+cia artificial,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 773--775
+[]\TU/Corbel(1)/m/n/12 En Guatemala es muy escuchado en redes
+ []
+
+
+Underfull \hbox (badness 5533) in paragraph at lines 773--775
+\TU/Corbel(1)/m/n/12 sociales o medios de comunicación un problema
+ []
+
+
+Underfull \hbox (badness 5504) in paragraph at lines 773--775
+\TU/Corbel(1)/m/n/12 fraudes y anomalías dentro del sector financiero.
+ []
+
+
+Underfull \hbox (badness 5345) in paragraph at lines 773--775
+\TU/Corbel(1)/m/n/12 tecnologías de última generación, como lo es la
+ []
+
+
+Underfull \hbox (badness 7486) in paragraph at lines 773--775
+\TU/Corbel(1)/m/n/12 inteligencia artificial, para que tanto la industria
+ []
+
+
+Underfull \hbox (badness 6944) in paragraph at lines 773--775
+\TU/Corbel(1)/m/n/12 financiera como la población en general puedan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 776--777
+\TU/Corbel(1)/m/n/12 que proporciona herramientas avanzadas para
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 776--777
+\TU/Corbel(1)/m/n/12 implementar algunos modelos de detección de
+ []
+
+
+Underfull \hbox (badness 5475) in paragraph at lines 776--777
+\TU/Corbel(1)/m/n/12 tecnología puede ayudar a resolver un problema
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 785--787
+[]\TU/Corbel(1)/m/n/12 Entre los países que han implementado esta
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 785--787
+\TU/Corbel(1)/m/n/12 herramienta ha sido particularmente beneficioso
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 785--787
+\TU/Corbel(1)/m/n/12 debido a su capacidad para procesar grandes
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 792--795
+[]\TU/Corbel(0)/b/n/12 Redes neuronales recurrentes (RNN): \TU/Corbel(1)/m/n/12
+ para
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 792--795
+\TU/Corbel(1)/m/n/12 nes e identificar patrones secuenciales que
+ []
+
+
+Underfull \hbox (badness 6445) in paragraph at lines 795--796
+\TU/Corbel(1)/m/n/12 el procesamiento de imágenes. Las CNN se
+ []
+
+
+Underfull \hbox (badness 6141) in paragraph at lines 795--796
+\TU/Corbel(1)/m/n/12 tabulares de transacciones, mejorando así la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 798--799
+[]\TU/Corbel(1)/m/n/12 Uno de los bancos más grandes del mundo,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 802--803
+\TU/Corbel(1)/m/n/12 aún enfrenta muchos desafíos. En los últimos
+ []
+
+
+Underfull \hbox (badness 5331) in paragraph at lines 802--803
+\TU/Corbel(1)/m/n/12 años, ha habido un aumento significativo en los
+ []
+
+
+Underfull \hbox (badness 7777) in paragraph at lines 813--814
+\TU/Corbel(1)/m/n/12 (RNN) y redes neuronales convolucionales (CNN)
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 813--814
+\TU/Corbel(1)/m/n/12 para detectar patrones anómalos y actividades
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[15
+
+]
+Overfull \hbox (1.77959pt too wide) in paragraph at lines 822--824
+[]\TU/Corbel(1)/m/n/12 Uno de esos sectores donde se puede aprovechar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 830--832
+[]\TU/Corbel(1)/m/n/12 La implementación de PyTorch en el sector
+ []
+
+
+Overfull \hbox (6.06252pt too wide) in paragraph at lines 846--847
+\TU/Corbel(1)/m/n/12 documentation,2023, [][]$[][][][][] [] [] [] [][][][][][][
+] [] [][][][] [] [][][][][][]$[][] 
+ []
+
+File: images/seccion2.pdf Graphic file (type pdf)
+<use images/seccion2.pdf>
+File: images/seccion2.pdf Graphic file (type pdf)
+<use images/seccion2.pdf>
+File: images/seccion2.pdf Graphic file (type pdf)
+<use images/seccion2.pdf, page 1>
+File: images/seccion2.pdf Graphic file (type pdf)
+<use images/seccion2.pdf, page 1>
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[16]
+File: images/seccion2.pdf Graphic file (type pdf)
+<use images/seccion2.pdf, page 1>
+File: images/seccion2.pdf Graphic file (type pdf)
+<use images/seccion2.pdf, page 1>
+
+
+File: images/seccion2.pdf Graphic file (type pdf)
+<use images/seccion2.pdf, page 1>
+[17
+
+]
+Artículo 6.
+File: autores/pareja00_chaac.png Graphic file (type bmp)
+<autores/pareja00_chaac.png>
+
+Overfull \hbox (2.09882pt too wide) in paragraph at lines 877--878
+[]\TU/Corbel(0)/b/n/12 ¿Qué es el Rally Interdepartamental de Innovación
+ []
+
+
+Overfull \hbox (4.72072pt too wide) in paragraph at lines 879--880
+\TU/Corbel(1)/m/n/12 comunitarios mediante tecnologías 4.0, principalmente
+ []
+
+
+Underfull \hbox (badness 5331) in paragraph at lines 883--884
+\TU/Corbel(1)/m/n/12 sociales. Habían participado anteriormente en un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 883--884
+\TU/Corbel(1)/m/n/12 Estuardo fue contactado por SENACYT, lo que
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 883--884
+\TU/Corbel(1)/m/n/12 también contribuyó a su conocimiento sobre la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 887--888
+\TU/Corbel(1)/m/n/12 la presentación de un prototipo y su viabilidad,
+ []
+
+
+Underfull \hbox (badness 6910) in paragraph at lines 891--892
+\TU/Corbel(1)/m/n/12 lo que resulta gratificante al poder contribuir al
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 893--894
+[]\TU/Corbel(0)/b/n/12 ¿Qué criterios se toman en cuenta para su
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 897--898
+\TU/Corbel(1)/m/n/12 y premiación son la funcionalidad, dedicación y
+ []
+
+
+Underfull \hbox (badness 6927) in paragraph at lines 901--902
+\TU/Corbel(1)/m/n/12 sobre el trabajo interdisciplinario. En su primera
+ []
+
+
+Underfull \hbox (badness 7203) in paragraph at lines 901--902
+\TU/Corbel(1)/m/n/12 participación, su grupo fue único en contar con
+ []
+
+
+Underfull \hbox (badness 7832) in paragraph at lines 901--902
+\TU/Corbel(1)/m/n/12 estudiantes de diferentes áreas, como ingeniería
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 905--906
+\TU/Corbel(1)/m/n/12 a comunidades pequeñas para optimizar ciertas
+ []
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[18
+
+]
+Overfull \hbox (4.36134pt too wide) in paragraph at lines 907--908
+[]\TU/Corbel(1)/m/n/12 Durante el desarrollo, el equipo enfrentó limitaciones
+ []
+
+
+Underfull \hbox (badness 8056) in paragraph at lines 913--914
+[]\TU/Corbel(1)/m/n/12 Francisco explica que el equipo se enfocó en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 913--914
+\TU/Corbel(1)/m/n/12 que han causado muchas pérdidas humanas y
+ []
+
+
+Underfull \hbox (badness 5592) in paragraph at lines 921--922
+[]\TU/Corbel(1)/m/n/12 El equipo comenzó utilizando Orange Pi, pero
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 923--924
+[]\TU/Corbel(1)/m/n/12 En cuanto al hardware, además del Orange
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 925--926
+[]\TU/Corbel(1)/m/n/12 El equipo analizó variables como la humedad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 929--930
+[]\TU/Corbel(0)/b/n/12 ¿Qué oportunidades y fortalezas le ven al
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 931--932
+[]\TU/Corbel(1)/m/n/12 El proyecto se destaca por su originalidad y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 931--932
+\TU/Corbel(1)/m/n/12 costosos que miden variables similares. Su bajo
+ []
+
+
+Underfull \hbox (badness 6252) in paragraph at lines 931--932
+\TU/Corbel(1)/m/n/12 enfocándose en el valor social en lugar de solo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 933--934
+[]\TU/Corbel(1)/m/n/12 Se identifican oportunidades de investigación
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 937--938
+\TU/Corbel(1)/m/n/12 similares en Guatemala, lo que representa una
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[19]
+Underfull \hbox (badness 7064) in paragraph at lines 943--944
+[]\TU/Corbel(1)/m/n/12 Fernanda añade que es crucial contar con un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 943--944
+\TU/Corbel(1)/m/n/12 fondo de apoyo para estos proyectos, ya que
+ []
+
+
+Underfull \hbox (badness 7613) in paragraph at lines 943--944
+\TU/Corbel(1)/m/n/12 los estudiantes a menudo enfrentan limitaciones
+ []
+
+
+Overfull \hbox (1.70624pt too wide) in paragraph at lines 947--948
+[]\TU/Corbel(1)/m/n/12 Estuardo enfatiza la importancia de no desmotivarse
+ []
+
+
+Underfull \hbox (badness 5622) in paragraph at lines 947--948
+\TU/Corbel(1)/m/n/12 ante la falta de conocimiento, ya que se puede
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 952--953
+\TU/Corbel(1)/m/n/12 lo que potencia el resultado final. Destaca la
+ []
+
+File: imagenes_articulos/spchaac_01.jpg Graphic file (type bmp)
+<imagenes_articulos/spchaac_01.jpg>
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[20]
+Artículo 7.
+File: autores/pareja66_01.png Graphic file (type bmp)
+<autores/pareja66_01.png>
+
+Underfull \hbox (badness 6063) in paragraph at lines 986--987
+\TU/Corbel(1)/m/n/12 por la falta de estandarización. El motor V8 de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 988--989
+[]\TU/Corbel(1)/m/n/12 JavaScript ha trascendido su origen como un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 988--989
+\TU/Corbel(1)/m/n/12 lenguaje de scripting básico. V8 ha incorporado
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 988--989
+\TU/Corbel(1)/m/n/12 mecanismos avanzados de optimización, lo que
+ []
+
+
+Overfull \hbox (5.51163pt too wide) in paragraph at lines 993--994
+\TU/Corbel(0)/m/it/12 gozado de una acogida creciente entre los desarrolladores
+.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 995--996
+\TU/Corbel(1)/m/n/12 especificación, ahora conocida como ECMA-262.
+ []
+
+
+Underfull \hbox (badness 5008) in paragraph at lines 995--996
+\TU/Corbel(1)/m/n/12 Si bien fue publicado dicho estándar, el entorno
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 997--998
+\TU/Corbel(1)/m/n/12 alineados en la misma dirección, se pudieron
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 999--1000
+\TU/Corbel(1)/m/n/12 y WebAssembly que ha permitido a JavaScript
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1001--1002
+\TU/Corbel(1)/m/n/12 análisis sintáctico, análisis semántico, generación
+ []
+
+File: imagenes_articulos/sp66_01.png Graphic file (type bmp)
+<imagenes_articulos/sp66_01.png>
+
+Overfull \hbox (4.26288pt too wide) in paragraph at lines 1012--1013
+\TU/Corbel(1)/m/n/12 un árbol de sintaxis abstracta (AST), una representación
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1012--1013
+\TU/Corbel(1)/m/n/12 estructural del programa. El análisis sintáctico
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[21
+
+]
+Overfull \hbox (2.16806pt too wide) in paragraph at lines 1014--1016
+\TU/Corbel(1)/m/n/12 intermedia llamada bytecode \TU/Corbel(0)/m/it/12 (ver Fig
+ura 8.2)\TU/Corbel(1)/m/n/12 . Bytecode
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1014--1016
+\TU/Corbel(1)/m/n/12 es conjunto de instrucciones que se asemeja al
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1017--1018
+\TU/Corbel(1)/m/n/12 el rendimiento de un lenguaje completamente
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1017--1018
+\TU/Corbel(1)/m/n/12 se introduce un paso adicional,la compilación
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1019--1020
+\TU/Corbel(1)/m/n/12 de optimización es costoso computacionalmente,
+ []
+
+File: imagenes_articulos/sp66_02.png Graphic file (type bmp)
+<imagenes_articulos/sp66_02.png>
+
+Underfull \hbox (badness 5847) in paragraph at lines 1030--1031
+[]\TU/Corbel(0)/m/it/12 El bytecode de las secciones identificadas como
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1032--1033
+[]\TU/Corbel(0)/m/it/12 La salida de la compilación de SparkPlug es
+ []
+
+
+Underfull \hbox (badness 5878) in paragraph at lines 1032--1033
+\TU/Corbel(0)/m/it/12 representación intermedia basada en la asignación
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1034--1035
+\TU/Corbel(0)/m/it/12 como Sea of Nodes para realizar optimizaciones
+ []
+
+
+Underfull \hbox (badness 5147) in paragraph at lines 1039--1041
+[]\TU/Corbel(1)/m/n/12 JavaScript ha evolucionado de ser un lenguaje
+ []
+
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[22]
+Artículo 8.
+File: autores/pareja47_01.png Graphic file (type bmp)
+<autores/pareja47_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1069--1070
+[]\TU/Corbel(0)/b/it/12 Palabras clave: \TU/Corbel(1)/m/n/12 Inteligencia artif
+icial, Cloud
+ []
+
+
+Underfull \hbox (badness 7963) in paragraph at lines 1069--1070
+\TU/Corbel(1)/m/n/12 Computing, Internet of Things (IoT), Gestión de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1074--1076
+\TU/Corbel(1)/m/n/12 radical, impulsando el surgimiento de nuevas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1074--1076
+\TU/Corbel(1)/m/n/12 Sistemas de Procesamiento Integrado (SPI) han
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1074--1076
+\TU/Corbel(1)/m/n/12 emergido como una herramienta esencial para
+ []
+
+
+Underfull \hbox (badness 6316) in paragraph at lines 1077--1078
+\TU/Corbel(1)/m/n/12 artificial (IA), el Internet de las cosas (IoT) y la
+ []
+
+
+Underfull \hbox (badness 5359) in paragraph at lines 1077--1078
+\TU/Corbel(1)/m/n/12 computación en la nube están revolucionando la
+ []
+
+
+Underfull \hbox (badness 6316) in paragraph at lines 1082--1083
+\TU/Corbel(1)/m/n/12 artificial (IA), el Internet de las cosas (IoT) y la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1082--1083
+\TU/Corbel(1)/m/n/12 proporcionan análisis predictivos y perspectivas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1082--1083
+\TU/Corbel(1)/m/n/12 basadas en datos que permiten una toma de
+ []
+
+
+Underfull \hbox (badness 8113) in paragraph at lines 1086--1087
+\TU/Corbel(1)/m/n/12 de procesamiento integrado (SPI), mejorando su
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1086--1087
+\TU/Corbel(1)/m/n/12 capacidad para gestionar recursos y optimizar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1086--1087
+\TU/Corbel(1)/m/n/12 de mayor valor agregado, como la planificación
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1088--1089
+\TU/Corbel(1)/m/n/12 predictivos avanzados. Aprovechando grandes
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1088--1089
+\TU/Corbel(1)/m/n/12 volúmenes de datos históricos y actuales, los
+ []
+
+
+Underfull \hbox (badness 5954) in paragraph at lines 1088--1089
+\TU/Corbel(1)/m/n/12 algoritmos de machine learning pueden anticipar
+ []
+
+File: imagenes_articulos/sp47_01.jpeg Graphic file (type bmp)
+<imagenes_articulos/sp47_01.jpeg>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1094--1094
+[]|\TU/Corbel(0)/m/n/10 Figura 8.1: []Automatización de procesos. Fuente:
+ []
+
+File: imagenes_articulos/sp47_02.jpeg Graphic file (type bmp)
+<imagenes_articulos/sp47_02.jpeg>
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[23
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 1120--1121
+[]\TU/Corbel(1)/m/n/12 Además, la nube facilita el acceso a los SPI
+ []
+
+
+Underfull \hbox (badness 6316) in paragraph at lines 1129--1130
+\TU/Corbel(1)/m/n/12 mejorando la toma de decisiones y optimizando
+ []
+
+
+Underfull \hbox (badness 7740) in paragraph at lines 1129--1130
+\TU/Corbel(1)/m/n/12 la computación en la nube, ofrece escalabilidad,
+ []
+
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[24]
+Artículo 9.
+File: autores/pareja08_01.png Graphic file (type bmp)
+<autores/pareja08_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1165--1166
+[]\TU/Corbel(1)/m/n/12 La era DevOps es ahora, vivimos en mundo
+ []
+
+
+Underfull \hbox (badness 6725) in paragraph at lines 1167--1168
+[]\TU/Corbel(1)/m/n/12 A continuación haremos un pequeño recorrido
+ []
+
+
+Underfull \hbox (badness 5203) in paragraph at lines 1167--1168
+\TU/Corbel(1)/m/n/12 DevOps, para resaltar su importancia en el ciclo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1178--1180
+\TU/Corbel(1)/m/n/12 de requerimientos funcionales. Las pruebas de
+ []
+
+
+Underfull \hbox (badness 7907) in paragraph at lines 1187--1188
+\TU/Corbel(0)/m/it/12 continua (CD), optimiza la integración del trabajo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1187--1188
+\TU/Corbel(0)/m/it/12 de múltiples desarrolladores en un solo producto
+ []
+
+
+Underfull \hbox (badness 6842) in paragraph at lines 1187--1188
+\TU/Corbel(0)/m/it/12 de manera eficiente y precisa. En el contexto de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1187--1188
+\TU/Corbel(0)/m/it/12 centralizado para el trabajo y herramientas de
+ []
+
+
+Overfull \hbox (5.01288pt too wide) in paragraph at lines 1191--1192
+[]\TU/Corbel(1)/m/n/12 DevOps combina el desarrollo (Dev) y las operaciones
+ []
+
+
+Underfull \hbox (badness 5711) in paragraph at lines 1191--1192
+\TU/Corbel(1)/m/n/12 equipos de desarrollo de software y operaciones
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1191--1192
+\TU/Corbel(1)/m/n/12 iterativa. Las pruebas unitarias y de integración
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1191--1192
+\TU/Corbel(1)/m/n/12 son una parte importante del ciclo DevOps de
+ []
+
+File: imagenes_articulos/sp08_01.png Graphic file (type bmp)
+<imagenes_articulos/sp08_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1197--1197
+[]|\TU/Corbel(0)/m/n/10 Figura 9.1: []Esquema de DevOps. Fuente:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1204--1205
+[]\TU/Corbel(1)/m/n/12 La era DevOps nos ha traído un cambio de
+ []
+
+
+Underfull \hbox (badness 5431) in paragraph at lines 1204--1205
+\TU/Corbel(1)/m/n/12 calidad, siempre y cuando el proyecto esté bien
+ []
+
+
+Underfull \hbox (badness 5607) in paragraph at lines 1204--1205
+\TU/Corbel(1)/m/n/12 definido. Esto ha impactado a los ambientes de
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[25
+
+]
+File: imagenes_articulos/sp08_02.png Graphic file (type bmp)
+<imagenes_articulos/sp08_02.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1215--1216
+\TU/Corbel(1)/m/n/12 nuestra opinión, Jest es un framework bastante
+ []
+
+
+Underfull \hbox (badness 5316) in paragraph at lines 1226--1228
+\TU/Corbel(1)/m/n/12 las pruebas para que así, podamos utilizarlas en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1226--1228
+\TU/Corbel(1)/m/n/12 de manera aislada y tardía, lo que afectaba al
+ []
+
+
+Underfull \hbox (badness 6047) in paragraph at lines 1234--1237
+\TU/Corbel(1)/m/n/12 Confiable.” Última modificación julio 7, 2023.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1239--1242
+[]\TU/Corbel(1)/m/n/12 [3] “¿Qué son las pruebas unitarias?”. AWS.
+ []
+
+
+Underfull \hbox (badness 7308) in paragraph at lines 1242--1244
+\TU/Corbel(1)/m/n/12 es y cómo implementarlo.” Marzo 24, 2021.
+ []
+
+
+Overfull \hbox (4.42575pt too wide) in paragraph at lines 1244--1245
+[]\TU/Corbel(1)/m/n/12 [5] What is DevOps? (2022, febrero 10). Gitlab.com;
+ []
+
+File: images/seccion3.pdf Graphic file (type pdf)
+<use images/seccion3.pdf>
+File: images/seccion3.pdf Graphic file (type pdf)
+<use images/seccion3.pdf>
+File: images/seccion3.pdf Graphic file (type pdf)
+<use images/seccion3.pdf, page 1>
+File: images/seccion3.pdf Graphic file (type pdf)
+<use images/seccion3.pdf, page 1>
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[26]
+File: images/seccion3.pdf Graphic file (type pdf)
+<use images/seccion3.pdf, page 1>
+File: images/seccion3.pdf Graphic file (type pdf)
+<use images/seccion3.pdf, page 1>
+
+
+File: images/seccion3.pdf Graphic file (type pdf)
+<use images/seccion3.pdf, page 1>
+[27
+
+]
+Artículo 10.
+File: autores/pareja00_victor.png Graphic file (type bmp)
+<autores/pareja00_victor.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1280--1281
+[]\TU/Corbel(1)/m/n/12 Me defino como un obrero del código con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1280--1281
+\TU/Corbel(1)/m/n/12 15 años de experiencia como desarrollador de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1280--1281
+\TU/Corbel(1)/m/n/12 profesor universitario y consultor para sectores
+ []
+
+
+Underfull \hbox (badness 6396) in paragraph at lines 1280--1281
+\TU/Corbel(1)/m/n/12 como banca, telecomunicaciones y gobierno. Me
+ []
+
+
+Underfull \hbox (badness 6944) in paragraph at lines 1280--1281
+\TU/Corbel(1)/m/n/12 que fomentan comunidades de desarrolladores y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1284--1285
+\TU/Corbel(1)/m/n/12 de 2012 a 2014, regresé a Guatemala y junto
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1284--1285
+\TU/Corbel(1)/m/n/12 a mi socio, Luis Pedro Estrada, expandimos el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1284--1285
+\TU/Corbel(1)/m/n/12 negocio para incluir tercerización de recursos,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1284--1285
+\TU/Corbel(1)/m/n/12 capacitaciones y representación de productos,
+ []
+
+
+Underfull \hbox (badness 7099) in paragraph at lines 1284--1285
+\TU/Corbel(1)/m/n/12 siempre alineados con la demanda del mercado.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1284--1285
+\TU/Corbel(1)/m/n/12 Nabenik, que significa \TU/Corbel(0)/m/it/12 “conocimiento
+” \TU/Corbel(1)/m/n/12 y \TU/Corbel(0)/m/it/12 “viento”
+ []
+
+
+Underfull \hbox (badness 6842) in paragraph at lines 1286--1287
+[]\TU/Corbel(0)/b/n/12 ¿Cuál fue su principal motivación para crear
+ []
+
+
+Underfull \hbox (badness 6625) in paragraph at lines 1288--1289
+\TU/Corbel(1)/m/n/12 en un contexto donde había poco desarrollo en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1288--1289
+\TU/Corbel(1)/m/n/12 permitiéndonos crecer y delegar funciones. Sin
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1292--1293
+\TU/Corbel(1)/m/n/12 y eficientes. A diferencia de principios de los
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1292--1293
+\TU/Corbel(1)/m/n/12 2000, hoy las aplicaciones están diseñadas para
+ []
+
+
+Underfull \hbox (badness 7415) in paragraph at lines 1292--1293
+\TU/Corbel(1)/m/n/12 establece cuatro características esenciales: deben
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1296--1297
+[]\TU/Corbel(1)/m/n/12 Es importante distinguir entre una aplicación
+ []
+
+
+Underfull \hbox (badness 7030) in paragraph at lines 1296--1297
+\TU/Corbel(1)/m/n/12 solicitudes sin bloquear el sistema. Aunque esto
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1296--1297
+\TU/Corbel(1)/m/n/12 resuelve muchos problemas de concurrencia, su
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1307--1308
+[]\TU/Corbel(1)/m/n/12 Recomiendo dos estrategias para manejar la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1307--1308
+\TU/Corbel(1)/m/n/12 programación reactiva: primero, aprovechar las
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1307--1308
+\TU/Corbel(1)/m/n/12 que ofrecen estructuras para gestionar callbacks
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1307--1308
+\TU/Corbel(1)/m/n/12 eficientemente, como las corrutinas en Kotlin y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1307--1308
+\TU/Corbel(1)/m/n/12 las facilidades de los lenguajes, usar bibliotecas
+ []
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[28
+
+]
+Underfull \hbox (badness 6157) in paragraph at lines 1315--1316
+\TU/Corbel(1)/m/n/12 grandes se introduce un bus de comunicación y
+ []
+
+
+Underfull \hbox (badness 8132) in paragraph at lines 1315--1316
+\TU/Corbel(1)/m/n/12 patrones más complejos. Dos patrones comunes
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1317--1318
+\TU/Corbel(0)/b/n/12 que utilizan programación reactiva y enfoques
+ []
+
+
+Underfull \hbox (badness 7796) in paragraph at lines 1323--1324
+\TU/Corbel(0)/b/n/12 simplifican el proceso, dado su potencial para
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1327--1328
+\TU/Corbel(1)/m/n/12 un paradigma de programación coherente entre
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1335--1337
+\TU/Corbel(1)/m/n/12 rrencia se refiere a la ejecución de hilos y su
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1335--1337
+\TU/Corbel(1)/m/n/12 coordinación, a menudo enseñada a través de
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[29]
+Underfull \hbox (badness 10000) in paragraph at lines 1338--1339
+\TU/Corbel(1)/m/n/12 manejar múltiples hilos para diversas tareas. La
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1340--1341
+[]\TU/Corbel(0)/b/n/12 ¿Cuáles son las principales dificultades en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1340--1341
+\TU/Corbel(0)/b/n/12 el mantenimiento de aplicaciones reactivas en
+ []
+
+
+Underfull \hbox (badness 5316) in paragraph at lines 1342--1345
+\TU/Corbel(1)/m/n/12 envejecen, la falta de tipado en lenguajes como
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1346--1347
+[]\TU/Corbel(0)/b/n/12 ¿Se puede simplificar el mantenimiento de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1348--1349
+\TU/Corbel(1)/m/n/12 opciones como corrutinas (por ejemplo, en Go),
+ []
+
+
+Underfull \hbox (badness 6910) in paragraph at lines 1348--1349
+\TU/Corbel(1)/m/n/12 constantemente; por ejemplo, los virtual threads
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1354--1356
+[]\TU/Corbel(1)/m/n/12 Los desarrolladores modernos deben ir más
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1354--1356
+\TU/Corbel(1)/m/n/12 allá de simplemente aprender a programar. Es
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1357--1359
+[]\TU/Corbel(1)/m/n/12 El panorama actual es mucho más complejo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1357--1359
+\TU/Corbel(1)/m/n/12 que hace una década. Por ello, se recomienda
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1357--1359
+\TU/Corbel(1)/m/n/12 especializarse en una tecnología, pero también
+ []
+
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[30]
+Artículo 11.
+File: autores/pareja11_01.png Graphic file (type bmp)
+<autores/pareja11_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1375--1376
+[]\TU/Corbel(0)/b/it/12 Palabras clave: \TU/Corbel(1)/m/n/12 Proyectos, Gestión
+, Software,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1382--1384
+\TU/Corbel(1)/m/n/12 avances de la tecnología digital, la gestión de
+ []
+
+
+Underfull \hbox (badness 6927) in paragraph at lines 1388--1389
+[]\TU/Corbel(0)/b/n/12 La evolución de la gestión de proyectos de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1392--1393
+[]\TU/Corbel(1)/m/n/12 Con la complejidad creciente de los sistemas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1392--1393
+\TU/Corbel(1)/m/n/12 informáticos, se evidenció la necesidad de la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1394--1395
+[]\TU/Corbel(0)/b/n/12 Herramientas destacadas para impulsar y
+ []
+
+File: imagenes_articulos/sp11_01.png Graphic file (type bmp)
+<imagenes_articulos/sp11_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1406--1408
+[]\TU/Corbel(1)/m/n/12 Destacan actualmente aquellas herramientas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1406--1408
+\TU/Corbel(1)/m/n/12 software. Dependerá del objetivo final de cada
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1406--1408
+\TU/Corbel(1)/m/n/12 actualmente, se pueden mencionar herramientas
+ []
+
+
+Underfull \hbox (badness 5711) in paragraph at lines 1411--1412
+\TU/Corbel(1)/m/n/12 y responsabilidad. Por último, también facilita la
+ []
+
+
+Underfull \hbox (badness 7851) in paragraph at lines 1411--1412
+\TU/Corbel(1)/m/n/12 de estos cambios se deben a que los procesos
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[31
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 1416--1418
+[]\TU/Corbel(1)/m/n/12 La evolución de la gestión de proyectos de
+ []
+
+
+Underfull \hbox (badness 5607) in paragraph at lines 1416--1418
+\TU/Corbel(1)/m/n/12 necesidades cambiantes de la humanidad. Desde
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1416--1418
+\TU/Corbel(1)/m/n/12 individuos seleccionen aquellas herramientas que
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1424--1426
+[]\TU/Corbel(1)/m/n/12 [1] Casallas, Rubby.“¿Aún en Crisis? Algunos
+ []
+
+
+Underfull \hbox (badness 5681) in paragraph at lines 1426--1428
+[]\TU/Corbel(1)/m/n/12 [2] Cawley, Conor. “6 Ways Technology Has
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1430--1432
+[]\TU/Corbel(1)/m/n/12 [4] Virtual Space. “7 Important Criteria for
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1430--1432
+\TU/Corbel(1)/m/n/12 de 2022. Acceso el 3 de agosto de 2024.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1434--1435
+[]\TU/Corbel(1)/m/n/12 [6] Wallace, William. (2014). “Gestión de
+ []
+
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[32]
+Artículo 12.
+File: autores/pareja33_01.png Graphic file (type bmp)
+<autores/pareja33_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1452--1453
+[]\TU/Corbel(0)/b/it/12 Palabras clave: \TU/Corbel(1)/m/n/12 Software de Requer
+imientos,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1457--1458
+[]\TU/Corbel(1)/m/n/12 Conforme los años pasan, la globalización y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1457--1458
+\TU/Corbel(1)/m/n/12 y el desarrollo de proyectos de alta calidad se
+ []
+
+
+Underfull \hbox (badness 6300) in paragraph at lines 1459--1460
+[]\TU/Corbel(1)/m/n/12 La inteligencia artificial y más específicamente
+ []
+
+
+Underfull \hbox (badness 7777) in paragraph at lines 1459--1460
+\TU/Corbel(1)/m/n/12 ayuda para el análisis de todas las fases de la
+ []
+
+
+Underfull \hbox (badness 6910) in paragraph at lines 1466--1467
+\TU/Corbel(1)/m/n/12 inadecuada, pruebas insuficientes, problemas con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1475--1477
+[]\TU/Corbel(1)/m/n/12 De esto llegan a surgir requisitos ambiguos,
+ []
+
+
+Underfull \hbox (badness 5388) in paragraph at lines 1475--1477
+\TU/Corbel(1)/m/n/12 de comunicación por ambas partes del proyecto,
+ []
+
+
+Underfull \hbox (badness 7012) in paragraph at lines 1475--1477
+\TU/Corbel(1)/m/n/12 en la elaboración de los requisitos, dando lugar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1475--1477
+\TU/Corbel(1)/m/n/12 a requisitos conflictivos que no cuentan con la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1480--1481
+\TU/Corbel(1)/m/n/12 muy importante en todo el mundo, llegando a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1482--1484
+[]\TU/Corbel(1)/m/n/12 Está definiéndose como las máquinas tienen
+ []
+
+
+Underfull \hbox (badness 6032) in paragraph at lines 1482--1484
+\TU/Corbel(1)/m/n/12 la capacidad de aprender a través de diferentes
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1482--1484
+\TU/Corbel(1)/m/n/12 del comportamiento humano. Actualmente, la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1482--1484
+\TU/Corbel(1)/m/n/12 miento de lenguaje natural, la automatización
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1482--1484
+\TU/Corbel(1)/m/n/12 de procesos, el reconocimiento de patrones, la
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[33
+
+]
+Underfull \hbox (badness 5924) in paragraph at lines 1487--1488
+\TU/Corbel(1)/m/n/12 el tiempo de desarrollo y obviamente brindando
+ []
+
+File: imagenes_articulos/sp33_01.png Graphic file (type bmp)
+<imagenes_articulos/sp33_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1498--1499
+[]\TU/Corbel(1)/m/n/12 Mediante el aprendizaje de los componentes
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1498--1499
+\TU/Corbel(1)/m/n/12 semánticos de historias de usuarios, la IA sería
+ []
+
+
+Underfull \hbox (badness 6944) in paragraph at lines 1498--1499
+\TU/Corbel(1)/m/n/12 capaz de proporcionar proyecciones del esfuerzo
+ []
+
+
+Underfull \hbox (badness 6032) in paragraph at lines 1506--1508
+\TU/Corbel(1)/m/n/12 que apoyo que ofrece la IA en la ingeniería de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1506--1508
+\TU/Corbel(1)/m/n/12 requerimientos, muchos profesionales aún son
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1514--1515
+\TU/Corbel(1)/m/n/12 experimentará el punto más alto de calidad al
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1521--1523
+\TU/Corbel(1)/m/n/12 En “La ingeniería De Requerimientos: Un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1523--1524
+\TU/Corbel(1)/m/n/12 “Ingeniería De Requerimientos E Inteligencia
+ []
+
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[34]
+Artículo 13.
+File: autores/pareja55_01.png Graphic file (type bmp)
+<autores/pareja55_01.png>
+
+Overfull \hbox (1.7233pt too wide) in paragraph at lines 1541--1543
+[]\TU/Corbel(0)/b/it/12 Palabras clave: \TU/Corbel(1)/m/n/12 Mantenimiento corr
+ectivo, Manteni-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1541--1543
+\TU/Corbel(1)/m/n/12 miento preventivo, Mantenimiento adaptativo,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1541--1543
+\TU/Corbel(1)/m/n/12 Inteligencia artificial, Machine Learning, Deep
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1547--1549
+\TU/Corbel(1)/m/n/12 relevante y útil, es necesario un mantenimiento
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1547--1549
+\TU/Corbel(1)/m/n/12 a nuevas tecnologías, mejorar su rendimiento y
+ []
+
+
+Overfull \hbox (2.44257pt too wide) in paragraph at lines 1550--1552
+[]\TU/Corbel(1)/m/n/12 El aprendizaje mediante refuerzo está empoderando
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1550--1552
+\TU/Corbel(1)/m/n/12 al software para tomar decisiones de manera
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1556--1558
+[]\TU/Corbel(1)/m/n/12 En el dinámico mundo de la tecnología, el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1556--1558
+\TU/Corbel(1)/m/n/12 de software abarca un conjunto de actividades
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1568--1570
+[]\TU/Corbel(1)/m/n/12 Además, la seguridad es una preocupación
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1568--1570
+\TU/Corbel(1)/m/n/12 parches y actualizaciones para proteger contra
+ []
+
+File: imagenes_articulos/sp55_01.jpg Graphic file (type bmp)
+<imagenes_articulos/sp55_01.jpg>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1580--1581
+[]\TU/Corbel(1)/m/n/12 La inteligencia artificial ha emergido como
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1580--1581
+\TU/Corbel(1)/m/n/12 una herramienta clave en la automatización de
+ []
+
+
+Underfull \hbox (badness 6094) in paragraph at lines 1582--1583
+\TU/Corbel(0)/m/it/12 de ellos y utilizar ese conocimiento para alcanzar
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[35
+
+]
+Underfull \hbox (badness 5637) in paragraph at lines 1584--1585
+\TU/Corbel(1)/m/n/12 penalizaciones. En el contexto del manenimiento
+ []
+
+
+Underfull \hbox (badness 6961) in paragraph at lines 1584--1585
+\TU/Corbel(1)/m/n/12 de software, esta técnica se puede utilizar para
+ []
+
+File: imagenes_articulos/sp55_02.png Graphic file (type bmp)
+<imagenes_articulos/sp55_02.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1595--1597
+\TU/Corbel(1)/m/n/12 prometedores. La implementación de modelos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1601--1602
+[]\TU/Corbel(1)/m/n/12 El mantenimiento de software es crucial no
+ []
+
+
+Underfull \hbox (badness 5771) in paragraph at lines 1603--1605
+\TU/Corbel(1)/m/n/12 mente a través del aprendizaje por refuerzo, ha
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1603--1605
+\TU/Corbel(1)/m/n/12 revolucionado el mantenimiento de software. Al
+ []
+
+
+Underfull \hbox (badness 7595) in paragraph at lines 1603--1605
+\TU/Corbel(1)/m/n/12 automatizar tareas complejas y permitir que los
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1611--1614
+[]\TU/Corbel(1)/m/n/12 [1] Amazon Web Services, Inc. ¿Qué es el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1614--1616
+[]\TU/Corbel(1)/m/n/12 [2] Rantanen, Oula. Artificial Intelligence in
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1614--1616
+\TU/Corbel(1)/m/n/12 Software Maintenance. Master’s thesis, LUT
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1618--1619
+[]\TU/Corbel(1)/m/n/12 [4] Sutton, Richard S., y Andrew G. Barto.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1618--1619
+\TU/Corbel(1)/m/n/12 Reinforcement Learning: An Introduction. 2ª
+ []
+
+File: images/seccion4.pdf Graphic file (type pdf)
+<use images/seccion4.pdf>
+File: images/seccion4.pdf Graphic file (type pdf)
+<use images/seccion4.pdf>
+File: images/seccion4.pdf Graphic file (type pdf)
+<use images/seccion4.pdf, page 1>
+File: images/seccion4.pdf Graphic file (type pdf)
+<use images/seccion4.pdf, page 1>
+
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[36]
+File: images/seccion4.pdf Graphic file (type pdf)
+<use images/seccion4.pdf, page 1>
+File: images/seccion4.pdf Graphic file (type pdf)
+<use images/seccion4.pdf, page 1>
+
+
+File: images/seccion4.pdf Graphic file (type pdf)
+<use images/seccion4.pdf, page 1>
+[37
+
+]
+Artículo 14.
+File: autores/pareja00_ricardo.png Graphic file (type bmp)
+<autores/pareja00_ricardo.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1657--1659
+\TU/Corbel(1)/m/n/12 colaborando con plataformas importantes como
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1657--1659
+\TU/Corbel(1)/m/n/12 en software y administración de infraestructura
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1660--1661
+\TU/Corbel(1)/m/n/12 década en SAP, donde ha gestionado equipos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1660--1661
+\TU/Corbel(1)/m/n/12 de proyectos. Esta experiencia le ha permitido
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1669--1670
+\TU/Corbel(0)/b/n/12 hasta llegar a la gran ola de transformación
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1671--1673
+\TU/Corbel(1)/m/n/12 en pequeños volúmenes de datos estructurados
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1674--1675
+\TU/Corbel(0)/b/n/12 ¿Qué herramientas nos pueden apoyar en el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1678--1679
+\TU/Corbel(1)/m/n/12 y procesar grandes cantidades de información,
+ []
+
+
+Underfull \hbox (badness 7168) in paragraph at lines 1678--1679
+\TU/Corbel(1)/m/n/12 superando las limitaciones de Excel. Plataformas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1678--1679
+\TU/Corbel(1)/m/n/12 como Microsoft Power BI, Tableau, QlikView y
+ []
+
+
+Underfull \hbox (badness 7925) in paragraph at lines 1682--1683
+\TU/Corbel(1)/m/n/12 de empresas y organizaciones al transformar su
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1682--1683
+\TU/Corbel(1)/m/n/12 enfoque para resolver problemas y identificar
+ []
+
+
+Underfull \hbox (badness 7486) in paragraph at lines 1684--1685
+\TU/Corbel(1)/m/n/12 precisión y reduce la incertidumbre, permitiendo
+ []
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[38
+
+]
+Underfull \hbox (badness 7030) in paragraph at lines 1686--1687
+\TU/Corbel(1)/m/n/12 al fortalecer la segmentación y captar mejor su
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1688--1689
+[]\TU/Corbel(1)/m/n/12 Finalmente, Big Data impulsa la innovación y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1688--1689
+\TU/Corbel(1)/m/n/12 el desarrollo de nuevos productos al permitir a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1690--1691
+\TU/Corbel(0)/b/n/12 Variedad, Volumen, Valor, Variabilidad) en la
+ []
+
+File: imagenes_articulos/spricardo_01.png Graphic file (type bmp)
+<imagenes_articulos/spricardo_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1714--1715
+[]\TU/Corbel(1)/m/n/12 Con el desarrollo del análisis de datos, han
+ []
+
+
+Underfull \hbox (badness 5302) in paragraph at lines 1714--1715
+\TU/Corbel(1)/m/n/12 de datos se especializa en identificar patrones y
+ []
+
+
+Underfull \hbox (badness 5403) in paragraph at lines 1714--1715
+\TU/Corbel(1)/m/n/12 y simulaciones con grandes volúmenes de datos,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1716--1718
+\TU/Corbel(1)/m/n/12 mente, siguiendo un modelo de madurez. Por
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1719--1720
+[]\TU/Corbel(0)/b/n/12 ¿Cómo impactan las técnicas avanzadas de
+ []
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[39]
+Underfull \hbox (badness 10000) in paragraph at lines 1729--1730
+[]\TU/Corbel(0)/b/it/12 4. Capa de presentación: \TU/Corbel(1)/m/n/12 donde se 
+utilizan
+ []
+
+
+Underfull \hbox (badness 5519) in paragraph at lines 1731--1732
+\TU/Corbel(1)/m/n/12 de decisiones. Para elegir las mejores soluciones
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1733--1735
+[]\TU/Corbel(1)/m/n/12 El Big Data mejora la toma de decisiones y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1733--1735
+\TU/Corbel(1)/m/n/12 la experiencia del cliente, como se observa en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1733--1735
+\TU/Corbel(1)/m/n/12 al reducir costos y tiempos. Sin embargo, la
+ []
+
+
+Underfull \hbox (badness 7047) in paragraph at lines 1738--1739
+\TU/Corbel(1)/m/n/12 califica y clasifica a los mejores proveedores de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1738--1739
+\TU/Corbel(1)/m/n/12 financieros, Data Warehouses y soluciones de
+ []
+
+
+Underfull \hbox (badness 5431) in paragraph at lines 1740--1741
+[]\TU/Corbel(1)/m/n/12 Dado el gran número de opciones disponibles,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1740--1741
+\TU/Corbel(1)/m/n/12 Gartner se convierte en un referente útil para
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1740--1741
+\TU/Corbel(1)/m/n/12 arquitecturas de Data Warehouse, Data Lake y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1740--1741
+\TU/Corbel(1)/m/n/12 soluciones en la nube, asegurándoles que están
+ []
+
+
+Underfull \hbox (badness 5787) in paragraph at lines 1742--1743
+[]\TU/Corbel(0)/b/n/12 ¿Cómo ha transformado el uso de Big Data
+ []
+
+
+Overfull \hbox (5.06837pt too wide) in paragraph at lines 1744--1745
+\TU/Corbel(1)/m/n/12 ofertas y recomendaciones, aumentando la satisfacción
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1744--1745
+\TU/Corbel(1)/m/n/12 Data e inteligencia artificial para entender el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1746--1747
+\TU/Corbel(1)/m/n/12 de suministro, mejorando rutas de distribución,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1746--1747
+\TU/Corbel(1)/m/n/12 ayuda a identificar necesidades no satisfechas,
+ []
+
+
+Underfull \hbox (badness 5374) in paragraph at lines 1748--1749
+[]\TU/Corbel(1)/m/n/12 Sin embargo, tanto el sector privado como el
+ []
+
+
+Underfull \hbox (badness 7221) in paragraph at lines 1748--1749
+\TU/Corbel(1)/m/n/12 público enfrentan desafíos. En el sector privado,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1752--1753
+\TU/Corbel(1)/m/n/12 es mantenerse actualizados en un mundo en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1758--1759
+[]\TU/Corbel(0)/b/n/12 ¿Qué mensaje les daría a quienes desean
+ []
+
+
+Overfull \hbox (2.9043pt too wide) in paragraph at lines 1760--1761
+\TU/Corbel(0)/m/it/12 es poder”\TU/Corbel(1)/m/n/12 , ha evolucionado a \TU/Cor
+bel(0)/m/it/12 “Quien tiene la información,
+ []
+
+
+Underfull \hbox (badness 8056) in paragraph at lines 1760--1761
+\TU/Corbel(1)/m/n/12 el futuro profesional. Las decisiones basadas en
+ []
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[40]
+Underfull \hbox (badness 10000) in paragraph at lines 1762--1763
+[]\TU/Corbel(1)/m/n/12 En el futuro, surgirán oportunidades en áreas
+ []
+
+
+Underfull \hbox (badness 6675) in paragraph at lines 1762--1763
+\TU/Corbel(1)/m/n/12 aunque su velocidad para procesar datos supera
+ []
+
+
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[41]
+Artículo 15.
+File: autores/pareja16_01.png Graphic file (type bmp)
+<autores/pareja16_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1784--1785
+\TU/Corbel(1)/m/n/12 medidas, gracias a ello se impulsaron distintos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1784--1785
+\TU/Corbel(1)/m/n/12 proyectos de digitalización en combinación de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1791--1794
+[]\TU/Corbel(1)/m/n/12 Las aduanas son parte fundamental de las
+ []
+
+
+Underfull \hbox (badness 7081) in paragraph at lines 1795--1796
+\TU/Corbel(1)/m/n/12 entran en juego aspectos como la digitalización,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1795--1796
+\TU/Corbel(1)/m/n/12 Big Data, automatización y demás tecnologías.
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 1800--1801
+\TU/Corbel(1)/m/n/12 y digitalizar la gestión aduanera para mejorar la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1800--1801
+\TU/Corbel(1)/m/n/12 eficiencia y reducir el fraude mediante análisis
+ []
+
+
+Underfull \hbox (badness 6445) in paragraph at lines 1800--1801
+\TU/Corbel(1)/m/n/12 predictivo que detecta patrones inusuales en las
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1800--1801
+\TU/Corbel(1)/m/n/12 transacciones aduaneras, identificando fraudes y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1804--1806
+\TU/Corbel(1)/m/n/12 Ganadería y Alimentación; Ministerio de Salud
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1807--1808
+[]\TU/Corbel(1)/m/n/12 Entre otros proyectos y tecnologías podemos
+ []
+
+File: imagenes_articulos/sp16_01.png Graphic file (type bmp)
+<imagenes_articulos/sp16_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1813--1813
+\TU/Corbel(0)/m/n/10 digital de aduanas. Fuente: Elaboración propia con datos
+ []
+
+
+Underfull \hbox (badness 6859) in paragraph at lines 1823--1824
+\TU/Corbel(1)/m/n/12 del Producto Interno Bruto (PIB) que representa
+ []
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[42
+
+]
+File: imagenes_articulos/sp16_02.jpg Graphic file (type bmp)
+<imagenes_articulos/sp16_02.jpg>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1849--1850
+[]\TU/Corbel(1)/m/n/12 En la búsqueda de alcanzar el objetivo de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1849--1850
+\TU/Corbel(1)/m/n/12 han brindado una gran cantidad de mejoras y
+ []
+
+
+Underfull \hbox (badness 5878) in paragraph at lines 1849--1850
+\TU/Corbel(1)/m/n/12 de tributos por parte de la Superintendencia de
+ []
+
+
+Overfull \hbox (1.17499pt too wide) in paragraph at lines 1864--1865
+[]\TU/Corbel(1)/m/n/12 [3] Superintendencia de Administración Tributaria
+ []
+
+
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[43]
+Artículo 16.
+File: autores/pareja57_01.png Graphic file (type bmp)
+<autores/pareja57_01.png>
+
+Underfull \hbox (badness 7238) in paragraph at lines 1887--1888
+\TU/Corbel(1)/m/n/12 valiosa de grandes volúmenes de datos y están
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1897--1898
+[]\TU/Corbel(1)/m/n/12 Según un informe de IDC, se espera que el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1897--1898
+\TU/Corbel(1)/m/n/12 Este crecimiento refleja la creciente inversión
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1897--1898
+\TU/Corbel(1)/m/n/12 en infraestructura tecnológica y la adopción de
+ []
+
+
+Underfull \hbox (badness 8000) in paragraph at lines 1897--1898
+\TU/Corbel(1)/m/n/12 soluciones analíticas avanzadas por parte de las
+ []
+
+
+Underfull \hbox (badness 5681) in paragraph at lines 1903--1906
+\TU/Corbel(1)/m/n/12 mente en la adopción del IoT para optimizar la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1903--1906
+\TU/Corbel(1)/m/n/12 eficiencia de la producción y el mantenimiento
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1903--1906
+\TU/Corbel(1)/m/n/12 Logistics and Supply Chain Mexico, Volkswagen
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1903--1906
+\TU/Corbel(1)/m/n/12 detalló cómo están aprovechando herramientas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1907--1909
+[]\TU/Corbel(1)/m/n/12 Mientras tanto, en Argentina las instituciones
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1907--1909
+\TU/Corbel(1)/m/n/12 financieras han comenzado a utilizar modelos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1907--1909
+\TU/Corbel(1)/m/n/12 predictivos para enfrentar desafíos económicos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1912--1913
+[]\TU/Corbel(1)/m/n/12 A pesar de las numerosas oportunidades que
+ []
+
+File: imagenes_articulos/sp57_01.png Graphic file (type bmp)
+<imagenes_articulos/sp57_01.png>
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[44
+
+]
+Underfull \hbox (badness 5893) in paragraph at lines 1927--1928
+[]\TU/Corbel(0)/b/it/12 El arte es cada vez más accesible para más
+ []
+
+
+Underfull \hbox (badness 6876) in paragraph at lines 1929--1930
+\TU/Corbel(1)/m/n/12 en la disponibilidad de profesionales capacitados
+ []
+
+
+Underfull \hbox (badness 6348) in paragraph at lines 1938--1939
+[]\TU/Corbel(1)/m/n/12 El análisis de datos en Latinoamérica está en
+ []
+
+
+Underfull \hbox (badness 5302) in paragraph at lines 1938--1939
+\TU/Corbel(1)/m/n/12 una etapa crucial de desarrollo, marcada por un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1938--1939
+\TU/Corbel(1)/m/n/12 dinamismo que promete transformar diversos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1938--1939
+\TU/Corbel(1)/m/n/12 enfrenta desafíos significativos en términos de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1938--1939
+\TU/Corbel(1)/m/n/12 invirtiendo en el desarrollo de infraestructuras
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1945--1947
+[]\TU/Corbel(1)/m/n/12 [1] Dhamnekar, Sushant, Andrea Ketzer, y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1951--1954
+[]\TU/Corbel(1)/m/n/12 [3] International Data Corporation (IDC). “A
+ []
+
+
+Overfull \hbox (4.24033pt too wide) in paragraph at lines 1956--1958
+[]\TU/Corbel(1)/m/n/12 [5] NeuralMind. “Projeto aplica técnicas avançadas
+ []
+
+
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[45]
+Artículo 17.
+File: autores/pareja19_01.png Graphic file (type bmp)
+<autores/pareja19_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1975--1976
+[]\TU/Corbel(0)/b/it/12 Palabras Clave: \TU/Corbel(1)/m/n/12 Big Data, Finanzas
+, Análisis,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1982--1983
+\TU/Corbel(1)/m/n/12 que permitan predecir con mayor precisión el
+ []
+
+
+Underfull \hbox (badness 6412) in paragraph at lines 1987--1988
+\TU/Corbel(1)/m/n/12 como bases de datos transaccionales y registros
+ []
+
+
+Underfull \hbox (badness 7540) in paragraph at lines 1987--1988
+\TU/Corbel(1)/m/n/12 variadas y voluminosas. Estas incluyen datos no
+ []
+
+
+Underfull \hbox (badness 6675) in paragraph at lines 1989--1991
+\TU/Corbel(1)/m/n/12 relevante y actualizada, además, es fundamental
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1989--1991
+\TU/Corbel(1)/m/n/12 ción, almacenamiento y procesamiento de estos
+ []
+
+
+Underfull \hbox (badness 6542) in paragraph at lines 1989--1991
+\TU/Corbel(1)/m/n/12 predicciones, sino que también complementa los
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1989--1991
+\TU/Corbel(1)/m/n/12 datos tradicionales, ofreciendo una perspectiva
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1989--1991
+\TU/Corbel(1)/m/n/12 integral y robusta para la toma de decisiones
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1992--1994
+[]\TU/Corbel(1)/m/n/12 Teniendo establecidas las fuentes de datos,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1992--1994
+\TU/Corbel(1)/m/n/12 una de ellas es Apache Kafka, una plataforma
+ []
+
+
+Underfull \hbox (badness 7273) in paragraph at lines 1992--1994
+\TU/Corbel(1)/m/n/12 volúmenes masivos de datos en tiempo real de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1992--1994
+\TU/Corbel(1)/m/n/12 convirtiendo en una de las principales opciones
+ []
+
+File: imagenes_articulos/sp19_01.png Graphic file (type bmp)
+<imagenes_articulos/sp19_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 2008--2009
+[]\TU/Corbel(1)/m/n/12 La empresa estadounidense American Express
+ []
+
+
+Underfull \hbox (badness 5475) in paragraph at lines 2008--2009
+\TU/Corbel(1)/m/n/12 transacciones fraudulentas, al mismo tiempo que
+ []
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[46
+
+]
+Overfull \hbox (1.18866pt too wide) in paragraph at lines 2013--2014
+[]\TU/Corbel(1)/m/n/12 Es de suma importancia seleccionar adecuadamente
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2017--2018
+\TU/Corbel(1)/m/n/12 y ofrecer ventajas competitivas, optimizando la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2029--2032
+[]\TU/Corbel(1)/m/n/12 [3] “Kafka for Cloud-Based Financial Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2029--2032
+\TU/Corbel(1)/m/n/12 Processing: A Secure and Scalable Solution
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2029--2032
+\TU/Corbel(1)/m/n/12 Cloud Solutions to Empower Your Global
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2032--2033
+[]\TU/Corbel(1)/m/n/12 [4] Dutta, Subhasish. “Big Data in Finance:
+ []
+
+
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[47]
+Artículo 18.
+File: autores/pareja40_01.png Graphic file (type bmp)
+<autores/pareja40_01.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 2055--2056
+\TU/Corbel(1)/m/n/12 de datos permite fusionar información genética,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2066--2067
+\TU/Corbel(1)/m/n/12 aprendizaje profundo y ensemble learning para
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2070--2072
+[]\TU/Corbel(1)/m/n/12 Alertas en tiempo real para intervenciones
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2077--2078
+\TU/Corbel(1)/m/n/12 de grandes volúmenes de información y poder
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2079--2080
+\TU/Corbel(1)/m/n/12 es posible implementar prevención de riesgos y
+ []
+
+File: imagenes_articulos/sp40_01.jpeg Graphic file (type bmp)
+<imagenes_articulos/sp40_01.jpeg>
+
+Underfull \hbox (badness 10000) in paragraph at lines 2090--2091
+\TU/Corbel(1)/m/n/12 predictiva para poder ser extrapolada a casos
+ []
+
+File: latex/background_numberpar.pdf Graphic file (type pdf)
+<use latex/background_numberpar.pdf>
+[48
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 2108--2109
+[]\TU/Corbel(1)/m/n/12 Análisis de correlación 3D para examinar
+ []
+
+
+Underfull \hbox (badness 6364) in paragraph at lines 2111--2112
+\TU/Corbel(1)/m/n/12 más informadas sobre la selección de cultivos y
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 2117--2118
+\TU/Corbel(1)/m/n/12 mejores decisiones sobre la selección de cultivos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2119--2120
+\TU/Corbel(1)/m/n/12 basado en los resultados experimentales, una
+ []
+
+
+Underfull \hbox (badness 6592) in paragraph at lines 2124--2125
+[]\TU/Corbel(1)/m/n/12 El Big Data ha transformado radicalmente los
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 2124--2125
+\TU/Corbel(1)/m/n/12 sectores de la salud y la agricultura, catalizando
+ []
+
+
+Underfull \hbox (badness 5607) in paragraph at lines 2133--2135
+[]\TU/Corbel(1)/m/n/12 [1] Abidi, M. H., U. Umer, S. H. Mian, and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2133--2135
+\TU/Corbel(1)/m/n/12 Monitoring System: Using Deep Ensemble
+ []
+
+
+Underfull \hbox (badness 6016) in paragraph at lines 2135--2137
+\TU/Corbel(1)/m/n/12 Merrifield, Stephen Wong, and Guang-Zhong
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2137--2138
+[]\TU/Corbel(1)/m/n/12 [3] Tseng, Fan-Hsun, Hsin-Hung Cho, and
+ []
+
+No file VigesimoQuintaEdicion-RevistaDigital.bbl.
+File: images/contraportada.pdf Graphic file (type pdf)
+<use images/contraportada.pdf>
+File: images/contraportada.pdf Graphic file (type pdf)
+<use images/contraportada.pdf>
+File: images/contraportada.pdf Graphic file (type pdf)
+<use images/contraportada.pdf, page 1>
+File: images/contraportada.pdf Graphic file (type pdf)
+<use images/contraportada.pdf, page 1>
+
+
+File: latex/background_numberimpar.pdf Graphic file (type pdf)
+<use latex/background_numberimpar.pdf>
+[49]
+File: images/contraportada.pdf Graphic file (type pdf)
+<use images/contraportada.pdf, page 1>
+File: images/contraportada.pdf Graphic file (type pdf)
+<use images/contraportada.pdf, page 1>
+
+
+File: images/contraportada.pdf Graphic file (type pdf)
+<use images/contraportada.pdf, page 1>
+[50
+
+] (VigesimoQuintaEdicion-RevistaDigital.aux)
+ ***********
+LaTeX2e <2024-06-01> patch level 2
+L3 programming layer <2024-08-30>
+ ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+Package rerunfilecheck Info: File `VigesimoQuintaEdicion-RevistaDigital.out' ha
+s not changed.
+(rerunfilecheck)             Checksum: 982BB991532F45CB7FDB22C76DD76DE0;8481.
+Package rerunfilecheck Info: File `VigesimoQuintaEdicion-RevistaDigital.hd' has
+ not changed.
+(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
+ ) 
+Here is how much of TeX's memory you used:
+ 33960 strings out of 409028
+ 696901 string characters out of 5756720
+ 1238831 words of memory out of 5000000
+ 56070 multiletter control sequences out of 15000+600000
+ 570881 words of font info for 77 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 98i,17n,125p,1227b,1133s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on VigesimoQuintaEdicion-RevistaDigital.pdf (50 pages).

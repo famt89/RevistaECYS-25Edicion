@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1599830013703.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "3947113888",
+    "id" : "EED63030",
+    "lastKnownWriteTime" : 1599846835,
+    "last_content_update" : 1599846835179,
+    "path" : "~/Tesis7-2019/Revista_EPS_SegundaEdicion/20200808-SegundaEdicion/02_mgarcia.Rmd",
+    "project_path" : "02_mgarcia.Rmd",
+    "properties" : {
+        "cursorPosition" : "137,70",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 5,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_markdown"
+}

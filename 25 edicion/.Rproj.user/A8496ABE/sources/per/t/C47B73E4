@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1599830339549.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "1610327134",
+    "id" : "C47B73E4",
+    "lastKnownWriteTime" : 1599877161,
+    "last_content_update" : 1599877161400,
+    "path" : "~/Tesis7-2019/Revista_EPS_SegundaEdicion/20200808-SegundaEdicion/04_bflorian1.Rmd",
+    "project_path" : "04_bflorian1.Rmd",
+    "properties" : {
+        "cursorPosition" : "179,55",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 6,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_markdown"
+}

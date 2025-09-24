@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1665635858305.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "1932176603",
+    "id" : "75AA3DEA",
+    "lastKnownWriteTime" : 1665635890,
+    "last_content_update" : 1665635890964,
+    "path" : "C:/Users/50259/Desktop/21 edicion/03_pareja04.Rmd",
+    "project_path" : "03_pareja04.Rmd",
+    "properties" : {
+        "cursorPosition" : "48,80",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 2,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_markdown"
+}

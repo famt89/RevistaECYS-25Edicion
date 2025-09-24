@@ -1,0 +1,21 @@
+Entrevistas
+
+Adrian Catalan
+
+<div class="video-responsive">
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/Uv4RSpL2jvE?si=YT-v6XK3IV5UB7BI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+Victor Orozco
+
+<div class="video-responsive">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hsWrSGepTdA?si=TZ0j_cMODfcyFVNm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+
+Ricardo Giron
+
+<div class="video-responsive">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GwVJMtHVYOE?si=hvZWLaZ3hw8vCjSB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+

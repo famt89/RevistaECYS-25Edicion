@@ -1,0 +1,81 @@
+\selectlanguage *[]{spanish}
+\contentsline {chapter}{Editorial}{3}{chapter*.1}%
+\contentsline {chapter}{\numberline {1}Del algoritmo a la acción: IA, Deep Learning y herramientas para impulsar el desarrollo tecnológico}{6}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Entrevista}{6}{section.1.1}%
+\contentsline {chapter}{\numberline {2}IA salvando vidas: Diagnóstico temprano del cáncer con Deep Learning}{9}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introducción}{9}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Artículo}{9}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Conclusiones}{10}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Referencias}{10}{section.2.4}%
+\contentsline {chapter}{\numberline {3}Un futuro brillante con asistentes virtuales impulsados por IA}{11}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introducción}{11}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Artículo}{11}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Conclusiones}{12}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Referencias}{12}{section.3.4}%
+\contentsline {chapter}{\numberline {4}Revolución en IA: Herramientas y plataformas clave para desarrolladores}{13}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Introducción}{13}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Artículo}{13}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Conclusiones}{14}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Referencia}{14}{section.4.4}%
+\contentsline {chapter}{\numberline {5}Uso de herramientas de código abierto en la detección de fraudes: Implementación de PyTorch en el sector financiero de Guatemala}{15}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Introducción}{15}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Artículo}{15}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Conclusiones}{16}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Referencias}{16}{section.5.4}%
+\contentsline {chapter}{\numberline {6}Ganadores RIIC 4.0 Categoría Senior: Equipo Chaac}{18}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Entrevista}{18}{section.6.1}%
+\contentsline {chapter}{\numberline {7}El Arte de la optimización de código en JavaScript: Técnicas de optimización del motor V8}{21}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Introducción}{21}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Artículo}{21}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Conclusiones}{22}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Referencias}{22}{section.7.4}%
+\contentsline {chapter}{\numberline {8}Tecnologías emergentes y su impacto en la gestión de recursos}{23}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Introducción}{23}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Artículo}{23}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Conclusiones}{24}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Referencias}{24}{section.8.4}%
+\contentsline {chapter}{\numberline {9}Evolución de las pruebas unitarias y de integración en la era DevOps}{25}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Introducción}{25}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Artículo}{25}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Conclusiones}{26}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Referencias}{26}{section.9.4}%
+\contentsline {chapter}{\numberline {10}Aplicaciones reactivas y el aumento de la complejidad en el desarrollo de software}{28}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Entrevista}{28}{section.10.1}%
+\contentsline {chapter}{\numberline {11}Facilitar la gestión de proyectos de software desde el uso de herramientas digitales}{31}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Introducción}{31}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Artículo}{31}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Conclusiones}{32}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Referencias}{32}{section.11.4}%
+\contentsline {chapter}{\numberline {12}Maximización en la ingeniería de requerimientos con inteligencia artificial}{33}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Introducción}{33}{section.12.1}%
+\contentsline {section}{\numberline {12.2}Artículo}{33}{section.12.2}%
+\contentsline {section}{\numberline {12.3}Conclusiones}{34}{section.12.3}%
+\contentsline {section}{\numberline {12.4}Referencias}{34}{section.12.4}%
+\contentsline {chapter}{\numberline {13}Futuro del Mantenimiento de Software: Cambiando las reglas con el Reinforcement Learning}{35}{chapter.13}%
+\contentsline {section}{\numberline {13.1}Introducción}{35}{section.13.1}%
+\contentsline {section}{\numberline {13.2}Artículo}{35}{section.13.2}%
+\contentsline {section}{\numberline {13.3}Conclusiones}{36}{section.13.3}%
+\contentsline {section}{\numberline {13.4}Referencias}{36}{section.13.4}%
+\contentsline {chapter}{\numberline {14}Visión Analítica: Revelando el poder de los datos y el Big Data}{38}{chapter.14}%
+\contentsline {section}{\numberline {14.1}Entrevista}{38}{section.14.1}%
+\contentsline {chapter}{\numberline {15}Transformando digitalmente nuestras aduanas, un paso hacia el futuro}{42}{chapter.15}%
+\contentsline {section}{\numberline {15.1}Introducción}{42}{section.15.1}%
+\contentsline {section}{\numberline {15.2}Artículo}{42}{section.15.2}%
+\contentsline {section}{\numberline {15.3}Conclusiones}{43}{section.15.3}%
+\contentsline {section}{\numberline {15.4}Referencias}{43}{section.15.4}%
+\contentsline {chapter}{\numberline {16}Hacia dónde se dirige Latinoamérica: El impacto del Big Data y análisis de datos}{44}{chapter.16}%
+\contentsline {section}{\numberline {16.1}Introducción}{44}{section.16.1}%
+\contentsline {section}{\numberline {16.2}Artículo}{44}{section.16.2}%
+\contentsline {section}{\numberline {16.3}Conclusiones}{45}{section.16.3}%
+\contentsline {section}{\numberline {16.4}Referencias}{45}{section.16.4}%
+\contentsline {chapter}{\numberline {17}Big Data en la transformación del sector financiero}{46}{chapter.17}%
+\contentsline {section}{\numberline {17.1}Introducción}{46}{section.17.1}%
+\contentsline {section}{\numberline {17.2}Artículo}{46}{section.17.2}%
+\contentsline {section}{\numberline {17.3}Conclusiones}{47}{section.17.3}%
+\contentsline {section}{\numberline {17.4}Referencias}{47}{section.17.4}%
+\contentsline {chapter}{\numberline {18}Impacto del Big Data en la salud y la agricultura}{48}{chapter.18}%
+\contentsline {section}{\numberline {18.1}Introducción}{48}{section.18.1}%
+\contentsline {section}{\numberline {18.2}Artículo}{48}{section.18.2}%
+\contentsline {section}{\numberline {18.3}Conclusiones}{49}{section.18.3}%
+\contentsline {section}{\numberline {18.4}Referencias}{49}{section.18.4}%
+\contentsfinish 

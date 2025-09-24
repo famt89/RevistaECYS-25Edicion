@@ -1,0 +1,91 @@
+---
+title: "Google AI, AWS AI y Azure AI: ¿Cuál Plataforma de IA en la Nube es la Mejor?"
+author: "Juan Josue Zuleta Beb y Daniel Alexander Cano Pérez"
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# Google AI, AWS AI y Azure AI: ¿Cuál Plataforma de IA en la Nube es la Mejor?  {#pareja64 }
+
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("autores/pareja64_01.png")
+```
+
+```{r include= FALSE}
+b_text01 <- 'inteligencia'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text01 <- 'inteligen- \
+    cia'
+}
+```
+
+\Begin{multicols}{2}
+
+__*Palabras clave:*__ Inteligencia Artificial, Plataformas de desarrollo, Machine Learning, Deep Learning, TensorFlow, SageMaker, Azure Machine Learning, Servicios de IA, Automatización.
+
+
+## Introducción
+
+En la actualidad la inteligencia artificial ha tomado un lugar importante en la vida cotidiana, tanto así que contamos con modelos de inteligencia artificial en casi todos los dispositivos que utilizamos para tareas rudimentarias. Por tal motivo el avance de la inteligencia artificial en la industria ha tomado un papel competitivo para muchas empresas que buscan estar al frente del poder de inteligencia artificial más avanzado. 
+
+Grandes empresas como Google, AWS y Azure compiten por tener la mejor herramienta de `r b_text01` artificial que proporcione servicios de Machine Learning en sus distintas plataformas, en su mayoría son de código abierto y tienen capas para distintos niveles, tanto para principiantes, como avanzados y expertos en el área de la inteligencia artificial y el machine learning.
+
+## Artículo
+
+Se puede llegar a pensar que Google es el precursor de esta nueva tecnología debido al lanzamiento de TensorFlow en 2015 y esto se debe a que esta herramienta tuvo un impacto y una popularidad muy grande dentro del ámbito de la inteligencia artificial, esto debido a que se lanzó como una biblioteca de código abierto la cual marcó a la comunidad interesada en el ámbito de la inteligencia artificial debido al impacto que tuvo en el aprendizaje automático en ese momento, tanto investigadores como desarrolladores se encargaron de popularizar y expandir el alcance de TensorFlow.
+ 
+AWS también lanzo en el 2015 su primera versión de Amazon Machine Learning, el cual fue uno de los primeros servicios de machine learning en la nube. AWS se encargó de proporcionar esta herramienta de modo accesible a todos los niveles, personas que incluso eran principiantes en el tema pudieron tener un acercamiento enorme a comparación de un tiempo atrás en el que no se tenían este tipo de servicios, la amplitud del servicio que AWS lanzo en ese momento facilito la
+integración con una amplia gama de aplicaciones y selectores del momento, siendo así la más popular plataforma de machine learning en la nube. 
+
+Azure, por otro lado, también lanzo su primera plataforma de machine learning en el año 2015, esta estaba enfocada en una plataforma de gestión de construcción y despliegue de modelos de machine learning, sin embargo, no tuvo el mismo impacto que AWS y Google en ese entonces.
+
+En la evolución de la inteligencia artificial se puede notar como Google desde un principio se ha profundizado en la investigación de inteligencia artificial, AWS, por otro lado, se ha dedicado más a crear una plataforma de infraestructura en la nube y luego ha expandido sus servicios hacia la inteligencia artificial con un enfoque en herramientas prácticas y comerciales, Azure por su parte ha aprovechado el ecosistema ya existente y su experiencia en software para integrar sus servicios ya existentes con inteligencia artificial.
+
+Definiendo así a TensorFlow (Google AI) como una biblioteca flexible y versátil altamente compatible con lenguajes de programación estándar y una amplia gama de plataformas de hardware. Siendo un ecosistema enorme de código abierto para machine learning y deep learning, y aunque es una herramienta independiente se integra bien con GCP y otros servicios de Google.
+
+Por su parte SageMaker (AWS AI) es un servicio completamente gestionado para desarrollar, entrenar y desplegar modelos de machine learning, se integra a la perfección con otros servicios de AWS, tales como S3 para el almacenamiento de datos, con EC2 para computación, entre otros, destacando que es un entorno de desarrollo unificado, diseñado para manejar grandes volúmenes de datos y entrenamiento de modelos a gran escala.
+
+\bigskip
+\bigskip
+
+Azure Machine Learning (Azure AI) es un servicio de machine learning gestionado, que se dedica a proporcionar herramientas para el desarrollo, entrenamiento y despliegue de modelos en una interfaz más amigable con el usuario, la cual permite construir modelos de machine learning sin necesidad de escribir mucho código, se integra fácilmente con el ecosistema de Microsoft, facilitando la automatización con Power BI, Excel, entre otros.
+
+
+## Conclusiones
+
+Los distintos servicios de inteligencia artificial, a pesar de no ser creados para propósitos específicos se han expandido a campos donde destacan más unos de otros. Google AI ha destacado por investigaciones en área de la salud, como en la detección de enfermedades oculares y comercializando experiencias de usuarios.
+
+AWS AI se ha destacado por la implementación de SageMaker para la predicción de riesgos y análisis de crédito y su eficiencia operativa en la experiencia del cliente en empresas como Netflix y Airbnb, Azure AI se ha destacado por su implementación de chatbots y análisis de sentimientos utilizando Azure Bot Service y Cognitive Sevices. No se puede definir a un servicio de AI como mejor que otro, la plataforma o servicio utilizado dependerá en su totalidad de las necesidades del proyecto y la experiencia del equipo que lo implemente.
+
+## Referencias
+
+```{r include= FALSE}
+b_text02 <- 'SageMaker'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text02 <- 'Sage- \
+    Maker'
+}
+
+```
+
+- [1] Agrawal, R., A. Kumar, and P. Sethi. "A Comprehensive Review on Machine Learning Techniques
+for Artificial Intelligence in Cloud Computing." 2020.
+
+- [2] Amazon Web Services, Inc. "Amazon `r b_text02`". AWS Documentation. Accesso el 3 de agosto de 2024. [https://docs.aws.amazon.com](https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html)
+
+- [3] Microsoft Learn. "Azure Machine Learning". Microsoft. Accesso el 3 de agosto de 2024.
+[https://learn.microsoft.com](https://learn.microsoft.com/en-us/azure/machine-learning/?view=azureml-api-2)
+
+- [4] TensorFlow. "TensorFlow". Acceso el 3 de agosto de 2024. [https://www.tensorflow.org/](https://www.tensorflow.org/)
+
+
+
+\End{multicols}
+
+\medskip
+
+\HRule
+
+\medskip
+

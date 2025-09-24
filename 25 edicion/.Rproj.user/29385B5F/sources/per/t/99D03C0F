@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1647129792317.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "3302525509",
+    "id" : "99D03C0F",
+    "lastKnownWriteTime" : 1632883092,
+    "last_content_update" : 1632883092,
+    "path" : "~/EPS Actual/Revista ECYS/revista/19 edicion/latex/preamble.tex",
+    "project_path" : "latex/preamble.tex",
+    "properties" : {
+        "cursorPosition" : "127,0",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 13,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "tex"
+}

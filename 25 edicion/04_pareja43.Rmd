@@ -1,0 +1,118 @@
+---
+title: "Revolución en IA: Herramientas y plataformas clave para desarrolladores"
+author: "Mario Cesar Moran Porras y Kevin Steve Martinez Lemus"
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# Revolución en IA: Herramientas y plataformas clave para desarrolladores {#pareja43 }
+
+
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("autores/pareja43_01.png")
+```
+
+```{r include= FALSE}
+b_text01 <- 'proporcionar'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text01 <- 'proporcio- \
+    nar'
+}
+
+b_text02 <- 'funcionalidades'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text02 <- 'funcionali- \
+    dades'
+}
+```
+
+\Begin{multicols}{2}
+
+__*Palabras clave:*__ Modelos predictivos, Inteligencia Artificial, Algoritmos de aprendizaje automático, Redes neuronales, Automatización, Análisis de datos.
+
+## Introducción
+
+La inteligencia artificial (IA) está revolucionando el desarrollo de software y transformando numerosas industrias, desde la salud hasta las finanzas. Esta transformación es impulsada por herramientas y plataformas que facilitan el desarrollo, entrenamiento y despliegue de modelos de IA, democratizando el acceso a tecnologías avanzadas.
+
+En este artículo, explicaremos las herramientas y plataformas clave que están impulsando esta revolución, destacando sus características, impacto y aplicaciones prácticas. Nuestro objetivo es `r b_text01` una guía detallada para que los desarrolladores puedan aprovechar estas tecnologías, creando soluciones innovadoras y eficientes.
+
+## Artículo
+
+Las Nuevas Herramientas de IA
+Ante la necesidad de las empresas de automatizar y agilizar sus procesos, nuevas herramientas han surgido con el apoyo de la inteligencia artificial, las cuales están dando el siguiente paso en la transformación digital para estas empresas, desde el famoso GPT-4 para la creación de contenido, que ha revolucionado la generación del mismo y ha demostrado gran adaptación para las necesidades de diferentes empresas, hasta inteligencias artificiales para la analítica predictiva ayudando a predecir comportamientos y tendencias futuras con el uso de los datos.
+
+Así mismo, en el sector sanitario tenemos a Cori, una inteligencia artificial enfocada a ser un asesor de salud para las personas con diabetes. Este es uno de esos casos de uso en lo que podemos ver la gran diversidad de aplicaciones posibles de la inteligencia artificial las cuales también podemos ver como una oportunidad para crear tecnologías útiles e innovadoras.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp43_01.png')
+```
+\figcaption{El entrenador personal para tu diabetes.
+Fuente: https://cori.care/es/}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="El entrenador personal para tu diabetes.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp43_01.png')
+```
+\minipageendpart
+\End{flushleft}
+
+__Plataformas de IA y su impacto en el desarrollo de soluciones empresariales__
+
+Las herramientas y plataformas de IA están en constante evolución, incorporando nuevas `r b_text02`  y mejoras para facilitar el desarrollo y la implementación de modelos de IA.Con el auge de la inteligencia artificial, ha sido necesario encontrar herramientas que puedan simplificar y acelerar este proceso. 
+
+Una de las más comunes es Scikit-learn, una biblioteca de código abierto construida sobre otras librerías de Python como NumPy, SciPy, y matplotlib. Scikit-learn es ideal para análisis de datos predictivo, aprendizaje supervisado y no
+supervisado, ofreciendo una amplia gama de algoritmos que permiten a los desarrolladores construir modelos de machine learning de manera eficiente.
+
+Además de Scikit-learn, existen otras plataformas robustas que han tenido un impacto significativo en el desarrollo de soluciones empresariales:
+
+- __TensorFlow:__ Es una librería de código libre para Machine Learning desarrollada por Google, diseñada para construir y entrenar redes neuronales artificiales que detectan patrones y razonamientos similares a los humanos.
+
+- __PyTorch:__ Es un marco de aprendizaje profundo de código abierto desarrollado por Facebook AI Research con una API de alto nivel basada en Python. Conocido por su flexibilidad y facilidad de uso, PyTorch es popular en la academia y la investigación. Admite diversas estructuras de redes neuronales y permite la creación y ejecución eficiente de modelos de aprendizaje profundo.
+
+\medskip
+\medskip
+\medskip
+
+- __Microsoft Azure AI:__ La plataforma de IA de Microsoft Azure ofrece una amplia gama de servicios y herramientas para el desarrollo de soluciones de inteligencia artificial, desde servicios de machine learning hasta herramientas de análisis cognitivo.
+
+Estas plataformas no solo facilitan el desarrollo de modelos de IA, sino que también permiten a las empresas implementar soluciones de IA escalables y eficientes. Al proporcionar herramientas integradas para el análisis de datos, entrenamiento de modelos, y despliegue en producción, estas plataformas están transformando la manera en que las empresas operan, permitiéndoles aprovechar el poder de la inteligencia artificial para innovar y mantenerse
+competitivas en un mercado en constante cambio.
+
+__Tendencias futuras__
+
+El futuro de las herramientas y plataformas de IA está marcado por innovaciones como el aprendizaje federado, que permite entrenar modelos sin compartir datos, mejorando la privacidad y seguridad. La integración de IA con el Internet de las Cosas (IoT) y las mejoras en la infraestructura de edge computing están impulsando la creación de sistemas más inteligentes y autónomos, lo que promete revolucionar aún más diversas industrias y aplicaciones.
+
+
+## Conclusiones
+
+Las herramientas y plataformas de inteligencia artificial, como Scikit-learn, TensorFlow y PyTorch, han revolucionado diversos sectores al automatizar y optimizar procesos clave. Para los desarrolladores, estas herramientas son fundamentales, ya que ofrecen marcos de trabajo robustos y flexibles para construir y entrenar modelos de aprendizaje automático y redes neuronales, lo que facilita la implementación de soluciones de alta calidad. Estas tecnologías permiten desarrollar modelos avanzados para analizar datos, predecir tendencias y personalizar servicios. Al facilitar la creación de soluciones adaptadas a las necesidades específicas de cada industria, la inteligencia artificial está transformando la manera en que las empresas operan y generan valor, expandiendo continuamente las oportunidades de
+innovación.
+
+
+## Referencia
+
+
+- [1] Alliax. La inteligencia artificial (IA) y su rol en las soluciones empresariales modernas. 2023.
+[https://www.alliax.com](https://www.alliax.com/la-inteligencia-artificial-ia-y-su-rol-en-las-soluciones-empresariales-modernas/)
+
+- [2] Bergmann, Dave.  Stryker, Cole. "¿Qué es PyTorch?". IBM. 2024. [https://www.ibm.com/](https://www.ibm.com/mx-es/topics/pytorch#:~:text=PyTorch%20es%20un%20marco%20de,alto%20nivel%20basada%20en%20Python%20)
+
+- [3] Jon Larkin Alonso. “¿Qué es TensorFlow y para qué sirve?”. Incentro. 2022.
+[https://www.incentro.com/es-ES/blog/que-es-tensorflow](https://www.incentro.com/es-ES/blog/que-es-tensorflow)
+
+- [4] Ramírez, Lorena. “Herramientas y aplicaciones de Inteligencia Artificial que tu empresa necesita” IEBS School (blog). 6 de febrero de 2024.
+[https://www.iebschool.com](https://www.iebschool.com/blog/herramientas-aplicaciones-inteligencia-artificial-big-data/)
+
+- [5] Scikit-Learn. “User Guide” scikit-learn. 2024. [https://scikit-learn.org/stable/user_guide.html](https://scikit-learn.org/stable/user_guide.html)
+
+
+\End{multicols}
+
+\medskip
+
+\HRule
+
+\medskip
+

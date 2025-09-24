@@ -1,0 +1,150 @@
+---
+title: "La esencia del cambio en la docencia y el nuevo modelo educativo centrado en la tecnología"
+author: default
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# La esencia del cambio en la docencia y el nuevo modelo educativo centrado en la tecnología {#pareja11 }
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("autores/pareja11_05.jpg")
+```
+
+
+
+
+\Begin{multicols}{2}
+
+## Artículo
+
+```{r include= FALSE}
+b_text01 <- '  establecimientos'
+if(identical(knitr:::pandoc_to(), 'latex')) {
+  b_text01 <- '  establecimien- \
+  tos'
+}
+```
+
+
+
+Si bien la pandemia del COVID-19 sigue estando presente en la actualidad, las restricciones de
+movilidad y de realización de actividades presenciales están quedando como un recuerdo del
+pasado, la docencia sufre un proceso de transformación con un enfoque digital, algunas
+instituciones educativas siguen bajo el esquema de enseñanza totalmente virtual, otras adoptaron un
+modelo híbrido de enseñanza virtual - presencial y algunos `r b_text01` educativos retomaron
+sus actividades normales.
+
+
+
+El docente es una parte fundamental que contribuye en gran medida al desarrollo del proceso de
+transformación de la educación, desde ser el medio de transmisión de la información hasta ser el
+guía que le indique al estudiante el camino a seguir para lograr el mejor aprendizaje. Mientras
+nuestra sociedad avance más en el desarrollo de la tecnología, la docencia debe moverse en el
+mismo sentido, esa es parte de la esencia del cambio y el modelo educativo tecnológico que a
+continuación se presenta.
+
+**El modelo tradicional**
+
+El modelo tradicional sigue un esquema centrado en el estudiante como un receptor pasivo del
+conocimiento y objeto de la acción directa del maestro en un salón de clases. Todo un esquema
+construido a lo largo de los años y definido exclusivamente para la educación presencial, donde el
+docente es un transmisor directo de la información, fue totalmente destruido por la pandemia. Según
+datos de la UNESCO a mediados de mayo de 2020 más de 1200 millones de estudiantes habían
+dejado de tener clases presenciales.
+
+**Punto de inflexión en la educación**
+
+En los últimos años surgió la necesidad de generar mecanismos que ayuden a suplir las necesidades
+que se generaron con las restricciones establecidas. Por esa razón, se empiezan a utilizar
+herramientas de mensajería, plataformas educativas y aplicaciones para videoconferencias con el
+propósito de poder continuar con el proceso de enseñanza aprendizaje. La pandemia fue ese punto
+de cambio en la forma de concebir el proceso educativo, haciendo evidente que la utilización de la
+tecnología no es una opción, es una necesidad.
+
+
+**¿En qué consiste el modelo tecnológico?**
+
+Como su nombre lo sugiere, un modelo educativo tecnológico es aquel que tiene como eje central
+de desarrollo la utilización de cualquier software con fines educativos o de apoyo al proceso de
+enseñanza aprendizaje, de tal manera que se logre el mayor aprovechamiento posible del proceso de
+transmisión de conocimiento. Son muchos los planteamientos pedagógicos y modelos educativos
+que se han propuesto, y dentro del modelo tecnológico que se plantea, se considera un enfoque
+educativo centrado en el estudiante y el docente como un guía del aprendizaje.
+
+
+La organización de actividades: Del constructivismo se desprende que el diseño de las
+actividades de enseñanza-aprendizaje no ha de estar basado en la lógica de la disciplina, sino en la
+lógica de quien aprende, las actividades se pueden organizar en 4 fases: fase de exploración, fase
+de introducción de nuevos conocimientos/procedimientos o de modelización, fase de estructuración
+del conocimiento y fase de aplicación, entonces, se propone para cada una de las fases la selección
+de software educativo o herramientas de tecnología que faciliten el desarrollo de cada etapa.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="60%", fig.align = "center"  }
+knitr::include_graphics('imagenes_articulos/pareja11.jpg')
+```
+\figcaption{Organización de actividades. Fuente: Elaboración propia}
+
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Organización de actividades. Fuente: Elaboración propia", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/pareja11.jpg')
+```
+
+
+\minipageendpart
+\End{flushleft}
+
+El docente debe poseer motivación intrínseca para poder explotar todas las capacidades y ventajas
+que ofrece la tecnología, debe tener en cuenta la perspectiva de quien aprende, explorar y
+seleccionar herramientas para cada etapa del proceso de aprendizaje. Desde las herramientas más
+comunes como: plataformas educativas, aplicaciones de preguntas y respuestas, juegos interactivos;
+hasta tecnologías más avanzadas construidas utilizando software de simulación, modelos de
+inteligencia artificial, redes neuronales, realidad aumentada, realidad virtual, robótica, entre otras.
+
+La educación y tecnología en las áreas rurales: Gran parte de la población en distintas partes del
+mundo carecen de oportunidades de educación, derivado del efecto de la pobreza, principalmente en
+áreas rurales, aun cuando existen escuelas, obstáculos económicos y sociales impiden que el
+proceso educativo se lleve a cabo[4]. Derivado de dichas condiciones el modelo tecnológico
+educativo está sujeto a una gran cantidad de retos que deben ser asumidos por las autoridades
+educativas y docentes con el fin de garantizar una educación de calidad y un desarrollo social
+sustentable.
+
+
+
+## Conclusiones
+
+La pandemia del COVID-19 fue un suceso que causó una gran crisis en el ámbito educativo, desde
+la suspensión total de clases ,hasta cambiar la forma en la que se concibe el proceso de enseñanza
+aprendizaje, provocando que la tecnología sea parte fundamental para la continuidad del proceso de
+transmisión del conocimiento.
+
+La educación debe fomentar la innovación más allá de cumplir con un proceso pasivo de enseñanza,
+la docencia juega un papel importante en la integración de la tecnológica en los salones de clase,
+recopilando todas aquellas herramientas disponibles para apoyar cada parte del proceso de
+enseñanza, de tal forma que los estudiantes mejoren su rendimiento académico al mismo tiempo
+que adquieren habilidades para desenvolverse en el mundo digital.
+
+
+## Referencias
+
+-   [1] [Vives Hurtado, Martha P. 2016](https://revista.redipe.org/). [*Modelos pedagógicos y reflexiones para las pedagogías del
+sur.” Boletín redipe 5, no. 11 (11): 16.*]. Recuperado de: https://bit.ly/3Dsvol0.  [Último acceso: septiembre 2022].
+
+-   [2] [Todo lo que debes saber de tecnología educativa](https://www.ceupe.com/)[*CEUPE magazine, acceso el 03 de agosto de 2022,*] Recuperado de: https://bit.ly/3QMQVbh.  [Último acceso: septiembre de 2022].
+
+-   [3] [Iraurgui, Mar A., Josep A. Caballeria, 2000][*¿Cómo hacerlo?: Propuestas para educar en la diversidad. 1st ed. Barcelona, España: Graó*].
+
+-   [4] [Atchoarena, David, and Lavinia Gasperini, eds.][*2005. Educación Para El Desarrollo Rural.
+España: FAO y Unesco-IIPE.*]
+
+
+\End{multicols}
+
+\medskip
+
+\HRule
+
+\medskip
+

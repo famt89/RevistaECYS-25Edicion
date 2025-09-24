@@ -1,0 +1,82 @@
+---
+title: "Simulación y Emulación: La ciencia detrás de la precisión y la realidad"
+author: "Carlos Javier Castro González y Federico David Zet Pajoc"
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# Simulación y Emulación: La ciencia detrás de la precisión y la realidad {#pareja49 }
+
+
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("autores/pareja49_01.png")
+```
+
+
+\Begin{multicols}{2}
+
+__*Palabras clave:*__ Simulación, Realidad, Emulación, Modelos matemáticos, Sistema.
+
+## Introducción
+
+Los términos de simulación y emulación suelen confundirse o tomarse como sinónimos, aunque los dos tienen significados diferentes y dependiendo del caso se escoge uno u otro. Al momento de realizar pruebas a un sistema o proyecto estas herramientas son claves para saber si funcionan según lo esperado.
+
+Por tal motivo se tiene que entender con claridad el funcionamiento que cada uno tiene y las variables del sistema para poder aplicarlo de mejor manera en el desarrollo de procesos, ayudando a optimizar diseños, tener una evaluación del desempeño y monitorear la eficiencia de los procesos operativos.
+
+## Artículo
+
+Primero empecemos con que es la simulación, esta es la que imita un sistema real o computacional donde se necesitan de datos previos del sistema para observar su comportamiento, basándose en un conjunto de relaciones lógicas y matemáticas. Desde hace tiempo la simulación se utiliza en carreras, vuelos, trenes, cirugías o en la vida cotidiana. Por ejemplo en los vuelos los pilotos de avión empiezan en un simulador como entrenamiento, con el fin de adquirir destreza y experiencia, preparándose para manejar un avión real y así evitando ocasionar algún riesgo que le cueste la vida al piloto o pasajeros.
+
+En la medicina, España utiliza la simulación como modelo de enseñanza, debido a que enseñar de la forma tradicional requiere uso de un quirófano y otro factor muy importante es la seguridad del paciente, por lo tanto al usar la simulación esto ya no es relevante porque se tiene un entorno seguro donde no se afecta la vida de ninguna persona, con la ventaja que se pueden capacitar para varios tipos de técnicas cognitivas o de comportamiento.
+
+\bigskip
+\bigskip
+
+Otro de los ámbitos en donde se aplica la simulación actualmente, se encuentran los procesos industriales, siendo ideal cuando no se cuentan con los datos o información necesaria que permitan evaluar cambios que se pueden llegar a implementar en nuevos procesos que se requieran, por lo que es una alternativa a experimentar dichos procesos en un escenario real, en ese caso todo el proceso es visualizado y se podrían elaborar estrategias para optimizar el diseño de dicho proceso en el sistema real antes de realizar la implementación en el sistema real, lo que conlleva un menor costo para realizar dichas pruebas.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp49_01.png')
+```
+\figcaption{Esquema de funcionamiento de un sistema simulado. Fuente: Introducción a la simulación.}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Esquema de funcionamiento de un sistema simulado.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp49_01.png')
+```
+\minipageendpart
+\End{flushleft}
+
+Para simular un sistema se tiene que tener contemplado un modelo en el que se visualice el sistema real, donde se presenten escenarios con diferentes condiciones para evaluar los resultados o impactos que se pueden corregir antes de realizar la implementación en el sistema real. Para todo el proceso que conlleva la simulación se debe tener en cuenta los requerimientos del sistema, dado que los sistemas que cuenten con una complejidad simple no es viable simularlas.
+
+## Conclusiones
+
+La simulación se aplica en diferentes entornos para recrear sistemas reales a partir de un escenario generado a través de un modelo, evaluando errores o fallos generados en dicha simulación, donde toda la información recabada a partir de dicha simulación se podría analizar para mejorar el diseño del sistema.
+
+\bigskip
+\bigskip
+
+El modelo de un sistema puede llegar a ser preciso de cierta manera a medida de que se realicen varias pruebas en un escenario simulado, obteniendo ciertas características esenciales para realizar la mejora de dicho modelo. Para la simulación de un sistema se puede hacer uso de softwares que cuentan con herramientas para la elaboración de un modelo, donde posteriormente se visualiza por medio de estados, eventos, entidades, colas, entre otros.
+
+## Referencias
+
+- [1] Centro de formación técnica para la industria."Qué es la simulación de procesos industriales". Aula 21, s.f. Accedido el 1 de agosto de 2024. [https://www.cursosaula21.com](https://www.cursosaula21.com/que-es-la-simulacion-de-procesos-industriales/)
+
+- [2] EcuRed. "Simulación (Informática)", s.f. Accedido el 31 de julio de 2024. [https://www.ecured.cu/Simulación_(Informática)](https://www.ecured.cu/Simulación_(Informática))
+
+- [3] José Luis Ruiz Gómez, José Ignacio Martín Parra, Mónica González Noriega, Carlos Godofredo Redondo Figuero y José Carlos Manuel Palazuelos. "La simulación como modelo de enseñanza en cirugía". Elsevier, 13 de febrero de 2018. Accedido el 31 de julio de 2024.
+[https://www.elsevier.es](https://www.elsevier.es/es-revista-cirugia-espanola-36-articulo-la-simulacion-como-modelo-ensenanza-S0009739X17302087) 
+
+- [4] Jowel Cabrera Padilla, "Introducción a la Simulación", s.f. Accedido el 17 de agosto de 2024. [https://slideplayer.es/slide/120703](https://slideplayer.es/slide/120703)
+
+- [5] Julián Pérez Porto y Ana Gardey. "Definición de Simulador", 23 de agosto de 2023.Accedido el 19 de julio de 2024.
+[https://definicion.de/simulador/](https://definicion.de/simulador/)
+
+\End{multicols}
+
+\medskip
+
+\HRule
+
+\medskip

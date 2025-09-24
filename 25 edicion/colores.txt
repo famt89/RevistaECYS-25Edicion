@@ -1,0 +1,26 @@
+#0084b4 - Naranja
+#ffb476 - Naranja claro
+#3B3005 - Azul
+
+    font-size: 2em;
+    margin-top: 1.275em;
+    margin-bottom: .85em;
+    page-break-after: avoid;
+    -webkit-box-sizing: border-box;
+    color: #356185;
+    font-family: 'Pacifico', sans-serif;
+font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+
+
+    margin: .67em 0;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+    display: block;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    line-height: 1.7;
+

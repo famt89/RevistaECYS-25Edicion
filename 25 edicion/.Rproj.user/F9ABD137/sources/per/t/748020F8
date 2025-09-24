@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1579530630910.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "1108789636",
+    "id" : "748020F8",
+    "lastKnownWriteTime" : 1581896252,
+    "last_content_update" : 1581896252278,
+    "path" : "C:/UnidadEPS/20200216-EdicionPreliminar/latex/after_body.tex",
+    "project_path" : "latex/after_body.tex",
+    "properties" : {
+        "cursorPosition" : "5,0",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 7,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "tex"
+}

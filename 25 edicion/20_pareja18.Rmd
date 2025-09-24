@@ -1,0 +1,105 @@
+---
+title: "Scuba: Navegando en el Océano de datos de Facebook "
+author: "Andres Eduardo Pontaza Muralles y Kenny Steven Rodas Velasquez"
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# Scuba: Navegando en el Océano de datos de Facebook {#pareja18 }
+
+
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("autores/pareja18_01.png")
+```
+
+
+\Begin{multicols}{2}
+
+__*Palabras clave:*__ Big Data, Desempeño de datos, Análisis predictivo, Visualización de datos, Facebook Meta.
+
+## Introducción
+
+En la era digital, donde el acceso a la información es amplio y a menudo abrumador, captar la atención de los usuarios se ha vuelto un gran desafío. Por ello, las empresas comenzaron a buscar maneras de comprender el comportamiento de sus clientes, utilizando herramientas que les permiten analizar y extraer valor de los datos.
+
+Un ejemplo destacado es Facebook, la gran red social que utilizó Scuba, un sistema capaz de procesar y analizar millones de interacciones por segundo. Este mecanismo permite una personalización de contenido tan precisa que a menudo parece anticiparse a nuestros intereses y necesidades.
+
+## Artículo
+
+__Facebook y el Análisis de datos__
+
+En general, todos hemos utilizado Facebook en algún momento. Esta famosa red social, con más de tres mil millones de personas activas al mes, es reconocida por adaptar las publicaciones según las interacciones recientes de cada usuario. Sin embargo, es común cuestionarse de qué manera la plataforma elige las sugerencias que podrían captar nuestra atención y a qué se debe de que estas recomendaciones son tan exactas en ciertos casos. Para entender esto, es crucial conocer cómo se gestiona el análisis de grandes volúmenes de datos en tiempo real.
+
+__¿Qué es Scuba?__
+
+Scuba es una innovadora herramienta de análisis en tiempo real desarrollada por Facebook, diseñada para realizar consultas ad hoc (específicas y no predefinidas) sobre grandes volúmenes de información con una latencia extremadamente baja. Su arquitectura, que emplea cientos de servidores equipados con 144 GB de RAM cada uno, permite un acceso rápido y eficiente a los datos almacenados en memoria. Este poderoso mecanismo tiene la capacidad de procesar millones de filas por segundo, lo que facilita un muestreo efectivo que optimiza la gestión de estos recursos incluso en entornos de alta demanda.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp18_01.png')
+```
+\figcaption{Ejecución de una consulta de Scuba. Fuente: https://goo.su/TmnE}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Ejecución de una consulta de Scuba.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp18_01.png')
+```
+\minipageendpart
+\End{flushleft}
+
+__¿Cómo nace Scuba?__
+
+Scuba nació de la necesidad de mejorar las herramientas heredadas que Facebook utilizaba previamente. Originalmente, el equipo se enfocó en volverlas más rápidas al particionar una base de datos Mysql. Este enfoque innovador surgió para superar las limitaciones de los métodos tradicionales.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="50%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp18_02.png')
+```
+\figcaption{Logo de Scuba. Fuente: https://goo.su/UEMD}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Logo de Scuba.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp18_02.png')
+```
+\minipageendpart
+\End{flushleft}
+
+
+## Conclusiones
+
+Facebook ha desarrollado una infraestructura capaz de ofrecer recomendaciones precisas y contenido adaptado a las preferencias de cada usuario, aprovechando la gran cantidad de interacciones generadas en su plataforma. Esta capacidad para procesar datos en tiempo real es un componente crucial en la forma en que la famosa red social mantiene su relevancia y atracción para miles de millones de personas en todo el mundo. Subrayando la importancia de combinar innovación tecnológica con prácticas responsables.
+
+## Referencias
+
+```{r include= FALSE}
+b_text01 <- 'https://research.facebook.com'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text01 <- 'https://research. \
+    facebook.com'
+}
+
+b_text02 <- 'https://research.facebook.com'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text02 <- 'https://research. \
+    facebook.com'
+}
+```
+
+
+- [1] Abraham, Lior. "Scuba Diving into Data at Facebook." Facebook, 27 de agosto de 2013. Accedido el 25 de julio de 2024. [`r b_text01`](https://research.facebook.com/publications/scuba-diving-into-data-at-facebook/)
+
+- [2] Goel, Aakash. “Fast Database Restarts at Facebook”. Facebook, 22 de junio de 2014. Accedido el 25 de julio de 2024. [`r b_text02`](https://research.facebook.com/publications/fast-database-restarts-at-facebook/)
+
+- [3] Carriere, Jeromy. “Systems Scale 2019,” Facebook, 15 de octubre de 2019. Accedido el 26 de julio de 2024. [https://engineering.fb.com](https://engineering.fb.com/2019/10/15/core-infra/systems-scale-2019/)
+
+
+
+\End{multicols}
+
+\medskip
+
+\HRule
+
+\medskip
+
+

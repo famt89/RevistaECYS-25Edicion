@@ -1,0 +1,25 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1566710094325.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "3195991313",
+    "id" : "533E18B",
+    "lastKnownWriteTime" : 1566710456,
+    "last_content_update" : 1566710456243,
+    "path" : "C:/UnidadEPS/20200216-EdicionPreliminar/latex/preamble.tex",
+    "project_path" : "latex/preamble.tex",
+    "properties" : {
+        "cursorPosition" : "161,12",
+        "scrollLine" : "0"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 3,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "tex"
+}

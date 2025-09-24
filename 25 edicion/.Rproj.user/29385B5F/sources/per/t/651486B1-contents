@@ -1,0 +1,124 @@
+---
+title: "Los Beneficios de la Modelación y Simulación a los Sistemas de Vacunación en Guatemala"
+author: default
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# Los Beneficios de la Modelación y Simulación a los Sistemas de Vacunación en Guatemala {#pareja30 }
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("images/pareja30_01.png")
+```
+
+
+\Begin{multicols}{2}
+
+Hace aproximadamente año y medio llegó a Guatemala el COVID-19. Por lo que se tomaron
+diferentes medidas de prevención para prevenir la propagación de esta enfermedad y así,
+afectar a la menor cantidad de la población guatemalteca. Ya este año 2021, se lograron
+desarrollar vacunas para contrarrestar esta enfermedad que atacó a todo el mundo. Y
+dependerá de cada país y gobierno la forma en que esta se brindará a la población.
+
+Estas vacunas no serán brindadas como cualquier otra vacuna que se coloca a temprana edad.
+Deben de ser suministradas a toda la población, lo que implica la creación de un sistema de
+vacunación en el que se involucren colas y registro de personas. Para estos sistemas de colas
+existe la modelación y simulación que nos ayuda a prever como se comportaría un sistema.
+
+La modelación y simulación consiste en imitar las operaciones de distintas instalaciones o
+procesos de la vida real. Normalmente a las instalaciones y procesos de interés los llamamos
+sistemas, y para su estudio realizamos algunas suposiciones sobre como funcionan estos
+sistemas. Usualmente estos supuestos tienen forma de un modelo matemático o lógico 1
+(Averill y Kelton 2007). En eso consiste la modelación y simulación.
+
+La modelación y simulación cuenta con bastantes ventajas que pueden ayudar en sus distintas
+aplicaciones. Entre esas ventajas se encuentran la posibilidad de modificar el modelo de
+manera rápida, al ser desarrollado en algún software. También, es más económico mejorar el
+sistema vía simulación, esto debido a que podemos simular el sistema para ver el
+comportamiento de este y modificar algunos aspectos del modelo que después se pueden
+aplicar en la vida real. Además, al simular obtenemos datos exactos sobre como se comporta
+nuestro sistema 1 (Averill y Kelton 2007).
+
+```{r include= FALSE}
+b_text01 <- '  aplicaciones'
+if(identical(knitr:::pandoc_to(), 'latex')) {
+  b_text01 <- '  aplicacio- \
+  nes'
+}
+```
+
+Esta tiene distintas `r b_text01` en muchas áreas. Por ejemplo, en el área de la construcción
+se puede utilizar la simulación para estimar la posible duración de una obra y determinar la
+manera en que se van a ir requiriendo y utilizando todos los materiales de la obra. Así
+optimizando todo el proceso de obtención de materiales cuando se esté trabajando con la
+obra. (Hiriam Esparza, Felipe Martínez y Germán Monroy).
+
+También, dentro del área de modelación y simulación podemos tener casos relacionados con
+teoría de colas que pueden servir para cualquier situación que involucre una cola. Ya sea un
+banco, el cajero de un restaurante de comida rápida, entre otros. Esta teoría de colas es donde
+se pueden encontrar aplicaciones más interesantes de la modelación y simulación. En especial
+porque abarca muchos sistemas que utilizamos todos los días.
+
+Estos modelos de teoría de colas cuentan con distintas variables, entre las que podemos
+mencionar: la fuente de entrada, que es el conjunto de individuos que pueden llegar al sistema
+de servicio; clientes, que son cada individuo que pertenece a la población y requieren del
+servicio que brinda el sistema; cola, que es el conjunto de clientes en espera; mecanismo de
+servicio, que es el procedimiento por el cual se le da el servicio a los clientes 3
+(Ninoska Key).
+
+Actualmente se cuenta con un sistema de vacunación en nuestro país ineficiente por lo que es
+necesario implementar y modelar un sistema el cual sea mucho más ordenado, eficiente y
+optimizado, realizando un estudio de todos los centros de vacunación actuales y así mismo
+analizando los datos de cada uno de ellos, con eso se podrá implementar un modelado de un
+sistema cuya finalidad sea aumentar la cantidad de guatemaltecos vacunados, al igual
+actualmente se cuenta con un registro de personas y asignación de vacunas ineficiente esto
+provocando grandes colas en cada uno de los centros de vacunación así mismo provocándola
+aglomeración de público en general, es indispensable modelar un sistema el cual nos permite
+un registro de personas eficiente y así mismo contar con un control de asignación para la
+adquisición de las diferentes dosis de las vacunas, es de suma importancia analizar los datos
+de cada uno de los centros de vacunación así mismo para implementar un buen modelo de
+sistema y luego implementar el mismo.
+
+
+Guatemala se encuentra en una crisis, en los sistemas de salud pública ya no se da abasto con
+el personal que tiene, igualmente el control de este sistema es totalmente ineficiente por lo
+que es necesario implementar de inmediato un sistema de vacunación el cual sea claro,
+conciso y eficiente, dado que si esto no se llegara implementar o no se tomen cartas en el
+asunto Guatemala se verá en conflictos y su población estará en altamente en peligro e
+indefensa contra la pandemia COVID-19 y sus variantes.
+
+
+
+## Conclusiones
+
+* La implementación de un modelado de sistema eficiente, claro y conciso el cual ayude
+a agilizar la vacunación en Guatemala dado que si no Guatemala y su población se
+encontraran en peligro ante la pandemia.
+
+* El funcionamiento de sistemas reales mediante la descripción y análisis de un sistema
+de vacunación
+
+* El análisis de los resultados obtenidos mediante diferentes estudios a través de los
+diferentes modelos de sistemas, estadística y probabilidades.
+
+* La importancia de determinar, modelar, analizar y mejorar el comportamiento de los
+sistemas de procesos reales al generar modelos que se adapten a ellos, implementando
+su conocimiento en el uso de herramientas de simulación.
+
+
+## Referencias
+
+-   [1] [Averill M.Law y W. David Kelton]. [*Simulation Modeling & Analysis, 4ta Edición. McGraw Hill*]. [Último acceso: agosto de 2021].
+
+-   [2] [Hiriam Esparza, Felipe Martínez y Germán Monroy]. [*Simulacíon: Conceptos y evolucíon. Universidad Autónoma Metropolitana*].  [Último acceso: agosto de 2021].
+
+-   [3] [Ninoska Key. Teoría de Colas.][*Universidad Alejandro de Humboldt*]. [Último acceso: agosto de 2021].
+
+\End{multicols}
+
+\medskip
+
+\HRule
+
+\medskip
+

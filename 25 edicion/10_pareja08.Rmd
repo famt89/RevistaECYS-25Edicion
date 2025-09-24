@@ -1,0 +1,127 @@
+---
+title: "Evolución de las pruebas unitarias y de integración en la era DevOps"
+author: "Luisa María Ortíz Romero y Bryan Gerardo Páez Morales "
+site: bookdown::bookdown_site
+date: "`r Sys.Date()`"
+---
+
+# Evolución de las pruebas unitarias y de integración en la era DevOps {#pareja08 }
+
+
+
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("autores/pareja08_01.png")
+```
+
+
+\Begin{multicols}{2}
+
+__*Palabras clave:*__ Testing, componentes, DevOps, calidad, CI/CD, requerimientos.
+
+## Introducción
+
+La era DevOps es ahora, vivimos en mundo tecnológico que está cada vez más necesitado de software para uso personal, profesional y de servicios, la alta demanda de proyectos de software ha logrado que las prácticas de DevOps sean necesarias para la entrega contínua y eficiente, haciendo la fase de pruebas una de las más importantes para asegurar la calidad del producto que se entrega.
+
+A continuación haremos un pequeño recorrido histórico desde el nacimiento de las pruebas unitarias y de integración hasta su participación en el esquema DevOps, para resaltar su importancia en el ciclo de desarrollo del software para entregar productos que cumplan los estándares de calidad y con los requerimientos funcionales solicitados.
+
+
+## Artículo
+
+__Pruebas unitarias__
+
+Las pruebas unitarias toman la unidad de código funcional más pequeña para realizar pruebas, con el objetivo de validar que cada una cumpla con su funcionalidad y propósito, detectar errores en etapas tempranas, documentar fácilmente el código y ayudar a mantener el estándar de calidad esperado, además de facilitar una futura integración contínua (CI).
+
+__Pruebas de integración__
+
+Las pruebas de integración garantizan que cada uno de las unidades de código del software funcionen en conjunto, que interactúen y se comuniquen como es esperado. Con las pruebas de integración es posible validar el correcto flujo de datos y el cumplimento de requerimientos funcionales. Las pruebas de integración están asociadas a la entrega contínua
+(CD).
+
+\bigskip
+\bigskip
+\bigskip
+
+__CI/CD__
+
+*CI/CD se refiere a integración continua (CI) y entrega continua (CD), optimiza la integración del trabajo de múltiples desarrolladores en un solo producto de manera eficiente y precisa. En el contexto de DevOps, CI/CD acelera los procesos de codificación, pruebas e implementación al proporcionar un repositorio centralizado para el trabajo y herramientas de automatización* (IBM n.d.)
+
+__DevOps__
+
+DevOps combina el desarrollo (Dev) y las operaciones (Ops) para aumentar la eficiencia, la velocidad y la seguridad del desarrollo, integración y entrega de software. Las prácticas de DevOps permiten a los equipos de desarrollo de software y operaciones acelerar la entrega a través de la automatización, la colaboración, la retroalimentación rápida y la mejora iterativa. Las pruebas unitarias y de integración son una parte importante del ciclo DevOps de manera que, el código sea considerado listo para desplegarse después de superar las pruebas unitarias, y automáticamente desplegado después de pasar correctamente las pruebas de integración.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp08_01.png')
+```
+\figcaption{Esquema de DevOps. Fuente: https://acortar.link/6nG2Fj}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Esquema de DevOps.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp08_01.png')
+```
+\minipageendpart
+\End{flushleft}
+
+
+__Evolución de las pruebas en la era DevOps__
+
+La era DevOps nos ha traído un cambio de paradigma sobre la manera en la que se desarrolla y se despliega el software donde uno de los pilares fundamentales es la automatización, utilizando estos enfoques podremos acelerar el ciclo de desarrollo y asegurar la entrega confiable de software de alta calidad, siempre y cuando el proyecto esté bien definido. Esto ha impactado a los ambientes de pruebas, dándoles dentro del ciclo de vida del software un rol más importante, un rol que podríamos llamar el amigo odioso que suele señalar nuestros errores, pero sin él no sabemos cuáles aspectos podemos mejorar.
+
+\Begin{flushleft}
+\minipagetwocolumn
+```{r echo=FALSE, include=identical(knitr:::pandoc_to(), 'latex'), out.width="100%",  fig.align = "center" }
+knitr::include_graphics('imagenes_articulos/sp08_02.png')
+```
+\figcaption{Esquema comparativo, Tradicional vs Ágil. Fuente: https://acortar.link/87ogc8}
+
+```{r echo=FALSE, include=(knitr:::pandoc_to()!='latex'), fig.cap="Esquema comparativo, Tradicional vs Ágil.", fig.align='center'}
+knitr::include_graphics('imagenes_articulos/sp08_02.png')
+```
+\minipageendpart
+\End{flushleft}
+
+Antes de DevOps, las pruebas se realizaban al final del ciclo; ahora, con DevOps, se integran desde el inicio, mejorando la eficiencia y calidad, y así evitamos problemas con nuestro product manager. Entre algunos Frameworks de pruebas de este tipo podemos encontrar ejemplos como Junit o Jest, estos nos proporcionan un entorno para escribir y ejecutar pruebas unitarias de una manera estructurada, en nuestra opinión, Jest es un framework bastante amigable.
+
+Con las metodologías de desarrollo tradicionales el proceso solía ser más lineal y en nuestra opinión muy lento, esto era una desventaja debido a que el software podría tener fallas complejas de solucionar y nos exponíamos a tener que solucionarlas en una etapa muy avanzada del proyecto; utilizando DevOps las pruebas de integración se ejecutan posterior a las pruebas unitarias en fases tempranas, las cuales son encargadas de verificar que el sistema y sus componentes cumplan con sus funcionalidades.
+
+\bigskip
+\bigskip
+\bigskip
+
+## Conclusiones
+
+Las pruebas unitarias y de integración en la era DevOps han transformando el ciclo del desarrollo de software a lo largo del tiempo, proporcionándonos un marco ágil y eficiente que asegura la calidad y la funcionalidad de nuestro producto final. Seguir una cultura DevOps resalta la importancia de integrar las pruebas para que así, podamos utilizarlas en fases tempranas del desarrollo. Durante el desarrollo antes de la era DevOps, las pruebas se
+ejecutaban de manera aislada y tardía, lo que afectaba al proyecto detectando errores en fases avanzadas del desarrollo, restando a la calidad de los entregables y represando un obstáculo al cumplimiento de los requerimientos funcionales y no funcionales. Por lo tanto, es recomendable adoptar una cultura DevOps que ejecute pruebas desde las primeras fases de desarrollo para garantizar una entrega continua y un producto de alta calidad.
+
+## Referencias
+
+```{r include= FALSE}
+b_text01 <- 'https://aws.amazon.com'
+if(identical(knitr:::pandoc_to(),'latex')){
+    b_text01 <- 'https://aws. \
+    amazon.com'
+}
+
+```
+
+- [1] MTP Internacional. "Pruebas de Software en la era DevOps, Integración Continua y Entrega Confiable." Última modificación julio 7, 2023.
+[https://mtpinternational.mx](https://mtpinternational.mx/testing-de-software/pruebas-de-software-en-la-era-devops-integracion-continua-y-entrega-confiable/)
+
+- [2] ¿Qué son las pruebas de software? (2024, mayo 14). Ibm.com. [https://www.ibm.com](https://www.ibm.com/es-es/topics/software-testing)
+
+- [3] "¿Qué son las pruebas unitarias?". AWS. Recuperado el 3 de agosto de 2024, de [`r b_text01`](https://aws.amazon.com/es/what-is/unit-testing/)
+
+- [4] TRBL Services. "Introducción a DevOps. Qué es y cómo implementarlo." Marzo 24, 2021. [https://trbl-services.eu](https://trbl-services.eu/blog-introduccion-devops/)
+
+- [5] What is DevOps? (2022, febrero 10). Gitlab.com; GitLab. [https://about.gitlab.com/topics/devops/](https://about.gitlab.com/topics/devops/)
+
+
+\End{multicols}
+
+\medskip
+
+\HRule
+
+\medskip
+
+
+
